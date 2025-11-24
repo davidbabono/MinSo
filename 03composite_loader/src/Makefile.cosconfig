@@ -1,0 +1,5 @@
+/home/gwu-sys-labHOME_DIR=/Desktop/01Research/
+CODE_DIR=/home/gwu-sys-lab/Desktop/01Research/09composite_curr/composite/src
+TRANS_DIR=$(CODE_DIR)/../transfer
+LDIR=$(CODE_DIR)/linux-2.6.36/
+TEST_DIR=/root/experiments/

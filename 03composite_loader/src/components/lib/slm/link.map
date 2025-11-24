@@ -1,0 +1,441 @@
+
+Merging program properties
+
+
+As-needed library included to satisfy reference by file (symbol)
+
+libc.so.6                     slm.pic.o (strlen@@GLIBC_2.2.5)
+
+Discarded input sections
+
+ .note.gnu.property
+                0x0000000000000000       0x20 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ .note.gnu.property
+                0x0000000000000000       0x20 fprr.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 idle.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 quantum.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 slm_blkpt.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 slm.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+                0x0000000000000000                . = 0x0
+
+.text           0x0000000000000000     0x3aa5
+ *(.text*)
+ .text          0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .text          0x0000000000000000       0xb9 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ *fill*         0x00000000000000b9        0x7 
+ .text          0x00000000000000c0      0x752 fprr.pic.o
+                0x00000000000000c0                slm_sched_fprr_execution
+                0x00000000000000d0                slm_sched_fprr_schedule
+                0x0000000000000160                slm_sched_fprr_block
+                0x00000000000001b0                slm_sched_fprr_wakeup
+                0x0000000000000260                slm_sched_fprr_yield
+                0x00000000000002f0                slm_sched_fprr_thd_init
+                0x0000000000000340                slm_sched_fprr_thd_deinit
+                0x0000000000000390                slm_sched_fprr_thd_update
+                0x0000000000000540                slm_sched_fprr_init
+ *fill*         0x0000000000000812        0xe 
+ .text          0x0000000000000820       0x66 idle.pic.o
+                0x0000000000000820                slm_idle_comp_initialization
+                0x0000000000000830                slm_idle_iteration
+                0x0000000000000840                slm_idle
+ *fill*         0x0000000000000886        0xa 
+ .text          0x0000000000000890      0xaae quantum.pic.o
+                0x0000000000000890                slm_timer_quantum_expire
+                0x0000000000000c10                slm_timer_quantum_add
+                0x0000000000000f20                slm_timer_quantum_cancel
+                0x0000000000001230                slm_timer_quantum_thd_init
+                0x0000000000001270                slm_timer_quantum_thd_deinit
+                0x0000000000001280                slm_timer_quantum_init
+ *fill*         0x000000000000133e        0x2 
+ .text          0x0000000000001340      0xbee slm_blkpt.pic.o
+                0x0000000000001340                slm_blkpt_alloc
+                0x00000000000014d0                slm_blkpt_free
+                0x00000000000014e0                slm_blkpt_trigger
+                0x00000000000019e0                slm_blkpt_block
+ *fill*         0x0000000000001f2e        0x2 
+ .text          0x0000000000001f30     0x1b75 slm.pic.o
+                0x0000000000001f80                slm_ipi_event_enqueue
+                0x0000000000002050                slm_ipi_event_dequeue
+                0x00000000000020d0                slm_ipi_event_empty
+                0x0000000000002120                slm_ipi_percore_get
+                0x0000000000002160                slm_thd_special
+                0x00000000000021c0                slm_thd_init
+                0x00000000000022d0                slm_thd_deinit
+                0x0000000000002320                slm_cs_enter_contention
+                0x0000000000002390                slm_cs_exit_contention
+                0x0000000000002440                slm_thd_block
+                0x0000000000002530                slm_thd_block_cs
+                0x0000000000002950                slm_thd_sched_wakeup
+                0x0000000000002a00                slm_thd_wakeup
+                0x0000000000002c00                slm_thd_wakeup_cs
+                0x0000000000003050                slm_thd_event_reset
+                0x00000000000037e0                slm_get_cycs_per_usec
+                0x0000000000003810                slm_sched_loop
+                0x0000000000003840                slm_sched_loop_nonblock
+                0x0000000000003870                slm_init
+ .text          0x0000000000003aa5        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .text          0x0000000000003aa5        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+.init           0x0000000000003aa8       0x1b
+ .init          0x0000000000003aa8       0x16 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                0x0000000000003aa8                _init
+ .init          0x0000000000003abe        0x5 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+.fini           0x0000000000003ac4        0xd
+ .fini          0x0000000000003ac4        0x8 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                0x0000000000003ac4                _fini
+ .fini          0x0000000000003acc        0x5 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+.plt            0x0000000000003ae0       0x10
+ .plt           0x0000000000003ae0       0x10 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.plt.got        0x0000000000003af0       0x10
+ .plt.got       0x0000000000003af0       0x10 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.plt.sec        0x0000000000003b00        0x0
+ .plt.sec       0x0000000000003b00        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.rodata         0x0000000000003b00      0x770
+ *(.rodata*)
+ .rodata        0x0000000000003b00       0x4d fprr.pic.o
+ *fill*         0x0000000000003b4d        0x3 
+ .rodata        0x0000000000003b50      0x198 quantum.pic.o
+ .rodata        0x0000000000003ce8      0x19a slm_blkpt.pic.o
+ *fill*         0x0000000000003e82        0x6 
+ .rodata        0x0000000000003e88      0x3e8 slm.pic.o
+
+.gnu.version_d  0x0000000000004270        0x0
+ .gnu.version_d
+                0x0000000000004270        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.gnu.version    0x0000000000004270       0xb4
+ .gnu.version   0x0000000000004270       0xb4 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.gnu.version_r  0x0000000000004328       0x20
+ .gnu.version_r
+                0x0000000000004328       0x20 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.dynsym         0x0000000000004348      0x870
+ .dynsym        0x0000000000004348      0x870 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.dynstr         0x0000000000004bb8      0x69a
+ .dynstr        0x0000000000004bb8      0x69a /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.gnu.hash       0x0000000000005258      0x1d0
+ .gnu.hash      0x0000000000005258      0x1d0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.eh_frame       0x0000000000005428      0x7a8
+ *(.eh_frame*)
+ .eh_frame      0x0000000000005428       0x40 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .eh_frame      0x0000000000005468       0x18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                                         0x30 (size before relaxing)
+ .eh_frame      0x0000000000005480        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .eh_frame      0x0000000000005480      0x120 fprr.pic.o
+                                        0x138 (size before relaxing)
+ .eh_frame_hdr  0x00000000000055a0      0x174 fprr.pic.o
+                0x00000000000055a0                __GNU_EH_FRAME_HDR
+ *fill*         0x0000000000005714        0x4 
+ .eh_frame      0x0000000000005718       0x48 idle.pic.o
+                                         0x60 (size before relaxing)
+ .eh_frame      0x0000000000005760       0xd8 quantum.pic.o
+                                         0xf0 (size before relaxing)
+ .eh_frame      0x0000000000005838       0xa8 slm_blkpt.pic.o
+                                         0xc0 (size before relaxing)
+ .eh_frame      0x00000000000058e0      0x2ec slm.pic.o
+                                        0x308 (size before relaxing)
+ .eh_frame      0x0000000000005bcc        0x4 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+                0x0000000000006000                . = ALIGN (0x1000)
+
+.rela.plt       0x0000000000006000        0x0
+ *(.rela.plt)
+ .rela.plt      0x0000000000006000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.rela.dyn       0x0000000000006000      0x420
+ *(.rela.dyn)
+ *(.rela.*)
+ .rela.got      0x0000000000006000      0x3d8 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.ifunc    0x00000000000063d8        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.text     0x00000000000063d8        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.data.rel.local
+                0x00000000000063d8       0x18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.fini_array
+                0x00000000000063f0       0x18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.init_array
+                0x0000000000006408       0x18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.note.gnu.property
+                0x0000000000006420       0x20
+ .note.gnu.property
+                0x0000000000006420       0x20 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.note.gnu.build-id
+                0x0000000000006440       0x24
+ .note.gnu.build-id
+                0x0000000000006440       0x24 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.dynamic        0x0000000000006468      0x1a0
+ *(.dynamic)
+ .dynamic       0x0000000000006468      0x1a0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                0x0000000000006468                _DYNAMIC
+
+.got            0x0000000000006608      0x148
+ *(.got)
+ .got           0x0000000000006608      0x148 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ *(.igot)
+
+.got.plt        0x0000000000006750       0x18
+ *(.got.plt)
+ .got.plt       0x0000000000006750       0x18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                0x0000000000006750                _GLOBAL_OFFSET_TABLE_
+ *(.igot.plt)
+
+.ctors          0x0000000000006768       0x10
+                0x0000000000006768                __CTOR_LIST__ = .
+                0x0000000000006768        0x8 QUAD 0x0 (((__CTOR_END__ - __CTOR_LIST__) / 0x8) - 0x2)
+ *(.ctors)
+                0x0000000000006770        0x8 QUAD 0x0
+                0x0000000000006778                __CTOR_END__ = .
+
+.dtors          0x0000000000006778       0x10
+                0x0000000000006778                __DTOR_LIST__ = .
+                0x0000000000006778        0x8 QUAD 0x0 (((__DTOR_END__ - __DTOR_LIST__) / 0x8) - 0x2)
+ *(.dtors)
+                0x0000000000006780        0x8 QUAD 0x0
+                0x0000000000006788                __DTOR_END__ = .
+
+.init_array     0x0000000000006788       0x18
+                0x0000000000006788                __init_array_start = .
+                0x0000000000006788                __INIT_ARRAY_LIST__ = .
+                0x0000000000006788        0x8 QUAD 0x1 (((__INIT_ARRAY_END__ - __INIT_ARRAY_LIST__) / 0x8) - 0x2)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array)
+ .init_array    0x0000000000006790        0x8 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+                0x0000000000006798        0x8 QUAD 0x0
+                0x00000000000067a0                __INIT_ARRAY_END__ = .
+                0x00000000000067a0                __init_array_end = .
+
+.fini_array     0x00000000000067a0       0x18
+                0x00000000000067a0                __fini_array_start = .
+                0x00000000000067a0                __FINI_ARRAY_LIST__ = .
+                0x00000000000067a0        0x8 QUAD 0x1 (((__FINI_ARRAY_END__ - __FINI_ARRAY_LIST__) / 0x8) - 0x2)
+ *(.fini_array)
+ .fini_array    0x00000000000067a8        0x8 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ *(SORT_BY_NAME(.fini_array.*))
+                0x00000000000067b0        0x8 QUAD 0x0
+                0x00000000000067b8                __FINI_ARRAY_END__ = .
+                0x00000000000067b8                __fini_array_end = .
+
+.crecov         0x00000000000067b8       0x10
+                0x00000000000067b8                __CRECOV_LIST__ = .
+                0x00000000000067b8        0x8 QUAD 0x0 (((__CRECOV_END__ - __CRECOV_LIST__) / 0x8) - 0x2)
+ *(.crecov)
+                0x00000000000067c0        0x8 QUAD 0x0
+                0x00000000000067c8                __CRECOV_END__ = .
+
+.data           0x00000000000067c8        0xc
+ *(.data*)
+ .data          0x00000000000067c8        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .data.rel.ro   0x00000000000067c8        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .data          0x00000000000067c8        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ .data.rel.local
+                0x00000000000067c8        0x8 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+                0x00000000000067c8                __dso_handle
+ .data          0x00000000000067d0        0x0 fprr.pic.o
+ .data          0x00000000000067d0        0x0 idle.pic.o
+ .data          0x00000000000067d0        0x0 quantum.pic.o
+ .data          0x00000000000067d0        0x4 slm_blkpt.pic.o
+ .data          0x00000000000067d4        0x0 slm.pic.o
+ .data          0x00000000000067d4        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .data          0x00000000000067d4        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+ *(.ucap*)
+ *(.initonce*)
+ *(.initfile*)
+
+.tm_clone_table
+                0x00000000000067d8        0x0
+ .tm_clone_table
+                0x00000000000067d8        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ .tm_clone_table
+                0x00000000000067d8        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+
+.bss            0x0000000000006800   0x141540
+ *(.bss*)
+ .bss           0x0000000000006800        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .bss           0x0000000000006800        0x1 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ *fill*         0x0000000000006801       0x3f 
+ .bss           0x0000000000006840      0x200 fprr.pic.o
+                0x0000000000006840                threads
+ .bss           0x0000000000006a40        0x0 idle.pic.o
+ .bss           0x0000000000006a40      0x100 quantum.pic.o
+ .bss           0x0000000000006b40   0x140000 slm_blkpt.pic.o
+ .bss           0x0000000000146b40     0x1200 slm.pic.o
+                0x0000000000146b40                slm_ipi_percore_data
+                0x0000000000147c00                __slm_global
+ .bss           0x0000000000147d40        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .bss           0x0000000000147d40        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+                0x0000000000147d40                __crt_static_heap_ptr = .
+LOAD fprr.pic.o
+LOAD idle.pic.o
+LOAD quantum.pic.o
+LOAD slm_blkpt.pic.o
+LOAD slm.pic.o
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc.a
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc_s.so
+START GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/libgcc_s.so.1
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc.a
+END GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/libc.so
+START GROUP
+LOAD /lib/x86_64-linux-gnu/libc.so.6
+LOAD /usr/lib/x86_64-linux-gnu/libc_nonshared.a
+LOAD /lib64/ld-linux-x86-64.so.2
+END GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc.a
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc_s.so
+START GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/libgcc_s.so.1
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc.a
+END GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+OUTPUT(libslmin.so elf64-x86-64)
+
+.dynbss         0x0000000000147d40        0x0
+ .dynbss        0x0000000000147d40        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.note.GNU-stack
+                0x0000000000000000        0x0
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 fprr.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 idle.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 quantum.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 slm_blkpt.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 slm.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+.comment        0x0000000000000000       0x2d
+ .comment       0x0000000000000000       0x2d /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+                                         0x2e (size before relaxing)
+ .comment       0x000000000000002d       0x2e fprr.pic.o
+ .comment       0x000000000000002d       0x2e idle.pic.o
+ .comment       0x000000000000002d       0x2e quantum.pic.o
+ .comment       0x000000000000002d       0x2e slm_blkpt.pic.o
+ .comment       0x000000000000002d       0x2e slm.pic.o
+ .comment       0x000000000000002d       0x2e /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+
+.debug_info     0x0000000000000000     0xb1b9
+ .debug_info    0x0000000000000000      0xd74 fprr.pic.o
+ .debug_info    0x0000000000000d74      0x110 idle.pic.o
+ .debug_info    0x0000000000000e84     0x1c0f quantum.pic.o
+ .debug_info    0x0000000000002a93     0x2f2f slm_blkpt.pic.o
+ .debug_info    0x00000000000059c2     0x57f7 slm.pic.o
+
+.debug_abbrev   0x0000000000000000     0x1467
+ .debug_abbrev  0x0000000000000000      0x343 fprr.pic.o
+ .debug_abbrev  0x0000000000000343       0xbd idle.pic.o
+ .debug_abbrev  0x0000000000000400      0x452 quantum.pic.o
+ .debug_abbrev  0x0000000000000852      0x4ef slm_blkpt.pic.o
+ .debug_abbrev  0x0000000000000d41      0x726 slm.pic.o
+
+.debug_loclists
+                0x0000000000000000     0x56f6
+ .debug_loclists
+                0x0000000000000000      0x3f9 fprr.pic.o
+ .debug_loclists
+                0x00000000000003f9       0x1e idle.pic.o
+ .debug_loclists
+                0x0000000000000417      0xbbc quantum.pic.o
+ .debug_loclists
+                0x0000000000000fd3     0x1748 slm_blkpt.pic.o
+ .debug_loclists
+                0x000000000000271b     0x2fdb slm.pic.o
+
+.debug_aranges  0x0000000000000000       0xf0
+ .debug_aranges
+                0x0000000000000000       0x30 fprr.pic.o
+ .debug_aranges
+                0x0000000000000030       0x30 idle.pic.o
+ .debug_aranges
+                0x0000000000000060       0x30 quantum.pic.o
+ .debug_aranges
+                0x0000000000000090       0x30 slm_blkpt.pic.o
+ .debug_aranges
+                0x00000000000000c0       0x30 slm.pic.o
+
+.debug_rnglists
+                0x0000000000000000      0xb5b
+ .debug_rnglists
+                0x0000000000000000       0xfe fprr.pic.o
+ .debug_rnglists
+                0x00000000000000fe      0x2c0 quantum.pic.o
+ .debug_rnglists
+                0x00000000000003be      0x2e1 slm_blkpt.pic.o
+ .debug_rnglists
+                0x000000000000069f      0x4bc slm.pic.o
+
+.debug_line     0x0000000000000000     0x437b
+ .debug_line    0x0000000000000000      0x91a fprr.pic.o
+ .debug_line    0x000000000000091a       0x86 idle.pic.o
+ .debug_line    0x00000000000009a0      0x8f9 quantum.pic.o
+ .debug_line    0x0000000000001299     0x103a slm_blkpt.pic.o
+ .debug_line    0x00000000000022d3     0x20a8 slm.pic.o
+
+.debug_str      0x0000000000000000     0x155c
+ .debug_str     0x0000000000000000      0x637 fprr.pic.o
+                                        0x6a0 (size before relaxing)
+ .debug_str     0x0000000000000637       0x39 idle.pic.o
+                                        0x1c8 (size before relaxing)
+ .debug_str     0x0000000000000670      0x33d quantum.pic.o
+                                        0x767 (size before relaxing)
+ .debug_str     0x00000000000009ad      0x526 slm_blkpt.pic.o
+                                        0xa23 (size before relaxing)
+ .debug_str     0x0000000000000ed3      0x689 slm.pic.o
+                                        0xfe2 (size before relaxing)
+
+.debug_line_str
+                0x0000000000000000      0x768
+ .debug_line_str
+                0x0000000000000000      0x4ec fprr.pic.o
+                                        0x553 (size before relaxing)
+ .debug_line_str
+                0x00000000000004ec        0x7 idle.pic.o
+                                        0x12e (size before relaxing)
+ .debug_line_str
+                0x00000000000004f3       0xf1 quantum.pic.o
+                                        0x567 (size before relaxing)
+ .debug_line_str
+                0x00000000000005e4       0x38 slm_blkpt.pic.o
+                                        0x586 (size before relaxing)
+ .debug_line_str
+                0x000000000000061c      0x14c slm.pic.o
+                                        0x658 (size before relaxing)

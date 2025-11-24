@@ -1,0 +1,10 @@
+prefix=/home/gwu-sys-lab/Desktop/01Research/09composite_curr/composite/src/components/lib/ck
+includedir=/home/gwu-sys-lab/Desktop/01Research/09composite_curr/composite/src/components/lib/ck/include
+libdir=/home/gwu-sys-lab/Desktop/01Research/09composite_curr/composite/src/components/lib/ck/lib
+
+Name: Concurrency Kit
+Description: Toolkit for well-specified design and implementation of concurrent systems
+URL: http://concurrencykit.org/
+Version: 0.7.0
+Libs: -L${libdir} -lck
+Cflags: -D__x86_64__ -I${includedir} 

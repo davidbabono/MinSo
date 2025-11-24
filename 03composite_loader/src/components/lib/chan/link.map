@@ -1,0 +1,342 @@
+
+Merging program properties
+
+
+As-needed library included to satisfy reference by file (symbol)
+
+libc.so.6                     chan_alloc.pic.o (malloc@@GLIBC_2.2.5)
+
+Discarded input sections
+
+ .note.gnu.property
+                0x0000000000000000       0x20 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ .note.gnu.property
+                0x0000000000000000       0x20 chan_alloc.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 chan.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+                0x0000000000000000                . = 0x0
+
+.text           0x0000000000000000     0x11c6
+ *(.text*)
+ .text          0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .text          0x0000000000000000       0xb9 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ *fill*         0x00000000000000b9        0x7 
+ .text          0x00000000000000c0      0x3f7 chan_alloc.pic.o
+                0x00000000000000c0                chan_alloc
+                0x0000000000000160                chan_snd_alloc
+                0x00000000000001f0                chan_rcv_alloc
+                0x0000000000000280                chan_snd_alloc_with
+                0x0000000000000320                chan_rcv_alloc_with
+                0x00000000000003c0                chan_free
+                0x0000000000000420                chan_snd_free
+                0x0000000000000470                chan_rcv_free
+ *fill*         0x00000000000004b7        0x9 
+ .text          0x00000000000004c0      0xd06 chan.pic.o
+                0x00000000000004c0                chan_snd_init
+                0x0000000000000560                chan_rcv_init
+                0x0000000000000600                chan_init
+                0x0000000000000870                chan_snd_init_with
+                0x0000000000000a50                chan_rcv_init_with
+                0x0000000000000c30                chan_snd_teardown
+                0x0000000000000ce0                chan_rcv_teardown
+                0x0000000000000d90                chan_teardown
+                0x0000000000000e20                chan_snd_get_chan
+                0x0000000000000e30                chan_rcv_get_chan
+                0x0000000000000e40                chan_mem_sz
+                0x0000000000000e50                chan_evt_associate
+                0x0000000000000eb0                chan_rcv_evt_associate
+                0x0000000000000f10                chan_snd_evt_associate
+                0x0000000000000f70                __chan_meta_evt_update
+                0x0000000000000fc0                chan_evt_associated
+                0x0000000000001000                chan_rcv_evt_associated
+                0x0000000000001040                chan_snd_evt_associated
+                0x0000000000001080                chan_evt_disassociate
+                0x00000000000010f0                chan_rcv_evt_disassociate
+                0x0000000000001160                chan_snd_evt_disassociate
+ .text          0x00000000000011c6        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .text          0x00000000000011c6        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+.init           0x00000000000011c8       0x1b
+ .init          0x00000000000011c8       0x16 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                0x00000000000011c8                _init
+ .init          0x00000000000011de        0x5 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+.fini           0x00000000000011e4        0xd
+ .fini          0x00000000000011e4        0x8 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                0x00000000000011e4                _fini
+ .fini          0x00000000000011ec        0x5 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+.plt            0x0000000000001200       0x10
+ .plt           0x0000000000001200       0x10 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.plt.got        0x0000000000001210       0x10
+ .plt.got       0x0000000000001210       0x10 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.plt.sec        0x0000000000001220        0x0
+ .plt.sec       0x0000000000001220        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.rodata         0x0000000000001220      0x13d
+ *(.rodata*)
+ .rodata        0x0000000000001220      0x13d chan.pic.o
+
+.gnu.version_d  0x0000000000001360        0x0
+ .gnu.version_d
+                0x0000000000001360        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.gnu.version    0x000000000000135e       0x74
+ .gnu.version   0x000000000000135e       0x74 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.gnu.version_r  0x00000000000013d8       0x20
+ .gnu.version_r
+                0x00000000000013d8       0x20 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.dynsym         0x00000000000013f8      0x570
+ .dynsym        0x00000000000013f8      0x570 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.dynstr         0x0000000000001968      0x402
+ .dynstr        0x0000000000001968      0x402 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.gnu.hash       0x0000000000001d70      0x174
+ .gnu.hash      0x0000000000001d70      0x174 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.eh_frame       0x0000000000001ee8      0x598
+ *(.eh_frame*)
+ .eh_frame      0x0000000000001ee8       0x40 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .eh_frame      0x0000000000001f28       0x18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                                         0x30 (size before relaxing)
+ .eh_frame      0x0000000000001f40        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .eh_frame      0x0000000000001f40      0x158 chan_alloc.pic.o
+                                        0x170 (size before relaxing)
+ .eh_frame_hdr  0x0000000000002098      0x104 chan_alloc.pic.o
+                0x0000000000002098                __GNU_EH_FRAME_HDR
+ *fill*         0x000000000000219c        0x4 
+ .eh_frame      0x00000000000021a0      0x2dc chan.pic.o
+                                        0x2f8 (size before relaxing)
+ .eh_frame      0x000000000000247c        0x4 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+                0x0000000000003000                . = ALIGN (0x1000)
+
+.rela.plt       0x0000000000003000        0x0
+ *(.rela.plt)
+ .rela.plt      0x0000000000003000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.rela.dyn       0x0000000000003000      0x270
+ *(.rela.dyn)
+ *(.rela.*)
+ .rela.got      0x0000000000003000      0x228 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.ifunc    0x0000000000003228        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.text     0x0000000000003228        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.data.rel.local
+                0x0000000000003228       0x18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.fini_array
+                0x0000000000003240       0x18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.init_array
+                0x0000000000003258       0x18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.note.gnu.property
+                0x0000000000003270       0x20
+ .note.gnu.property
+                0x0000000000003270       0x20 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.note.gnu.build-id
+                0x0000000000003290       0x24
+ .note.gnu.build-id
+                0x0000000000003290       0x24 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.dynamic        0x00000000000032b8      0x1a0
+ *(.dynamic)
+ .dynamic       0x00000000000032b8      0x1a0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                0x00000000000032b8                _DYNAMIC
+
+.got            0x0000000000003458       0xb8
+ *(.got)
+ .got           0x0000000000003458       0xb8 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ *(.igot)
+
+.got.plt        0x0000000000003510       0x18
+ *(.got.plt)
+ .got.plt       0x0000000000003510       0x18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                0x0000000000003510                _GLOBAL_OFFSET_TABLE_
+ *(.igot.plt)
+
+.ctors          0x0000000000003528       0x10
+                0x0000000000003528                __CTOR_LIST__ = .
+                0x0000000000003528        0x8 QUAD 0x0 (((__CTOR_END__ - __CTOR_LIST__) / 0x8) - 0x2)
+ *(.ctors)
+                0x0000000000003530        0x8 QUAD 0x0
+                0x0000000000003538                __CTOR_END__ = .
+
+.dtors          0x0000000000003538       0x10
+                0x0000000000003538                __DTOR_LIST__ = .
+                0x0000000000003538        0x8 QUAD 0x0 (((__DTOR_END__ - __DTOR_LIST__) / 0x8) - 0x2)
+ *(.dtors)
+                0x0000000000003540        0x8 QUAD 0x0
+                0x0000000000003548                __DTOR_END__ = .
+
+.init_array     0x0000000000003548       0x18
+                0x0000000000003548                __init_array_start = .
+                0x0000000000003548                __INIT_ARRAY_LIST__ = .
+                0x0000000000003548        0x8 QUAD 0x1 (((__INIT_ARRAY_END__ - __INIT_ARRAY_LIST__) / 0x8) - 0x2)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array)
+ .init_array    0x0000000000003550        0x8 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+                0x0000000000003558        0x8 QUAD 0x0
+                0x0000000000003560                __INIT_ARRAY_END__ = .
+                0x0000000000003560                __init_array_end = .
+
+.fini_array     0x0000000000003560       0x18
+                0x0000000000003560                __fini_array_start = .
+                0x0000000000003560                __FINI_ARRAY_LIST__ = .
+                0x0000000000003560        0x8 QUAD 0x1 (((__FINI_ARRAY_END__ - __FINI_ARRAY_LIST__) / 0x8) - 0x2)
+ *(.fini_array)
+ .fini_array    0x0000000000003568        0x8 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ *(SORT_BY_NAME(.fini_array.*))
+                0x0000000000003570        0x8 QUAD 0x0
+                0x0000000000003578                __FINI_ARRAY_END__ = .
+                0x0000000000003578                __fini_array_end = .
+
+.crecov         0x0000000000003578       0x10
+                0x0000000000003578                __CRECOV_LIST__ = .
+                0x0000000000003578        0x8 QUAD 0x0 (((__CRECOV_END__ - __CRECOV_LIST__) / 0x8) - 0x2)
+ *(.crecov)
+                0x0000000000003580        0x8 QUAD 0x0
+                0x0000000000003588                __CRECOV_END__ = .
+
+.data           0x0000000000003588        0x8
+ *(.data*)
+ .data          0x0000000000003588        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .data.rel.ro   0x0000000000003588        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .data          0x0000000000003588        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ .data.rel.local
+                0x0000000000003588        0x8 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+                0x0000000000003588                __dso_handle
+ .data          0x0000000000003590        0x0 chan_alloc.pic.o
+ .data          0x0000000000003590        0x0 chan.pic.o
+ .data          0x0000000000003590        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .data          0x0000000000003590        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+ *(.ucap*)
+ *(.initonce*)
+ *(.initfile*)
+
+.tm_clone_table
+                0x0000000000003590        0x0
+ .tm_clone_table
+                0x0000000000003590        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ .tm_clone_table
+                0x0000000000003590        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+
+.bss            0x0000000000003590        0x1
+ *(.bss*)
+ .bss           0x0000000000003590        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .bss           0x0000000000003590        0x1 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ .bss           0x0000000000003591        0x0 chan_alloc.pic.o
+ .bss           0x0000000000003591        0x0 chan.pic.o
+ .bss           0x0000000000003591        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .bss           0x0000000000003591        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+                0x0000000000003591                __crt_static_heap_ptr = .
+LOAD chan_alloc.pic.o
+LOAD chan.pic.o
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc.a
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc_s.so
+START GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/libgcc_s.so.1
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc.a
+END GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/libc.so
+START GROUP
+LOAD /lib/x86_64-linux-gnu/libc.so.6
+LOAD /usr/lib/x86_64-linux-gnu/libc_nonshared.a
+LOAD /lib64/ld-linux-x86-64.so.2
+END GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc.a
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc_s.so
+START GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/libgcc_s.so.1
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc.a
+END GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+OUTPUT(libchan.so elf64-x86-64)
+
+.dynbss         0x0000000000003591        0x0
+ .dynbss        0x0000000000003591        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.note.GNU-stack
+                0x0000000000000000        0x0
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 chan_alloc.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 chan.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+.comment        0x0000000000000000       0x2d
+ .comment       0x0000000000000000       0x2d /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+                                         0x2e (size before relaxing)
+ .comment       0x000000000000002d       0x2e chan_alloc.pic.o
+ .comment       0x000000000000002d       0x2e chan.pic.o
+ .comment       0x000000000000002d       0x2e /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+
+.debug_info     0x0000000000000000     0x214d
+ .debug_info    0x0000000000000000      0x898 chan_alloc.pic.o
+ .debug_info    0x0000000000000898     0x18b5 chan.pic.o
+
+.debug_abbrev   0x0000000000000000      0x503
+ .debug_abbrev  0x0000000000000000      0x1ca chan_alloc.pic.o
+ .debug_abbrev  0x00000000000001ca      0x339 chan.pic.o
+
+.debug_loclists
+                0x0000000000000000     0x184c
+ .debug_loclists
+                0x0000000000000000      0x347 chan_alloc.pic.o
+ .debug_loclists
+                0x0000000000000347     0x1505 chan.pic.o
+
+.debug_aranges  0x0000000000000000       0x60
+ .debug_aranges
+                0x0000000000000000       0x30 chan_alloc.pic.o
+ .debug_aranges
+                0x0000000000000030       0x30 chan.pic.o
+
+.debug_line     0x0000000000000000      0xf01
+ .debug_line    0x0000000000000000      0x2b3 chan_alloc.pic.o
+ .debug_line    0x00000000000002b3      0xc4e chan.pic.o
+
+.debug_str      0x0000000000000000      0x6a3
+ .debug_str     0x0000000000000000      0x3e4 chan_alloc.pic.o
+                                        0x439 (size before relaxing)
+ .debug_str     0x00000000000003e4      0x2bf chan.pic.o
+                                        0x660 (size before relaxing)
+
+.debug_line_str
+                0x0000000000000000      0x655
+ .debug_line_str
+                0x0000000000000000      0x477 chan_alloc.pic.o
+                                        0x4f1 (size before relaxing)
+ .debug_line_str
+                0x0000000000000477      0x1de chan.pic.o
+                                        0x69b (size before relaxing)
+
+.debug_rnglists
+                0x0000000000000000      0x242
+ .debug_rnglists
+                0x0000000000000000      0x242 chan.pic.o

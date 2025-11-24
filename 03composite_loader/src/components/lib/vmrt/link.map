@@ -1,0 +1,7 @@
+
+Merging program properties
+
+
+As-needed library included to satisfy reference by file (symbol)
+
+libc.so.6                     vmrt.pic.o (strcpy@@GLIBC_2.2.5)

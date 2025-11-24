@@ -1,0 +1,75 @@
+[system]
+description = "Simplest test system about the minlib tech"
+
+[[components]]
+name = "booter"
+img  = "no_interface.llbooter"
+implements = [{interface = "init"}, {interface = "addr"}]
+deps = [{srv = "kernel", interface = "init", variant = "kernel"}]
+constructor = "kernel"
+
+[[components]]
+name = "capmgr"
+img  = "capmgr.simple"
+deps = [{srv = "booter", interface = "init"}, {srv = "booter", interface = "addr"}]
+implements = [{interface = "capmgr"}, {interface = "init"}, {interface = "memmgr"}, {interface = "capmgr_create"},{interface = "contigmem"}, {interface = "netshmem"}]
+constructor = "booter"
+
+[[components]]
+name = "sched"
+img  = "sched.pfprr_quantum_static"
+deps = [{srv = "capmgr", interface = "init"}, {srv = "capmgr", interface = "capmgr"}, {srv = "capmgr", interface = "memmgr"}]
+implements = [{interface = "sched"}, {interface = "init"}]
+constructor = "booter"
+
+[[components]]
+name = "nicmgr"
+img  = "nicmgr.dummy"
+deps = [{srv = "sched", interface = "sched"}, {srv = "sched", interface = "init"}, {srv = "capmgr", interface = "capmgr_create"}, {srv = "capmgr", interface = "memmgr"}, {srv = "capmgr", interface = "contigmem"}, {srv = "capmgr", interface = "netshmem"}]
+implements = [{interface = "nic"}]
+constructor = "booter"
+
+[[components]]
+name = "netmgr"
+img  = "netmgr.lwip"
+deps = [{srv = "sched", interface = "sched"}, {srv = "sched", interface = "init"}, {srv = "capmgr", interface = "capmgr_create"}, {srv = "capmgr", interface = "memmgr"}, {srv = "capmgr", interface = "contigmem"}, {srv = "nicmgr", interface = "nic"}, {srv = "capmgr", interface = "netshmem"}]
+implements = [{interface = "netmgr"}]
+constructor = "booter"
+
+[[components]]
+name = "chanmgr"
+img  = "chanmgr.simple"
+deps = [{srv = "sched", interface = "init"}, {srv = "sched", interface = "sched"}, {srv = "capmgr", interface = "capmgr_create"}, {srv = "capmgr", interface = "memmgr"}, {srv = "capmgr", interface = "capmgr"}]
+implements = [{interface = "chanmgr"}, {interface = "chanmgr_evt"}]
+constructor = "booter"
+
+[[components]]
+name = "evtmgr"
+img  = "evt.evtmgr"
+deps = [{srv = "sched", interface = "init"}, {srv = "sched", interface = "sched"}, {srv = "capmgr", interface = "capmgr_create"}]
+implements = [{interface = "evt"}]
+constructor = "booter"
+
+[[components]]
+name = "imgresize"
+img  = "sod.resize_image"
+deps = [{srv = "sched", interface = "sched"},{srv = "sched", interface = "init"}, {srv = "capmgr", interface = "capmgr_create"},{srv = "capmgr", interface = "memmgr"}, {srv = "capmgr", interface = "contigmem"}, {srv = "capmgr", interface = "netshmem"}, {srv = "netmgr", interface = "netmgr"},{srv = "evtmgr", interface = "evt"}, {srv = "chanmgr", interface = "chanmgr"}, {srv = "chanmgr", interface = "chanmgr_evt"}]
+constructor = "booter"
+
+[[components]]
+name = "imgrotate"
+img  = "sod.rotate_image"
+deps = [{srv = "sched", interface = "sched"},{srv = "sched", interface = "init"}, {srv = "capmgr", interface = "capmgr_create"}, {srv = "capmgr", interface = "memmgr"}, {srv = "capmgr", interface = "contigmem"}, {srv = "capmgr", interface = "netshmem"}, {srv = "netmgr", interface = "netmgr"},{srv = "evtmgr", interface = "evt"}, {srv = "chanmgr", interface = "chanmgr"}, {srv = "chanmgr", interface = "chanmgr_evt"}]
+constructor = "booter"
+
+[[components]]
+name = "edgedetect"
+img  = "sod.canny_edge_detection"
+deps = [{srv = "sched", interface = "sched"},{srv = "sched", interface = "init"}, {srv = "capmgr", interface = "capmgr_create"}, {srv = "capmgr", interface = "memmgr"}, {srv = "capmgr", interface = "contigmem"}, {srv = "capmgr", interface = "netshmem"}, {srv = "netmgr", interface = "netmgr"},{srv = "evtmgr", interface = "evt"}, {srv = "chanmgr", interface = "chanmgr"}, {srv = "chanmgr", interface = "chanmgr_evt"}]
+constructor = "booter"
+
+[[components]]
+name = "platedetect"
+img  = "sod.license_plate_detection"
+deps = [{srv = "sched", interface = "sched"},{srv = "sched", interface = "init"}, {srv = "capmgr", interface = "capmgr_create"}, {srv = "capmgr", interface = "memmgr"}, {srv = "capmgr", interface = "contigmem"}, {srv = "capmgr", interface = "netshmem"}, {srv = "netmgr", interface = "netmgr"},{srv = "evtmgr", interface = "evt"}, {srv = "chanmgr", interface = "chanmgr"}, {srv = "chanmgr", interface = "chanmgr_evt"}]
+constructor = "booter"

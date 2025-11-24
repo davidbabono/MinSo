@@ -1,0 +1,82 @@
+include Makefile.src Makefile.comp Makefile.dependencies
+
+
+CFILES+=$(wildcard *.c)
+SFILES+=$(wildcard *.S)
+OBJS=$(CFILES:%.c=%.o) $(SFILES:%.S=%.o)
+SO_OBJS=$(CFILES:%.c=%.pic.o) $(SFILES:%.S=%.o)
+
+CINC+=$(foreach I, $(FINAL_DEPS), -I$(LIBDIR)/$(I))
+
+SHLIB_FILE=$(if $(LIBRARY_OUTPUT), lib$(LIBRARY_OUTPUT).a)
+SO_NAME=$(if $(LIBRARY_OUTPUT),lib$(LIBRARY_OUTPUT).so)
+SHLIB_BIN=$(if $(OBJECT_OUTPUT), $(OBJECT_OUTPUT).lib.o)
+
+SODFLAGS = -DSOD_DISABLE_CNN -DLIBCOX_DISABLE_DISK_IO -DSTBI_NO_SIMD
+
+SO_FLAGS=-shared -Wl,-T,$(LIBDIR)/comp_x86_64.ld -Wl,-soname,$(notdir $(SO_NAME))
+
+LIBNAME=$(lastword $(subst /, ,$(shell pwd)))
+
+#NOTE: assembly files don't have dependencies generated for them
+SOURCE_DEPENDENCIES +=$(CFILES:%.c=%.d)
+
+HAVE_SO_OBJS := $(strip $(SO_OBJS))
+TARGET_SO    := $(if $(HAVE_SO_OBJS),$(SO_NAME),)
+
+ifeq ($(TARGET_SO),)
+  $(info |     [SO BUILD SKIP] No object sources found -> not building $(SO_NAME))
+endif
+
+.PHONY: all clean init distclean print
+
+all: print $(SHLIB_FILE) $(SHLIB_BIN) $(TARGET_SO)
+
+print:
+	$(info Building library files in $(LIBNAME))
+
+$(SHLIB_BIN): $(OBJS)
+	$(info |     [LD]   Creating library binary file $@ from $^)
+	@$(LD) $(LDFLAGS) -r -o $@ $^
+
+$(SHLIB_FILE): $(OBJS)
+	$(info |     [AR]   Creating library file $@ from $(OBJS))
+	@$(AR) crT $@ $(OBJS)
+
+ifneq ($(TARGET_SO),)
+$(SO_NAME): $(SO_OBJS)
+	$(info |     [SO]   Creating shared library $@ from $^)
+	$(CC) $(SO_FLAGS) -ffreestanding -fno-builtin -nostdlib -o $@ $^ $(SO_LDLIBS)
+endif
+
+%.o:%.S
+	$(info |     [AS]   Compiling assembly file $^ into $@)
+	@$(AS) $(ASFLAGS) $(CINC) $(DEPENDENCY_INCPATH) -c -o $@ $^
+
+%.o:%.c
+	$(info |     [CC]   Compiling C file $< into $@)
+	@$(CC) $(CFLAGS) -fPIE -fno-plt $(CINC) $(SODFLAGS) $(DEPENDENCY_INCPATH) -c -o $@ $<
+
+%.pic.o: %.c
+	$(info |     [CC-PIC] Compiling C file $< into $@)
+	$(CC) $(CFLAGS) -ffreestanding -fno-builtin -fPIC -fno-plt $(SODFLAGS) $(CINC) $(DEPENDENCY_INCPATH) -c -o $@ $<
+
+# redirect error output to /dev/null so that it will not display
+# errors when cleaning, this does not affect gcc's error output when 
+# building the system because that is in a different target path
+%.d:%.c
+	@set +e; rm -f $@ $@.*; \
+	$(CC) -M $(CFLAGS) $(CINC) $(DEPENDENCY_INCPATH) $< > $@.$$$$ 2>/dev/null ; \
+	if [ -s $@.$$$$ ]; then \
+		sed 's,\($*\)\.o[ :]*,\1.o $@ : ,g' < $@.$$$$ > $@; \
+	fi; \
+	rm -f $@.$$$$
+
+clean:
+	$(info |     [RM]   Cleaning up library $(LIBNAME)'s directory)
+	@rm -f *.a *.so *.d.* *.d *~ $(OBJS) $(SO_OBJS) $(SOURCE_DEPENDENCIES) $(SOURCE_DEPENDENCIES:%.d=%.d.*) $(SHLIB_FILE) $(SHLIB_BIN) $(SO_NAME)
+
+init:
+distclean: clean
+
+-include $(SOURCE_DEPENDENCIES)

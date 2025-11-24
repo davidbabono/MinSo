@@ -1,0 +1,2 @@
+#!/bin/sh
+exec "${REALGCC:-gcc}" "$@" -specs "/home/gwu-sys-lab/Desktop/01Research/09composite_curr/composite/src/components/lib/libc/musl-1.2.0/lib/musl-gcc.specs"

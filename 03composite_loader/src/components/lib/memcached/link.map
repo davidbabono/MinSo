@@ -1,0 +1,1219 @@
+
+Merging program properties
+
+
+As-needed library included to satisfy reference by file (symbol)
+
+libc.so.6                     memcached/restart.pic.o (getline@@GLIBC_2.2.5)
+
+Discarded input sections
+
+ .note.gnu.property
+                0x0000000000000000       0x20 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/hash.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/jenkins_hash.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/murmur3_hash.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/slabs.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/items.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/assoc.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/thread.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/daemon.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/stats_prefix.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/util.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/cache.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/bipbuffer.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/base64.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/logger.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/crawler.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/itoa_ljust.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/slab_automove.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/authfile.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/restart.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/proto_text.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/proto_bin.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 memcached/memcached.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 cos_adapter/cos_mc_adapter.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 cos_memcached.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+                0x0000000000000000                . = 0x0
+
+.text           0x0000000000000000    0x2c547
+ *(.text*)
+ .text          0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .text          0x0000000000000000       0xb9 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ *fill*         0x00000000000000b9        0x7 
+ .text          0x00000000000000c0      0xc57 memcached/hash.pic.o
+                0x0000000000000c00                hash_init
+ *fill*         0x0000000000000d17        0x9 
+ .text          0x0000000000000d20      0x417 memcached/jenkins_hash.pic.o
+                0x0000000000000d20                jenkins_hash
+ *fill*         0x0000000000001137        0x9 
+ .text          0x0000000000001140       0xd4 memcached/murmur3_hash.pic.o
+                0x0000000000001140                MurmurHash3_x86_32
+ *fill*         0x0000000000001214        0xc 
+ .text          0x0000000000001220     0x371d memcached/slabs.pic.o
+                0x0000000000002230                slabs_clsid
+                0x00000000000022b0                slabs_size
+                0x00000000000022e0                slabs_fixup
+                0x0000000000002500                slabs_init
+                0x0000000000002a90                slabs_prefill_global
+                0x0000000000002d40                fill_slab_stats_automove
+                0x0000000000002ed0                global_page_pool_size
+                0x0000000000002f50                slabs_alloc
+                0x0000000000003130                slabs_free
+                0x0000000000004280                slabs_stats
+                0x00000000000042e0                slabs_adjust_mem_limit
+                0x0000000000004420                slabs_available_chunks
+                0x00000000000044c0                slabs_mlock
+                0x0000000000004510                slabs_munlock
+                0x0000000000004540                slabs_reassign
+                0x0000000000004750                slabs_rebalancer_pause
+                0x0000000000004790                slabs_rebalancer_resume
+                0x00000000000047d0                start_slab_maintenance_thread
+                0x00000000000048a0                stop_slab_maintenance_thread
+ *fill*         0x000000000000493d        0x3 
+ .text          0x0000000000004940     0x6129 memcached/items.pic.o
+                0x0000000000004cf0                item_stats_reset
+                0x0000000000004d70                do_item_stats_add_crawl
+                0x0000000000004de0                get_cas_id
+                0x0000000000004e40                set_cas_id
+                0x0000000000004ea0                item_is_flushed
+                0x0000000000004f20                do_get_lru_size
+                0x0000000000004f50                item_free
+                0x00000000000050e0                item_size_ok
+                0x0000000000005170                do_item_remove
+                0x0000000000005240                do_item_update
+                0x00000000000054f0                item_cachedump
+                0x00000000000057b0                fill_item_stats_automove
+                0x00000000000058e0                item_stats_totals
+                0x0000000000005ea0                item_stats
+                0x0000000000007070                item_stats_sizes_status
+                0x00000000000070d0                item_stats_sizes_init
+                0x0000000000007190                item_stats_sizes_enable
+                0x0000000000007360                item_stats_sizes_disable
+                0x0000000000007440                item_stats_sizes_add
+                0x00000000000074e0                do_item_link_fixup
+                0x0000000000007670                do_item_link
+                0x0000000000007860                item_stats_sizes_remove
+                0x0000000000007900                do_item_unlink
+                0x0000000000007a80                do_item_replace
+                0x0000000000007b20                do_item_unlink_nolock
+                0x0000000000007c50                item_stats_sizes
+                0x0000000000007e00                do_item_bump
+                0x0000000000007fa0                do_item_get
+                0x0000000000008340                do_item_touch
+                0x0000000000008390                lru_pull_tail
+                0x0000000000008b40                do_item_alloc_pull
+                0x0000000000008cd0                do_item_alloc_chunk
+                0x0000000000008dc0                do_item_alloc
+                0x0000000000009fc0                item_lru_bump_buf_create
+                0x000000000000a120                stop_lru_maintainer_thread
+                0x000000000000a200                start_lru_maintainer_thread
+                0x000000000000a320                lru_maintainer_pause
+                0x000000000000a360                lru_maintainer_resume
+                0x000000000000a3a0                init_lru_maintainer
+                0x000000000000a3b0                do_item_linktail_q
+                0x000000000000a590                do_item_unlinktail_q
+                0x000000000000a730                do_item_crawl_q
+ *fill*         0x000000000000aa69        0x7 
+ .text          0x000000000000aa70      0xd91 memcached/assoc.pic.o
+                0x000000000000af30                assoc_init
+                0x000000000000b040                assoc_find
+                0x000000000000b160                assoc_start_expand
+                0x000000000000b220                assoc_insert
+                0x000000000000b2d0                assoc_delete
+                0x000000000000b450                start_assoc_maintenance_thread
+                0x000000000000b550                stop_assoc_maintenance_thread
+                0x000000000000b5f0                assoc_get_iterator
+                0x000000000000b660                assoc_iterate
+                0x000000000000b790                assoc_iterate_final
+ *fill*         0x000000000000b801        0xf 
+ .text          0x000000000000b810     0x2657 memcached/thread.pic.o
+                0x000000000000b870                cos_mc_stats_lock_init
+                0x000000000000b8d0                item_lock
+                0x000000000000b940                item_trylock
+                0x000000000000b9a0                item_trylock_unlock
+                0x000000000000b9b0                item_unlock
+                0x000000000000ba10                accept_new_conns
+                0x000000000000ba80                get_worker_thread
+                0x000000000000bac0                item_alloc
+                0x000000000000baf0                item_get
+                0x000000000000bb90                item_get_locked
+                0x000000000000bc20                item_touch
+                0x000000000000bcc0                item_link
+                0x000000000000bd60                item_remove
+                0x000000000000bdf0                item_replace
+                0x000000000000be20                item_unlink
+                0x000000000000beb0                add_delta
+                0x000000000000bf70                store_item
+                0x000000000000c020                STATS_LOCK
+                0x000000000000c070                STATS_UNLOCK
+                0x000000000000c0a0                dispatch_conn_new
+                0x000000000000c230                pause_threads
+                0x000000000000c530                stop_threads
+                0x000000000000cb30                redispatch_conn
+                0x000000000000cc40                sidethread_conn_close
+                0x000000000000ccd0                timeout_conn
+                0x000000000000cde0                return_io_pending
+                0x000000000000ced0                threadlocal_stats_reset
+                0x000000000000d030                threadlocal_stats_aggregate
+                0x000000000000d320                slab_stats_aggregate
+                0x000000000000d3a0                memcached_thread_init
+                0x000000000000da00                cos_mc_establish_conn
+                0x000000000000dd10                cos_mc_init_thd
+ .text.unlikely
+                0x000000000000de67        0xd memcached/thread.pic.o
+ *fill*         0x000000000000de74        0xc 
+ .text          0x000000000000de80      0x202 memcached/daemon.pic.o
+                0x000000000000de80                daemonize
+ *fill*         0x000000000000e082        0xe 
+ .text          0x000000000000e090      0x669 memcached/stats_prefix.pic.o
+                0x000000000000e090                stats_prefix_init
+                0x000000000000e0d0                stats_prefix_clear
+                0x000000000000e190                stats_prefix_find
+                0x000000000000e3a0                stats_prefix_record_get
+                0x000000000000e420                stats_prefix_record_delete
+                0x000000000000e490                stats_prefix_record_set
+                0x000000000000e500                stats_prefix_dump
+ *fill*         0x000000000000e6f9        0x7 
+ .text          0x000000000000e700      0xb28 memcached/util.pic.o
+                0x000000000000e700                uriencode_init
+                0x000000000000e800                uriencode
+                0x000000000000e8b0                safe_strtoull
+                0x000000000000e9e0                safe_strtoull_hex
+                0x000000000000eb10                safe_strtoll
+                0x000000000000ec00                safe_strtoul
+                0x000000000000ed80                safe_strtol
+                0x000000000000ee70                safe_strtod
+                0x000000000000ef70                safe_strcpy
+                0x000000000000efd0                safe_memcmp
+                0x000000000000f010                vperror
+                0x000000000000f130                ntohll
+                0x000000000000f1b0                htonll
+ *fill*         0x000000000000f228        0x8 
+ .text          0x000000000000f230      0x575 memcached/cache.pic.o
+                0x000000000000f230                cache_create
+                0x000000000000f360                cache_set_limit
+                0x000000000000f390                cache_destroy
+                0x000000000000f4a0                do_cache_alloc
+                0x000000000000f590                cache_alloc
+                0x000000000000f5f0                do_cache_free
+                0x000000000000f6f0                cache_free
+                0x000000000000f750                cos_init_cache_lock
+ *fill*         0x000000000000f7a5        0xb 
+ .text          0x000000000000f7b0      0x464 memcached/bipbuffer.pic.o
+                0x000000000000f7b0                bipbuf_unused
+                0x000000000000f7d0                bipbuf_size
+                0x000000000000f7e0                bipbuf_used
+                0x000000000000f7f0                bipbuf_init
+                0x000000000000f810                bipbuf_new
+                0x000000000000f880                bipbuf_free
+                0x000000000000f8b0                bipbuf_is_empty
+                0x000000000000f8d0                bipbuf_request
+                0x000000000000f940                bipbuf_push
+                0x000000000000f9c0                bipbuf_offer
+                0x000000000000fa90                bipbuf_peek
+                0x000000000000fb00                bipbuf_peek_all
+                0x000000000000fb60                bipbuf_poll
+ *fill*         0x000000000000fc14        0xc 
+ .text          0x000000000000fc20      0x301 memcached/base64.pic.o
+                0x000000000000fc20                base64_encode
+                0x000000000000fdd0                base64_decode
+ *fill*         0x000000000000ff21        0xf 
+ .text          0x000000000000ff30     0x14f5 memcached/logger.pic.o
+                0x0000000000010ca0                logger_get_gid
+                0x0000000000010ce0                logger_set_gid
+                0x0000000000010d10                logger_init
+                0x0000000000010d70                logger_stop
+                0x0000000000010de0                logger_create
+                0x0000000000010f70                logger_log
+                0x0000000000011190                logger_add_watcher
+ *fill*         0x0000000000011425        0xb 
+ .text          0x0000000000011430     0x135c memcached/crawler.pic.o
+                0x0000000000011d30                stop_item_crawler_thread
+                0x0000000000011de0                start_item_crawler_thread
+                0x0000000000011f10                lru_crawler_start
+                0x00000000000123f0                lru_crawler_crawl
+                0x0000000000012680                lru_crawler_pause
+                0x00000000000126d0                lru_crawler_resume
+                0x0000000000012700                init_lru_crawler
+ *fill*         0x000000000001278c        0x4 
+ .text          0x0000000000012790      0x3d4 memcached/itoa_ljust.pic.o
+                0x0000000000012790                itoa_u32
+                0x00000000000129b0                itoa_32
+                0x00000000000129f0                itoa_u64
+                0x0000000000012b30                itoa_64
+ *fill*         0x0000000000012b64        0xc 
+ .text          0x0000000000012b70      0x5a6 memcached/slab_automove.pic.o
+                0x0000000000012b70                slab_automove_init
+                0x0000000000012c40                slab_automove_free
+                0x0000000000012c90                slab_automove_run
+ *fill*         0x0000000000013116        0xa 
+ .text          0x0000000000013120      0x8da memcached/authfile.pic.o
+                0x0000000000013120                authfile_load
+                0x0000000000013470                authfile_check
+ *fill*         0x00000000000139fa        0x6 
+ .text          0x0000000000013a00     0x1020 memcached/restart.pic.o
+                0x0000000000013a00                restart_register
+                0x0000000000013b10                restart_get_kv
+                0x0000000000013d50                restart_set_kv
+                0x0000000000013ea0                restart_mmap_open
+                0x0000000000014340                restart_mmap_close
+                0x0000000000014680                restart_fixup
+ .text          0x0000000000014a20     0x6ecb memcached/proto_text.pic.o
+                0x000000000001ab20                complete_nread_ascii
+                0x000000000001b210                try_read_command_asciiauth
+                0x000000000001b5c0                process_command_ascii
+                0x000000000001b6d0                try_read_command_ascii
+ .text.unlikely
+                0x000000000001b8eb       0x13 memcached/proto_text.pic.o
+ *fill*         0x000000000001b8fe        0x2 
+ .text          0x000000000001b900     0x322e memcached/proto_bin.pic.o
+                0x000000000001bb70                write_bin_error
+                0x000000000001be80                complete_nread_binary
+                0x000000000001cc80                try_read_command_binary
+ *fill*         0x000000000001eb2e        0x2 
+ .text          0x000000000001eb30     0xd1e3 memcached/memcached.pic.o
+                0x0000000000020b80                realtime
+                0x0000000000020bf0                stats_reset
+                0x0000000000020c80                stop_conn_timeout_thread
+                0x0000000000020d50                rbuf_switch_to_malloc
+                0x0000000000020e10                thread_io_queue_add
+                0x0000000000020e60                conn_io_queue_setup
+                0x0000000000020eb0                thread_io_queue_get
+                0x0000000000020ef0                conn_io_queue_get
+                0x0000000000020f30                conn_io_queue_return
+                0x0000000000020f80                conn_new
+                0x0000000000021750                conn_set_state
+                0x00000000000219a0                resp_reset
+                0x0000000000021a20                resp_add_iov
+                0x0000000000021aa0                resp_add_chunked_iov
+                0x0000000000021ad0                resp_start
+                0x00000000000221c0                resp_finish
+                0x0000000000022670                conn_release_items
+                0x0000000000022a80                conn_close_all
+                0x0000000000022b10                resp_has_stack
+                0x0000000000022b30                out_string
+                0x0000000000022db0                out_errstring
+                0x0000000000022de0                out_of_memory
+                0x0000000000024400                conn_close_idle
+                0x0000000000024570                conn_worker_readd
+                0x00000000000245d0                append_stats
+                0x0000000000024a40                do_store_item
+                0x00000000000251b0                write_and_free
+                0x0000000000025240                append_stat
+                0x0000000000025460                server_stats
+                0x0000000000026290                process_stat_settings
+                0x0000000000026f30                get_stats
+                0x0000000000027200                process_stats_conns
+                0x0000000000027930                limited_get
+                0x00000000000279d0                limited_get_locked
+                0x0000000000027a70                do_add_delta
+                0x0000000000027f90                do_accept_new_conns
+                0x00000000000280a0                event_handler
+                0x00000000000281a0                cos_mc_main
+                0x000000000002bc60                cos_mc_event_handler
+                0x000000000002bc90                cos_mc_get_conn
+ .text.unlikely
+                0x000000000002bd13        0xe memcached/memcached.pic.o
+ *fill*         0x000000000002bd21        0xf 
+ .text          0x000000000002bd30      0x147 cos_adapter/cos_mc_adapter.pic.o
+                0x000000000002bd30                cos_printc
+                0x000000000002bdc0                cos_printf
+                0x000000000002be70                cos_getpeername
+ *fill*         0x000000000002be77        0x9 
+ .text          0x000000000002be80      0x6c7 cos_memcached.pic.o
+                0x000000000002be80                cos_tcp_write
+                0x000000000002bee0                cos_tcp_read
+                0x000000000002bf70                cos_sendmsg
+                0x000000000002c0c0                cos_new_fd
+                0x000000000002c0e0                cos_free_fd
+                0x000000000002c0f0                cos_recvfrom
+                0x000000000002c180                cos_select_thd
+                0x000000000002c1c0                cos_mc_init
+                0x000000000002c1f0                cos_mc_new_conn
+                0x000000000002c430                cos_mc_process_command
+                0x000000000002c4d0                mc_test
+ .text          0x000000000002c547        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .text          0x000000000002c547        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+.init           0x000000000002c548       0x1b
+ .init          0x000000000002c548       0x16 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                0x000000000002c548                _init
+ .init          0x000000000002c55e        0x5 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+.fini           0x000000000002c564        0xd
+ .fini          0x000000000002c564        0x8 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                0x000000000002c564                _fini
+ .fini          0x000000000002c56c        0x5 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+.plt            0x000000000002c580       0x10
+ .plt           0x000000000002c580       0x10 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.plt.got        0x000000000002c590       0x10
+ .plt.got       0x000000000002c590       0x10 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.plt.sec        0x000000000002c5a0        0x0
+ .plt.sec       0x000000000002c5a0        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.rodata         0x000000000002c5c0     0x97ad
+ *(.rodata*)
+ .rodata        0x000000000002c5c0      0x1d0 memcached/hash.pic.o
+ .rodata        0x000000000002c790      0x138 memcached/jenkins_hash.pic.o
+ *fill*         0x000000000002c8c8        0x8 
+ .rodata        0x000000000002c8d0      0x436 memcached/slabs.pic.o
+ *fill*         0x000000000002cd06        0xa 
+ .rodata        0x000000000002cd10      0x6f0 memcached/items.pic.o
+ .rodata        0x000000000002d400       0xbd memcached/assoc.pic.o
+ *fill*         0x000000000002d4bd        0x3 
+ .rodata        0x000000000002d4c0      0x42e memcached/thread.pic.o
+ .rodata        0x000000000002d8ee       0x3b memcached/daemon.pic.o
+ *fill*         0x000000000002d929        0x7 
+ .rodata        0x000000000002d930      0x132 memcached/stats_prefix.pic.o
+ *fill*         0x000000000002da62        0xe 
+ .rodata        0x000000000002da70       0xa0 memcached/util.pic.o
+ .rodata        0x000000000002db10      0x100 memcached/cache.pic.o
+                0x000000000002dc08                redzone_pattern
+ *fill*         0x000000000002dc10       0x10 
+ .rodata        0x000000000002dc20      0x141 memcached/base64.pic.o
+ *fill*         0x000000000002dd61        0x7 
+ .rodata        0x000000000002dd68      0x3ba memcached/logger.pic.o
+ *fill*         0x000000000002e122        0xe 
+ .rodata        0x000000000002e130      0x1a0 memcached/crawler.pic.o
+ *fill*         0x000000000002e2d0       0x10 
+ .rodata        0x000000000002e2e0       0xc9 memcached/itoa_ljust.pic.o
+ *fill*         0x000000000002e3a9        0x7 
+ .rodata        0x000000000002e3b0        0xc memcached/slab_automove.pic.o
+ .rodata        0x000000000002e3bc        0x2 memcached/authfile.pic.o
+ *fill*         0x000000000002e3be        0x2 
+ .rodata        0x000000000002e3c0      0x46e memcached/restart.pic.o
+ *fill*         0x000000000002e82e        0x2 
+ .rodata        0x000000000002e830     0x16d0 memcached/proto_text.pic.o
+ .rodata        0x000000000002ff00      0x960 memcached/proto_bin.pic.o
+ .rodata        0x0000000000030860     0x5440 memcached/memcached.pic.o
+ .rodata        0x0000000000035ca0       0xcd cos_memcached.pic.o
+
+.gnu.version_d  0x0000000000035d70        0x0
+ .gnu.version_d
+                0x0000000000035d70        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.gnu.version    0x0000000000035d6e      0x322
+ .gnu.version   0x0000000000035d6e      0x322 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.gnu.version_r  0x0000000000036090       0x60
+ .gnu.version_r
+                0x0000000000036090       0x60 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.dynsym         0x00000000000360f0     0x2598
+ .dynsym        0x00000000000360f0     0x2598 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.dynstr         0x0000000000038688     0x14f8
+ .dynstr        0x0000000000038688     0x14f8 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.gnu.hash       0x0000000000039b80      0x9b0
+ .gnu.hash      0x0000000000039b80      0x9b0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.eh_frame       0x000000000003a530     0x37c0
+ *(.eh_frame*)
+ .eh_frame      0x000000000003a530       0x40 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .eh_frame      0x000000000003a570       0x18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                                         0x30 (size before relaxing)
+ .eh_frame      0x000000000003a588        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .eh_frame      0x000000000003a588       0xa0 memcached/hash.pic.o
+                                         0xb8 (size before relaxing)
+ .eh_frame_hdr  0x000000000003a628      0x984 memcached/hash.pic.o
+                0x000000000003a628                __GNU_EH_FRAME_HDR
+ *fill*         0x000000000003afac        0x4 
+ .eh_frame      0x000000000003afb0       0x18 memcached/jenkins_hash.pic.o
+                                         0x30 (size before relaxing)
+ .eh_frame      0x000000000003afc8       0x18 memcached/murmur3_hash.pic.o
+                                         0x30 (size before relaxing)
+ .eh_frame      0x000000000003afe0      0x360 memcached/slabs.pic.o
+                                        0x378 (size before relaxing)
+ .eh_frame      0x000000000003b340      0x6b8 memcached/items.pic.o
+                                        0x6d0 (size before relaxing)
+ .eh_frame      0x000000000003b9f8      0x1c8 memcached/assoc.pic.o
+                                        0x1e0 (size before relaxing)
+ .eh_frame      0x000000000003bbc0      0x4e0 memcached/thread.pic.o
+                                        0x4f8 (size before relaxing)
+ .eh_frame      0x000000000003c0a0       0x30 memcached/daemon.pic.o
+                                         0x48 (size before relaxing)
+ .eh_frame      0x000000000003c0d0      0x118 memcached/stats_prefix.pic.o
+                                        0x130 (size before relaxing)
+ .eh_frame      0x000000000003c1e8      0x1e8 memcached/util.pic.o
+                                        0x200 (size before relaxing)
+ .eh_frame      0x000000000003c3d0      0x138 memcached/cache.pic.o
+                                        0x150 (size before relaxing)
+ .eh_frame      0x000000000003c508      0x1b8 memcached/bipbuffer.pic.o
+                                        0x1d0 (size before relaxing)
+ .eh_frame      0x000000000003c6c0       0x48 memcached/base64.pic.o
+                                         0x60 (size before relaxing)
+ .eh_frame      0x000000000003c708      0x2c0 memcached/logger.pic.o
+                                        0x2d8 (size before relaxing)
+ .eh_frame      0x000000000003c9c8      0x230 memcached/crawler.pic.o
+                                        0x248 (size before relaxing)
+ .eh_frame      0x000000000003cbf8       0x70 memcached/itoa_ljust.pic.o
+                                         0x88 (size before relaxing)
+ .eh_frame      0x000000000003cc68       0x88 memcached/slab_automove.pic.o
+                                         0xa0 (size before relaxing)
+ .eh_frame      0x000000000003ccf0       0x60 memcached/authfile.pic.o
+                                         0x78 (size before relaxing)
+ .eh_frame      0x000000000003cd50      0x138 memcached/restart.pic.o
+                                        0x150 (size before relaxing)
+ .eh_frame      0x000000000003ce88      0x268 memcached/proto_text.pic.o
+                                        0x280 (size before relaxing)
+ .eh_frame      0x000000000003d0f0      0x120 memcached/proto_bin.pic.o
+                                        0x138 (size before relaxing)
+ .eh_frame      0x000000000003d210      0x918 memcached/memcached.pic.o
+                                        0x930 (size before relaxing)
+ .eh_frame      0x000000000003db28       0x58 cos_adapter/cos_mc_adapter.pic.o
+                                         0x70 (size before relaxing)
+ .eh_frame      0x000000000003db80      0x16c cos_memcached.pic.o
+                                        0x188 (size before relaxing)
+ .eh_frame      0x000000000003dcec        0x4 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+                0x000000000003e000                . = ALIGN (0x1000)
+
+.rela.plt       0x000000000003e000        0x0
+ *(.rela.plt)
+ .rela.plt      0x000000000003e000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.rela.dyn       0x000000000003e000     0x2b80
+ *(.rela.dyn)
+ *(.rela.*)
+ .rela.got      0x000000000003e000     0x2118 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.ifunc    0x0000000000040118        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.text     0x0000000000040118        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.data.rel.local
+                0x0000000000040118       0xd8 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.fini_array
+                0x00000000000401f0       0x18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.init_array
+                0x0000000000040208       0x18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.data.rel
+                0x0000000000040220       0x90 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.data.rel.ro.local
+                0x00000000000402b0      0x1c8 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.data     0x0000000000040478      0x708 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.note.gnu.property
+                0x0000000000040b80       0x20
+ .note.gnu.property
+                0x0000000000040b80       0x20 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.note.gnu.build-id
+                0x0000000000040ba0       0x24
+ .note.gnu.build-id
+                0x0000000000040ba0       0x24 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.dynamic        0x0000000000040bc8      0x1a0
+ *(.dynamic)
+ .dynamic       0x0000000000040bc8      0x1a0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                0x0000000000040bc8                _DYNAMIC
+
+.got            0x0000000000040d68      0xb08
+ *(.got)
+ .got           0x0000000000040d68      0xb08 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ *(.igot)
+
+.got.plt        0x0000000000041870       0x18
+ *(.got.plt)
+ .got.plt       0x0000000000041870       0x18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                0x0000000000041870                _GLOBAL_OFFSET_TABLE_
+ *(.igot.plt)
+
+.ctors          0x0000000000041888       0x10
+                0x0000000000041888                __CTOR_LIST__ = .
+                0x0000000000041888        0x8 QUAD 0x0 (((__CTOR_END__ - __CTOR_LIST__) / 0x8) - 0x2)
+ *(.ctors)
+                0x0000000000041890        0x8 QUAD 0x0
+                0x0000000000041898                __CTOR_END__ = .
+
+.dtors          0x0000000000041898       0x10
+                0x0000000000041898                __DTOR_LIST__ = .
+                0x0000000000041898        0x8 QUAD 0x0 (((__DTOR_END__ - __DTOR_LIST__) / 0x8) - 0x2)
+ *(.dtors)
+                0x00000000000418a0        0x8 QUAD 0x0
+                0x00000000000418a8                __DTOR_END__ = .
+
+.init_array     0x00000000000418a8       0x18
+                0x00000000000418a8                __init_array_start = .
+                0x00000000000418a8                __INIT_ARRAY_LIST__ = .
+                0x00000000000418a8        0x8 QUAD 0x1 (((__INIT_ARRAY_END__ - __INIT_ARRAY_LIST__) / 0x8) - 0x2)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array)
+ .init_array    0x00000000000418b0        0x8 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+                0x00000000000418b8        0x8 QUAD 0x0
+                0x00000000000418c0                __INIT_ARRAY_END__ = .
+                0x00000000000418c0                __init_array_end = .
+
+.fini_array     0x00000000000418c0       0x18
+                0x00000000000418c0                __fini_array_start = .
+                0x00000000000418c0                __FINI_ARRAY_LIST__ = .
+                0x00000000000418c0        0x8 QUAD 0x1 (((__FINI_ARRAY_END__ - __FINI_ARRAY_LIST__) / 0x8) - 0x2)
+ *(.fini_array)
+ .fini_array    0x00000000000418c8        0x8 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ *(SORT_BY_NAME(.fini_array.*))
+                0x00000000000418d0        0x8 QUAD 0x0
+                0x00000000000418d8                __FINI_ARRAY_END__ = .
+                0x00000000000418d8                __fini_array_end = .
+
+.crecov         0x00000000000418d8       0x10
+                0x00000000000418d8                __CRECOV_LIST__ = .
+                0x00000000000418d8        0x8 QUAD 0x0 (((__CRECOV_END__ - __CRECOV_LIST__) / 0x8) - 0x2)
+ *(.crecov)
+                0x00000000000418e0        0x8 QUAD 0x0
+                0x00000000000418e8                __CRECOV_END__ = .
+
+.data           0x0000000000041900      0x7e8
+ *(.data*)
+ .data          0x0000000000041900        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .data.rel.ro   0x0000000000041900        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .data          0x0000000000041900        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ .data.rel.local
+                0x0000000000041900        0x8 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+                0x0000000000041900                __dso_handle
+ .data          0x0000000000041908        0x0 memcached/hash.pic.o
+ .data          0x0000000000041908        0x0 memcached/jenkins_hash.pic.o
+ .data          0x0000000000041908        0x0 memcached/murmur3_hash.pic.o
+ .data          0x0000000000041908        0x4 memcached/slabs.pic.o
+ .data          0x000000000004190c        0x0 memcached/items.pic.o
+ *fill*         0x000000000004190c        0x4 
+ .data.rel      0x0000000000041910       0x18 memcached/items.pic.o
+                0x0000000000041910                slab_automove_default
+ .data          0x0000000000041928        0xc memcached/assoc.pic.o
+                0x0000000000041928                hash_bulk_move
+                0x0000000000041930                hashpower
+ .data          0x0000000000041934        0x0 memcached/thread.pic.o
+ .data          0x0000000000041934        0x0 memcached/daemon.pic.o
+ .data          0x0000000000041934        0x0 memcached/stats_prefix.pic.o
+ .data          0x0000000000041934        0x0 memcached/util.pic.o
+ .data          0x0000000000041934        0x0 memcached/cache.pic.o
+ .data          0x0000000000041934        0x0 memcached/bipbuffer.pic.o
+ .data          0x0000000000041934        0x0 memcached/base64.pic.o
+ .data          0x0000000000041934        0x4 memcached/logger.pic.o
+ *fill*         0x0000000000041938        0x8 
+ .data.rel.ro.local
+                0x0000000000041940      0x100 memcached/logger.pic.o
+ .data          0x0000000000041a40        0x0 memcached/crawler.pic.o
+ .data.rel      0x0000000000041a40       0x18 memcached/crawler.pic.o
+                0x0000000000041a40                crawler_mod_regs
+ *fill*         0x0000000000041a58        0x8 
+ .data.rel.local
+                0x0000000000041a60       0x68 memcached/crawler.pic.o
+                0x0000000000041a60                crawler_metadump_mod
+                0x0000000000041aa0                crawler_expired_mod
+ .data          0x0000000000041ac8        0x0 memcached/itoa_ljust.pic.o
+ .data          0x0000000000041ac8        0x0 memcached/slab_automove.pic.o
+ .data          0x0000000000041ac8        0x0 memcached/authfile.pic.o
+ .data          0x0000000000041ac8        0x0 memcached/restart.pic.o
+ .data          0x0000000000041ac8        0x0 memcached/proto_text.pic.o
+ .data          0x0000000000041ac8        0x0 memcached/proto_bin.pic.o
+ *fill*         0x0000000000041ac8       0x18 
+ .data          0x0000000000041ae0      0x5e1 memcached/memcached.pic.o
+ *fill*         0x00000000000420c1        0xf 
+ .data.rel.local
+                0x00000000000420d0       0x18 memcached/memcached.pic.o
+ .data          0x00000000000420e8        0x0 cos_adapter/cos_mc_adapter.pic.o
+ .data          0x00000000000420e8        0x0 cos_memcached.pic.o
+ .data          0x00000000000420e8        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .data          0x00000000000420e8        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+ *(.ucap*)
+ *(.initonce*)
+ *(.initfile*)
+
+.tm_clone_table
+                0x00000000000420e8        0x0
+ .tm_clone_table
+                0x00000000000420e8        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ .tm_clone_table
+                0x00000000000420e8        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+
+.bss            0x0000000000042100    0x15464
+ *(.bss*)
+ .bss           0x0000000000042100        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .bss           0x0000000000042100        0x1 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ *fill*         0x0000000000042101        0x7 
+ .bss           0x0000000000042108        0x8 memcached/hash.pic.o
+                0x0000000000042108                hash
+ .bss           0x0000000000042110        0x0 memcached/jenkins_hash.pic.o
+ .bss           0x0000000000042110        0x0 memcached/murmur3_hash.pic.o
+ *fill*         0x0000000000042110       0x10 
+ .bss           0x0000000000042120      0xae0 memcached/slabs.pic.o
+ .bss           0x0000000000042c00     0xcd00 memcached/items.pic.o
+                0x0000000000042c00                stats_sizes_lock
+                0x0000000000042c20                cas_id_lock
+ .bss           0x000000000004f900       0xb0 memcached/assoc.pic.o
+ *fill*         0x000000000004f9b0       0x10 
+ .bss           0x000000000004f9c0     0x18d8 memcached/thread.pic.o
+                0x000000000004f9c0                item_lock_hashpower
+                0x000000000004f9d0                conn_lock
+                0x000000000004fa00                lru_locks
+ .bss           0x0000000000051298        0x0 memcached/daemon.pic.o
+ *fill*         0x0000000000051298        0x8 
+ .bss           0x00000000000512a0      0x820 memcached/stats_prefix.pic.o
+ .bss           0x0000000000051ac0      0xb00 memcached/util.pic.o
+ .bss           0x00000000000525c0       0x28 memcached/cache.pic.o
+                0x00000000000525c0                cache_error
+ .bss           0x00000000000525e8        0x0 memcached/bipbuffer.pic.o
+ .bss           0x00000000000525e8        0x0 memcached/base64.pic.o
+ *fill*         0x00000000000525e8       0x18 
+ .bss           0x0000000000052600      0x208 memcached/logger.pic.o
+                0x0000000000052600                watcher_count
+                0x0000000000052620                watchers_pollfds
+                0x00000000000526c0                watchers
+                0x0000000000052760                logger_key
+                0x0000000000052780                logger_stack_cond
+                0x00000000000527c0                logger_stack_lock
+ *fill*         0x0000000000052808       0x18 
+ .bss           0x0000000000052820     0x48c0 memcached/crawler.pic.o
+                0x0000000000052820                active_crawler_type
+                0x0000000000052840                active_crawler_mod
+ .bss           0x00000000000570e0        0x0 memcached/itoa_ljust.pic.o
+ .bss           0x00000000000570e0        0x0 memcached/slab_automove.pic.o
+ .bss           0x00000000000570e0      0x120 memcached/authfile.pic.o
+                0x00000000000570e0                main_auth_data
+                0x00000000000570e8                entry_cnt
+                0x0000000000057100                main_auth_entries
+ .bss           0x0000000000057200       0x24 memcached/restart.pic.o
+                0x0000000000057200                memory_file
+ .bss           0x0000000000057224        0x0 memcached/proto_text.pic.o
+ .bss           0x0000000000057224        0x0 memcached/proto_bin.pic.o
+ *fill*         0x0000000000057224       0x1c 
+ .bss           0x0000000000057240      0x324 memcached/memcached.pic.o
+                0x0000000000057240                current_time
+                0x0000000000057244                slab_rebalance_signal
+                0x0000000000057260                slab_rebal
+                0x00000000000572a8                conns
+                0x00000000000572b0                process_started
+                0x00000000000572c0                settings
+                0x00000000000573e0                stats_state
+                0x0000000000057420                stats
+ .bss           0x0000000000057564        0x0 cos_adapter/cos_mc_adapter.pic.o
+ .bss           0x0000000000057564        0x0 cos_memcached.pic.o
+ .bss           0x0000000000057564        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .bss           0x0000000000057564        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+                0x0000000000057564                __crt_static_heap_ptr = .
+LOAD memcached/hash.pic.o
+LOAD memcached/jenkins_hash.pic.o
+LOAD memcached/murmur3_hash.pic.o
+LOAD memcached/slabs.pic.o
+LOAD memcached/items.pic.o
+LOAD memcached/assoc.pic.o
+LOAD memcached/thread.pic.o
+LOAD memcached/daemon.pic.o
+LOAD memcached/stats_prefix.pic.o
+LOAD memcached/util.pic.o
+LOAD memcached/cache.pic.o
+LOAD memcached/bipbuffer.pic.o
+LOAD memcached/base64.pic.o
+LOAD memcached/logger.pic.o
+LOAD memcached/crawler.pic.o
+LOAD memcached/itoa_ljust.pic.o
+LOAD memcached/slab_automove.pic.o
+LOAD memcached/authfile.pic.o
+LOAD memcached/restart.pic.o
+LOAD memcached/proto_text.pic.o
+LOAD memcached/proto_bin.pic.o
+LOAD memcached/memcached.pic.o
+LOAD cos_adapter/cos_mc_adapter.pic.o
+LOAD cos_memcached.pic.o
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc.a
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc_s.so
+START GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/libgcc_s.so.1
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc.a
+END GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/libc.so
+START GROUP
+LOAD /lib/x86_64-linux-gnu/libc.so.6
+LOAD /usr/lib/x86_64-linux-gnu/libc_nonshared.a
+LOAD /lib64/ld-linux-x86-64.so.2
+END GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc.a
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc_s.so
+START GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/libgcc_s.so.1
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc.a
+END GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+OUTPUT(libmemcached.so elf64-x86-64)
+
+.dynbss         0x0000000000057564        0x0
+ .dynbss        0x0000000000057564        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.note.GNU-stack
+                0x0000000000000000        0x0
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/hash.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/jenkins_hash.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/murmur3_hash.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/slabs.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/items.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/assoc.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/thread.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/daemon.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/stats_prefix.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/util.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/cache.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/bipbuffer.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/base64.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/logger.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/crawler.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/itoa_ljust.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/slab_automove.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/authfile.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/restart.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/proto_text.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/proto_bin.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 memcached/memcached.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 cos_adapter/cos_mc_adapter.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 cos_memcached.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+.comment        0x0000000000000000       0x2d
+ .comment       0x0000000000000000       0x2d /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+                                         0x2e (size before relaxing)
+ .comment       0x000000000000002d       0x2e memcached/hash.pic.o
+ .comment       0x000000000000002d       0x2e memcached/jenkins_hash.pic.o
+ .comment       0x000000000000002d       0x2e memcached/murmur3_hash.pic.o
+ .comment       0x000000000000002d       0x2e memcached/slabs.pic.o
+ .comment       0x000000000000002d       0x2e memcached/items.pic.o
+ .comment       0x000000000000002d       0x2e memcached/assoc.pic.o
+ .comment       0x000000000000002d       0x2e memcached/thread.pic.o
+ .comment       0x000000000000002d       0x2e memcached/daemon.pic.o
+ .comment       0x000000000000002d       0x2e memcached/stats_prefix.pic.o
+ .comment       0x000000000000002d       0x2e memcached/util.pic.o
+ .comment       0x000000000000002d       0x2e memcached/cache.pic.o
+ .comment       0x000000000000002d       0x2e memcached/bipbuffer.pic.o
+ .comment       0x000000000000002d       0x2e memcached/base64.pic.o
+ .comment       0x000000000000002d       0x2e memcached/logger.pic.o
+ .comment       0x000000000000002d       0x2e memcached/crawler.pic.o
+ .comment       0x000000000000002d       0x2e memcached/itoa_ljust.pic.o
+ .comment       0x000000000000002d       0x2e memcached/slab_automove.pic.o
+ .comment       0x000000000000002d       0x2e memcached/authfile.pic.o
+ .comment       0x000000000000002d       0x2e memcached/restart.pic.o
+ .comment       0x000000000000002d       0x2e memcached/proto_text.pic.o
+ .comment       0x000000000000002d       0x2e memcached/proto_bin.pic.o
+ .comment       0x000000000000002d       0x2e memcached/memcached.pic.o
+ .comment       0x000000000000002d       0x2e cos_adapter/cos_mc_adapter.pic.o
+ .comment       0x000000000000002d       0x2e cos_memcached.pic.o
+ .comment       0x000000000000002d       0x2e /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+
+.debug_info     0x0000000000000000    0x4690c
+ .debug_info    0x0000000000000000     0x2f9a memcached/hash.pic.o
+ .debug_info    0x0000000000002f9a      0x202 memcached/jenkins_hash.pic.o
+ .debug_info    0x000000000000319c      0x31d memcached/murmur3_hash.pic.o
+ .debug_info    0x00000000000034b9     0x5c15 memcached/slabs.pic.o
+ .debug_info    0x00000000000090ce     0x89cd memcached/items.pic.o
+ .debug_info    0x0000000000011a9b     0x1535 memcached/assoc.pic.o
+ .debug_info    0x0000000000012fd0     0x5b08 memcached/thread.pic.o
+ .debug_info    0x0000000000018ad8      0x361 memcached/daemon.pic.o
+ .debug_info    0x0000000000018e39      0x9bd memcached/stats_prefix.pic.o
+ .debug_info    0x00000000000197f6      0xe8d memcached/util.pic.o
+ .debug_info    0x000000000001a683      0xfd5 memcached/cache.pic.o
+ .debug_info    0x000000000001b658      0x675 memcached/bipbuffer.pic.o
+ .debug_info    0x000000000001bccd      0x280 memcached/base64.pic.o
+ .debug_info    0x000000000001bf4d     0x247d memcached/logger.pic.o
+ .debug_info    0x000000000001e3ca     0x3d54 memcached/crawler.pic.o
+ .debug_info    0x000000000002211e      0xabf memcached/itoa_ljust.pic.o
+ .debug_info    0x0000000000022bdd      0x9d4 memcached/slab_automove.pic.o
+ .debug_info    0x00000000000235b1      0x8ae memcached/authfile.pic.o
+ .debug_info    0x0000000000023e5f     0x1a3c memcached/restart.pic.o
+ .debug_info    0x000000000002589b     0x91e0 memcached/proto_text.pic.o
+ .debug_info    0x000000000002ea7b     0x5ced memcached/proto_bin.pic.o
+ .debug_info    0x0000000000034768     0xf898 memcached/memcached.pic.o
+ .debug_info    0x0000000000044000      0x510 cos_adapter/cos_mc_adapter.pic.o
+ .debug_info    0x0000000000044510     0x23fc cos_memcached.pic.o
+
+.debug_abbrev   0x0000000000000000     0x6a97
+ .debug_abbrev  0x0000000000000000      0x3f2 memcached/hash.pic.o
+ .debug_abbrev  0x00000000000003f2      0x102 memcached/jenkins_hash.pic.o
+ .debug_abbrev  0x00000000000004f4      0x17c memcached/murmur3_hash.pic.o
+ .debug_abbrev  0x0000000000000670      0x7f2 memcached/slabs.pic.o
+ .debug_abbrev  0x0000000000000e62      0x8f1 memcached/items.pic.o
+ .debug_abbrev  0x0000000000001753      0x4ea memcached/assoc.pic.o
+ .debug_abbrev  0x0000000000001c3d      0x836 memcached/thread.pic.o
+ .debug_abbrev  0x0000000000002473      0x159 memcached/daemon.pic.o
+ .debug_abbrev  0x00000000000025cc      0x2d7 memcached/stats_prefix.pic.o
+ .debug_abbrev  0x00000000000028a3      0x30e memcached/util.pic.o
+ .debug_abbrev  0x0000000000002bb1      0x381 memcached/cache.pic.o
+ .debug_abbrev  0x0000000000002f32      0x213 memcached/bipbuffer.pic.o
+ .debug_abbrev  0x0000000000003145       0xfb memcached/base64.pic.o
+ .debug_abbrev  0x0000000000003240      0x612 memcached/logger.pic.o
+ .debug_abbrev  0x0000000000003852      0x740 memcached/crawler.pic.o
+ .debug_abbrev  0x0000000000003f92      0x1db memcached/itoa_ljust.pic.o
+ .debug_abbrev  0x000000000000416d      0x2e8 memcached/slab_automove.pic.o
+ .debug_abbrev  0x0000000000004455      0x1d6 memcached/authfile.pic.o
+ .debug_abbrev  0x000000000000462b      0x4f3 memcached/restart.pic.o
+ .debug_abbrev  0x0000000000004b1e      0x74c memcached/proto_text.pic.o
+ .debug_abbrev  0x000000000000526a      0x70b memcached/proto_bin.pic.o
+ .debug_abbrev  0x0000000000005975      0x928 memcached/memcached.pic.o
+ .debug_abbrev  0x000000000000629d      0x2a9 cos_adapter/cos_mc_adapter.pic.o
+ .debug_abbrev  0x0000000000006546      0x551 cos_memcached.pic.o
+
+.debug_loclists
+                0x0000000000000000    0x21007
+ .debug_loclists
+                0x0000000000000000     0x27c3 memcached/hash.pic.o
+ .debug_loclists
+                0x00000000000027c3      0x66b memcached/jenkins_hash.pic.o
+ .debug_loclists
+                0x0000000000002e2e      0x30f memcached/murmur3_hash.pic.o
+ .debug_loclists
+                0x000000000000313d     0x2f0e memcached/slabs.pic.o
+ .debug_loclists
+                0x000000000000604b     0x3dd6 memcached/items.pic.o
+ .debug_loclists
+                0x0000000000009e21      0x460 memcached/assoc.pic.o
+ .debug_loclists
+                0x000000000000a281     0x2155 memcached/thread.pic.o
+ .debug_loclists
+                0x000000000000c3d6       0xb0 memcached/daemon.pic.o
+ .debug_loclists
+                0x000000000000c486      0x415 memcached/stats_prefix.pic.o
+ .debug_loclists
+                0x000000000000c89b      0x895 memcached/util.pic.o
+ .debug_loclists
+                0x000000000000d130      0x551 memcached/cache.pic.o
+ .debug_loclists
+                0x000000000000d681      0x37c memcached/bipbuffer.pic.o
+ .debug_loclists
+                0x000000000000d9fd      0x595 memcached/base64.pic.o
+ .debug_loclists
+                0x000000000000df92      0xb63 memcached/logger.pic.o
+ .debug_loclists
+                0x000000000000eaf5      0xbe9 memcached/crawler.pic.o
+ .debug_loclists
+                0x000000000000f6de     0x1071 memcached/itoa_ljust.pic.o
+ .debug_loclists
+                0x000000000001074f      0x47e memcached/slab_automove.pic.o
+ .debug_loclists
+                0x0000000000010bcd      0x4cb memcached/authfile.pic.o
+ .debug_loclists
+                0x0000000000011098      0x782 memcached/restart.pic.o
+ .debug_loclists
+                0x000000000001181a     0x5e5a memcached/proto_text.pic.o
+ .debug_loclists
+                0x0000000000017674     0x1fde memcached/proto_bin.pic.o
+ .debug_loclists
+                0x0000000000019652     0x738a memcached/memcached.pic.o
+ .debug_loclists
+                0x00000000000209dc      0x139 cos_adapter/cos_mc_adapter.pic.o
+ .debug_loclists
+                0x0000000000020b15      0x4f2 cos_memcached.pic.o
+
+.debug_aranges  0x0000000000000000      0x4b0
+ .debug_aranges
+                0x0000000000000000       0x30 memcached/hash.pic.o
+ .debug_aranges
+                0x0000000000000030       0x30 memcached/jenkins_hash.pic.o
+ .debug_aranges
+                0x0000000000000060       0x30 memcached/murmur3_hash.pic.o
+ .debug_aranges
+                0x0000000000000090       0x30 memcached/slabs.pic.o
+ .debug_aranges
+                0x00000000000000c0       0x30 memcached/items.pic.o
+ .debug_aranges
+                0x00000000000000f0       0x30 memcached/assoc.pic.o
+ .debug_aranges
+                0x0000000000000120       0x40 memcached/thread.pic.o
+ .debug_aranges
+                0x0000000000000160       0x30 memcached/daemon.pic.o
+ .debug_aranges
+                0x0000000000000190       0x30 memcached/stats_prefix.pic.o
+ .debug_aranges
+                0x00000000000001c0       0x30 memcached/util.pic.o
+ .debug_aranges
+                0x00000000000001f0       0x30 memcached/cache.pic.o
+ .debug_aranges
+                0x0000000000000220       0x30 memcached/bipbuffer.pic.o
+ .debug_aranges
+                0x0000000000000250       0x30 memcached/base64.pic.o
+ .debug_aranges
+                0x0000000000000280       0x30 memcached/logger.pic.o
+ .debug_aranges
+                0x00000000000002b0       0x30 memcached/crawler.pic.o
+ .debug_aranges
+                0x00000000000002e0       0x30 memcached/itoa_ljust.pic.o
+ .debug_aranges
+                0x0000000000000310       0x30 memcached/slab_automove.pic.o
+ .debug_aranges
+                0x0000000000000340       0x30 memcached/authfile.pic.o
+ .debug_aranges
+                0x0000000000000370       0x30 memcached/restart.pic.o
+ .debug_aranges
+                0x00000000000003a0       0x40 memcached/proto_text.pic.o
+ .debug_aranges
+                0x00000000000003e0       0x30 memcached/proto_bin.pic.o
+ .debug_aranges
+                0x0000000000000410       0x40 memcached/memcached.pic.o
+ .debug_aranges
+                0x0000000000000450       0x30 cos_adapter/cos_mc_adapter.pic.o
+ .debug_aranges
+                0x0000000000000480       0x30 cos_memcached.pic.o
+
+.debug_rnglists
+                0x0000000000000000     0x39f4
+ .debug_rnglists
+                0x0000000000000000      0xa31 memcached/hash.pic.o
+ .debug_rnglists
+                0x0000000000000a31       0x26 memcached/jenkins_hash.pic.o
+ .debug_rnglists
+                0x0000000000000a57       0x3d memcached/murmur3_hash.pic.o
+ .debug_rnglists
+                0x0000000000000a94      0x3fe memcached/slabs.pic.o
+ .debug_rnglists
+                0x0000000000000e92      0x6b3 memcached/items.pic.o
+ .debug_rnglists
+                0x0000000000001545       0x58 memcached/assoc.pic.o
+ .debug_rnglists
+                0x000000000000159d      0x529 memcached/thread.pic.o
+ .debug_rnglists
+                0x0000000000001ac6       0x17 memcached/stats_prefix.pic.o
+ .debug_rnglists
+                0x0000000000001add       0x17 memcached/util.pic.o
+ .debug_rnglists
+                0x0000000000001af4       0xc6 memcached/cache.pic.o
+ .debug_rnglists
+                0x0000000000001bba       0x35 memcached/bipbuffer.pic.o
+ .debug_rnglists
+                0x0000000000001bef       0x6a memcached/logger.pic.o
+ .debug_rnglists
+                0x0000000000001c59      0x193 memcached/crawler.pic.o
+ .debug_rnglists
+                0x0000000000001dec      0x10c memcached/itoa_ljust.pic.o
+ .debug_rnglists
+                0x0000000000001ef8       0x3c memcached/slab_automove.pic.o
+ .debug_rnglists
+                0x0000000000001f34       0x9b memcached/authfile.pic.o
+ .debug_rnglists
+                0x0000000000001fcf       0x9a memcached/restart.pic.o
+ .debug_rnglists
+                0x0000000000002069      0x8ee memcached/proto_text.pic.o
+ .debug_rnglists
+                0x0000000000002957      0x3b9 memcached/proto_bin.pic.o
+ .debug_rnglists
+                0x0000000000002d10      0xc71 memcached/memcached.pic.o
+ .debug_rnglists
+                0x0000000000003981       0x21 cos_adapter/cos_mc_adapter.pic.o
+ .debug_rnglists
+                0x00000000000039a2       0x52 cos_memcached.pic.o
+
+.debug_line     0x0000000000000000    0x1bb2c
+ .debug_line    0x0000000000000000     0x1b66 memcached/hash.pic.o
+ .debug_line    0x0000000000001b66      0x486 memcached/jenkins_hash.pic.o
+ .debug_line    0x0000000000001fec      0x1c0 memcached/murmur3_hash.pic.o
+ .debug_line    0x00000000000021ac     0x23a1 memcached/slabs.pic.o
+ .debug_line    0x000000000000454d     0x3c53 memcached/items.pic.o
+ .debug_line    0x00000000000081a0      0x796 memcached/assoc.pic.o
+ .debug_line    0x0000000000008936     0x1b34 memcached/thread.pic.o
+ .debug_line    0x000000000000a46a      0x151 memcached/daemon.pic.o
+ .debug_line    0x000000000000a5bb      0x3e9 memcached/stats_prefix.pic.o
+ .debug_line    0x000000000000a9a4      0x909 memcached/util.pic.o
+ .debug_line    0x000000000000b2ad      0x66d memcached/cache.pic.o
+ .debug_line    0x000000000000b91a      0x3df memcached/bipbuffer.pic.o
+ .debug_line    0x000000000000bcf9      0x307 memcached/base64.pic.o
+ .debug_line    0x000000000000c000      0xad2 memcached/logger.pic.o
+ .debug_line    0x000000000000cad2      0xe59 memcached/crawler.pic.o
+ .debug_line    0x000000000000d92b      0x553 memcached/itoa_ljust.pic.o
+ .debug_line    0x000000000000de7e      0x41c memcached/slab_automove.pic.o
+ .debug_line    0x000000000000e29a      0x3c3 memcached/authfile.pic.o
+ .debug_line    0x000000000000e65d      0x7e4 memcached/restart.pic.o
+ .debug_line    0x000000000000ee41     0x3e7e memcached/proto_text.pic.o
+ .debug_line    0x0000000000012cbf     0x1b5e memcached/proto_bin.pic.o
+ .debug_line    0x000000000001481d     0x6cb7 memcached/memcached.pic.o
+ .debug_line    0x000000000001b4d4      0x160 cos_adapter/cos_mc_adapter.pic.o
+ .debug_line    0x000000000001b634      0x4f8 cos_memcached.pic.o
+
+.debug_str      0x0000000000000000     0x63fb
+ .debug_str     0x0000000000000000      0x9e7 memcached/hash.pic.o
+                                        0xaa9 (size before relaxing)
+ .debug_str     0x00000000000009e7        0x9 memcached/jenkins_hash.pic.o
+                                        0x1ca (size before relaxing)
+ .debug_str     0x00000000000009f0       0x21 memcached/murmur3_hash.pic.o
+                                        0x1d1 (size before relaxing)
+ .debug_str     0x0000000000000a11     0x16a1 memcached/slabs.pic.o
+                                       0x1eea (size before relaxing)
+ .debug_str     0x00000000000020b2      0xa64 memcached/items.pic.o
+                                       0x234f (size before relaxing)
+ .debug_str     0x0000000000002b16      0x200 memcached/assoc.pic.o
+                                        0xaa3 (size before relaxing)
+ .debug_str     0x0000000000002d16      0x513 memcached/thread.pic.o
+                                       0x1ef3 (size before relaxing)
+ .debug_str     0x0000000000003229       0x4d memcached/daemon.pic.o
+                                        0x20f (size before relaxing)
+ .debug_str     0x0000000000003276      0x12c memcached/stats_prefix.pic.o
+                                        0x415 (size before relaxing)
+ .debug_str     0x00000000000033a2      0x13c memcached/util.pic.o
+                                        0x3d8 (size before relaxing)
+ .debug_str     0x00000000000034de       0xc2 memcached/cache.pic.o
+                                        0x497 (size before relaxing)
+ .debug_str     0x00000000000035a0       0x8d memcached/bipbuffer.pic.o
+                                        0x277 (size before relaxing)
+ .debug_str     0x000000000000362d       0x3d memcached/base64.pic.o
+                                        0x192 (size before relaxing)
+ .debug_str     0x000000000000366a      0x46d memcached/logger.pic.o
+                                        0xffa (size before relaxing)
+ .debug_str     0x0000000000003ad7      0x39b memcached/crawler.pic.o
+                                       0x1d39 (size before relaxing)
+ .debug_str     0x0000000000003e72       0x44 memcached/itoa_ljust.pic.o
+                                        0x1e0 (size before relaxing)
+ .debug_str     0x0000000000003eb6       0xdf memcached/slab_automove.pic.o
+                                        0x73c (size before relaxing)
+ .debug_str     0x0000000000003f95      0x1dd memcached/authfile.pic.o
+                                        0x3fb (size before relaxing)
+ .debug_str     0x0000000000004172      0x1bb memcached/restart.pic.o
+                                        0xa0d (size before relaxing)
+ .debug_str     0x000000000000432d      0x58f memcached/proto_text.pic.o
+                                       0x1e28 (size before relaxing)
+ .debug_str     0x00000000000048bc      0xa4a memcached/proto_bin.pic.o
+                                       0x20b5 (size before relaxing)
+ .debug_str     0x0000000000005306      0xf67 memcached/memcached.pic.o
+                                       0x3c22 (size before relaxing)
+ .debug_str     0x000000000000626d       0xb2 cos_adapter/cos_mc_adapter.pic.o
+                                        0x319 (size before relaxing)
+ .debug_str     0x000000000000631f       0xdc cos_memcached.pic.o
+                                       0x13d9 (size before relaxing)
+
+.debug_line_str
+                0x0000000000000000      0xaf9
+ .debug_line_str
+                0x0000000000000000      0x228 memcached/hash.pic.o
+                                        0x2a4 (size before relaxing)
+ .debug_line_str
+                0x0000000000000228       0x19 memcached/jenkins_hash.pic.o
+                                        0x1e1 (size before relaxing)
+ .debug_line_str
+                0x0000000000000241       0x19 memcached/murmur3_hash.pic.o
+                                        0x176 (size before relaxing)
+ .debug_line_str
+                0x000000000000025a      0x3c2 memcached/slabs.pic.o
+                                        0x611 (size before relaxing)
+ .debug_line_str
+                0x000000000000061c       0x34 memcached/items.pic.o
+                                        0x62c (size before relaxing)
+ .debug_line_str
+                0x0000000000000650       0x12 memcached/assoc.pic.o
+                                        0x2a5 (size before relaxing)
+ .debug_line_str
+                0x0000000000000662       0x3d memcached/thread.pic.o
+                                        0x649 (size before relaxing)
+ .debug_line_str
+                0x000000000000069f       0x1b memcached/daemon.pic.o
+                                        0x25e (size before relaxing)
+ .debug_line_str
+                0x00000000000006ba       0x28 memcached/stats_prefix.pic.o
+                                        0x29c (size before relaxing)
+ .debug_line_str
+                0x00000000000006e2       0x21 memcached/util.pic.o
+                                        0x272 (size before relaxing)
+ .debug_line_str
+                0x0000000000000703       0xd0 memcached/cache.pic.o
+                                        0x491 (size before relaxing)
+ .debug_line_str
+                0x00000000000007d3       0x16 memcached/bipbuffer.pic.o
+                                        0x201 (size before relaxing)
+ .debug_line_str
+                0x00000000000007e9       0x13 memcached/base64.pic.o
+                                        0x164 (size before relaxing)
+ .debug_line_str
+                0x00000000000007fc       0x98 memcached/logger.pic.o
+                                        0x40f (size before relaxing)
+ .debug_line_str
+                0x0000000000000894       0x14 memcached/crawler.pic.o
+                                        0x618 (size before relaxing)
+ .debug_line_str
+                0x00000000000008a8       0x17 memcached/itoa_ljust.pic.o
+                                        0x1e4 (size before relaxing)
+ .debug_line_str
+                0x00000000000008bf       0x1a memcached/slab_automove.pic.o
+                                        0x29a (size before relaxing)
+ .debug_line_str
+                0x00000000000008d9       0x27 memcached/authfile.pic.o
+                                        0x289 (size before relaxing)
+ .debug_line_str
+                0x0000000000000900       0x25 memcached/restart.pic.o
+                                        0x33f (size before relaxing)
+ .debug_line_str
+                0x0000000000000925       0x2d memcached/proto_text.pic.o
+                                        0x63e (size before relaxing)
+ .debug_line_str
+                0x0000000000000952       0x16 memcached/proto_bin.pic.o
+                                        0x60a (size before relaxing)
+ .debug_line_str
+                0x0000000000000968       0x56 memcached/memcached.pic.o
+                                        0x774 (size before relaxing)
+ .debug_line_str
+                0x00000000000009be      0x107 cos_adapter/cos_mc_adapter.pic.o
+                                        0x445 (size before relaxing)
+ .debug_line_str
+                0x0000000000000ac5       0x34 cos_memcached.pic.o
+                                        0x5ed (size before relaxing)

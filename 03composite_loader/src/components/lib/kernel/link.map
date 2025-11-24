@@ -1,0 +1,422 @@
+
+Merging program properties
+
+
+As-needed library included to satisfy reference by file (symbol)
+
+libc.so.6                     cos_defkernel_api.pic.o (atol@@GLIBC_2.2.5)
+
+Discarded input sections
+
+ .note.gnu.property
+                0x0000000000000000       0x20 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ .note.gnu.property
+                0x0000000000000000       0x20 cos_defkernel_api.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 cos_kernel_api.pic.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .note.gnu.property
+                0x0000000000000000       0x20 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+                0x0000000000000000                . = 0x0
+
+.text           0x0000000000000000     0x7c57
+ *(.text*)
+ .text          0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .text          0x0000000000000000       0xb9 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ *fill*         0x00000000000000b9        0x7 
+ .text          0x00000000000000c0     0x14d0 cos_defkernel_api.pic.o
+                0x0000000000000120                cos_defcompinfo_curr_get
+                0x0000000000000150                cos_compinfo_get
+                0x00000000000001b0                cos_sched_aep_get
+                0x0000000000000210                cos_defcompinfo_sched_init_ext
+                0x0000000000000310                cos_defcompinfo_init_ext
+                0x0000000000000400                cos_defcompinfo_init
+                0x00000000000004e0                cos_defcompinfo_sched_init
+                0x0000000000000560                cos_defcompinfo_child_alloc
+                0x00000000000007b0                cos_defcompinfo_childid_init
+                0x0000000000000830                cos_initaep_alloc
+                0x0000000000000a10                cos_initaep_tcap_alloc
+                0x0000000000000bf0                cos_aep_alloc_ext
+                0x0000000000000e00                cos_aep_tcap_alloc_ext
+                0x0000000000001030                cos_aep_alloc
+                0x0000000000001270                cos_aep_tcap_alloc
+                0x00000000000014d0                cos_defswitch
+ .text          0x0000000000001590     0x66c7 cos_kernel_api.pic.o
+                0x0000000000001cd0                __round_to_pgt0_page
+                0x0000000000001cf0                __round_up_to_pgt0_page
+                0x0000000000001d10                __round_to_pgt1_page
+                0x0000000000001d20                __round_up_to_pgt1_page
+                0x0000000000001d40                __round_to_pgt2_page
+                0x0000000000001d50                __round_up_to_pgt2_page
+                0x0000000000001d70                cos_pgtbl_get_range
+                0x0000000000001db0                cos_pgtbl_round_to_page
+                0x0000000000001df0                cos_pgtbl_round_up_to_page
+                0x00000000000025a0                cos_meminfo_init
+                0x00000000000025d0                cos_compinfo_init
+                0x0000000000002780                cos_capid_bump_alloc
+                0x0000000000002890                cos_pgtbl_intern_alloc
+                0x0000000000002b80                cos_pgtbl_intern_expand
+                0x0000000000002ca0                cos_pgtbl_intern_expandwith
+                0x0000000000002d80                cos_meminfo_alloc
+                0x00000000000031e0                missing_captbl_node_expand
+                0x0000000000003710                cos_comp_capfrontier_update
+                0x0000000000003a80                cos_thd_id_alloc
+                0x0000000000003ac0                cos_ulk_page_alloc
+                0x0000000000003f40                cos_ulk_map_in
+                0x0000000000004010                cos_thd_alloc_ext
+                0x0000000000004090                cos_thd_alloc
+                0x00000000000041e0                cos_shared_kernel_page_alloc_at
+                0x0000000000004300                cos_shared_kernel_page_alloc
+                0x0000000000004450                cos_vm_kernel_page_create
+                0x0000000000004630                cos_vm_vmcs_alloc
+                0x0000000000004790                cos_vm_msr_bitmap_alloc
+                0x00000000000048f0                cos_vm_lapic_alloc
+                0x0000000000004a50                cos_vm_shared_region_alloc
+                0x0000000000004bb0                cos_vm_lapic_access_alloc
+                0x0000000000004d10                cos_vm_vmcb_alloc
+                0x0000000000004ec0                cos_initthd_alloc
+                0x0000000000005120                cos_captbl_alloc
+                0x00000000000052c0                cos_pgtbl_alloc
+                0x0000000000005470                cos_ulk_pgtbl_create
+                0x0000000000005820                cos_ulk_info_init
+                0x00000000000058c0                cos_comp_alloc_with
+                0x0000000000005940                cos_comp_alloc
+                0x0000000000005ad0                cos_comp_alloc_shared
+                0x0000000000005ba0                cos_compinfo_alloc
+                0x0000000000005df0                cos_sinv_alloc
+                0x0000000000005f90                cos_arcv_alloc
+                0x0000000000006140                cos_asnd_alloc
+                0x00000000000062d0                cos_hw_alloc
+                0x0000000000006450                cos_page_bump_allocn
+                0x00000000000064c0                cos_page_bump_allocn_aligned
+                0x0000000000006540                cos_page_bump_alloc
+                0x0000000000006570                cos_cap_cpy
+                0x0000000000006770                cos_cap_cpy_at
+                0x0000000000006850                cos_thd_switch
+                0x00000000000068b0                cos_thd_wakeup
+                0x0000000000006920                cos_sched_sync
+                0x0000000000006950                cos_switch
+                0x00000000000069c0                cos_sched_asnd
+                0x0000000000006a20                cos_asnd
+                0x0000000000006a80                cos_sched_rcv
+                0x0000000000006b30                cos_rcv
+                0x0000000000006bc0                cos_mem_aliasn_aligned
+                0x0000000000006d30                cos_mem_aliasn
+                0x0000000000006d60                cos_mem_alias
+                0x0000000000006d90                cos_mem_alias_at
+                0x0000000000006e70                cos_mem_alias_atn
+                0x0000000000006fb0                cos_mem_remove
+                0x0000000000007000                cos_mem_move
+                0x0000000000007110                cos_mem_move_at
+                0x00000000000071e0                cos_thd_mod
+                0x0000000000007240                cos_introspect
+                0x00000000000072a0                cos_tcap_alloc
+                0x0000000000007450                cos_tcap_transfer
+                0x00000000000074c0                cos_tcap_delegate
+                0x0000000000007540                cos_tcap_merge
+                0x00000000000075a0                cos_hw_attach
+                0x0000000000007600                cos_hw_detach
+                0x0000000000007660                cos_hw_cycles_per_usec
+                0x0000000000007710                cos_hw_tlb_lockdown
+                0x0000000000007780                cos_hw_l1flush
+                0x00000000000077e0                cos_hw_tlbflush
+                0x0000000000007840                cos_hw_tlbstall
+                0x00000000000078a0                cos_hw_tlbstall_recount
+                0x0000000000007900                cos_hw_cycles_thresh
+                0x0000000000007960                cos_hw_shutdown
+                0x00000000000079c0                cos_hw_map
+                0x0000000000007b40                cos_get_second_lvl
+                0x0000000000007b70                cos_cons_into_shared_pgtbl
+ .text          0x0000000000007c57        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .text          0x0000000000007c57        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+.init           0x0000000000007c58       0x1b
+ .init          0x0000000000007c58       0x16 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                0x0000000000007c58                _init
+ .init          0x0000000000007c6e        0x5 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+.fini           0x0000000000007c74        0xd
+ .fini          0x0000000000007c74        0x8 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                0x0000000000007c74                _fini
+ .fini          0x0000000000007c7c        0x5 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+.plt            0x0000000000007c90       0x10
+ .plt           0x0000000000007c90       0x10 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.plt.got        0x0000000000007ca0       0x10
+ .plt.got       0x0000000000007ca0       0x10 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.plt.sec        0x0000000000007cb0        0x0
+ .plt.sec       0x0000000000007cb0        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.rodata         0x0000000000007cb0     0x1748
+ *(.rodata*)
+ .rodata        0x0000000000007cb0      0x382 cos_defkernel_api.pic.o
+ *fill*         0x0000000000008032        0xe 
+ .rodata        0x0000000000008040     0x13b8 cos_kernel_api.pic.o
+
+.gnu.version_d  0x00000000000093f8        0x0
+ .gnu.version_d
+                0x00000000000093f8        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.gnu.version    0x00000000000093f8      0x102
+ .gnu.version   0x00000000000093f8      0x102 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.gnu.version_r  0x0000000000009500       0x20
+ .gnu.version_r
+                0x0000000000009500       0x20 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.dynsym         0x0000000000009520      0xc18
+ .dynsym        0x0000000000009520      0xc18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.dynstr         0x000000000000a138      0x977
+ .dynstr        0x000000000000a138      0x977 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.gnu.hash       0x000000000000aab0      0x3ec
+ .gnu.hash      0x000000000000aab0      0x3ec /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.eh_frame       0x000000000000aea0     0x14b0
+ *(.eh_frame*)
+ .eh_frame      0x000000000000aea0       0x40 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .eh_frame      0x000000000000aee0       0x18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                                         0x30 (size before relaxing)
+ .eh_frame      0x000000000000aef8        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .eh_frame      0x000000000000aef8      0x2c8 cos_defkernel_api.pic.o
+                                        0x2e0 (size before relaxing)
+ .eh_frame_hdr  0x000000000000b1c0      0x384 cos_defkernel_api.pic.o
+                0x000000000000b1c0                __GNU_EH_FRAME_HDR
+ *fill*         0x000000000000b544        0x4 
+ .eh_frame      0x000000000000b548      0xe04 cos_kernel_api.pic.o
+                                        0xe20 (size before relaxing)
+ .eh_frame      0x000000000000c34c        0x4 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+                0x000000000000d000                . = ALIGN (0x1000)
+
+.rela.plt       0x000000000000d000        0x0
+ *(.rela.plt)
+ .rela.plt      0x000000000000d000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.rela.dyn       0x000000000000d000      0xb58
+ *(.rela.dyn)
+ *(.rela.*)
+ .rela.got      0x000000000000d000      0x3d8 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.ifunc    0x000000000000d3d8        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.text     0x000000000000d3d8      0x738 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.data.rel.local
+                0x000000000000db10       0x18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.fini_array
+                0x000000000000db28       0x18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .rela.init_array
+                0x000000000000db40       0x18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.note.gnu.property
+                0x000000000000db58       0x20
+ .note.gnu.property
+                0x000000000000db58       0x20 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.note.gnu.build-id
+                0x000000000000db78       0x24
+ .note.gnu.build-id
+                0x000000000000db78       0x24 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.dynamic        0x000000000000dba0      0x1c0
+ *(.dynamic)
+ .dynamic       0x000000000000dba0      0x1c0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                0x000000000000dba0                _DYNAMIC
+
+.got            0x000000000000dd60      0x148
+ *(.got)
+ .got           0x000000000000dd60      0x148 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ *(.igot)
+
+.got.plt        0x000000000000dea8       0x18
+ *(.got.plt)
+ .got.plt       0x000000000000dea8       0x18 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+                0x000000000000dea8                _GLOBAL_OFFSET_TABLE_
+ *(.igot.plt)
+
+.ctors          0x000000000000dec0       0x10
+                0x000000000000dec0                __CTOR_LIST__ = .
+                0x000000000000dec0        0x8 QUAD 0x0 (((__CTOR_END__ - __CTOR_LIST__) / 0x8) - 0x2)
+ *(.ctors)
+                0x000000000000dec8        0x8 QUAD 0x0
+                0x000000000000ded0                __CTOR_END__ = .
+
+.dtors          0x000000000000ded0       0x10
+                0x000000000000ded0                __DTOR_LIST__ = .
+                0x000000000000ded0        0x8 QUAD 0x0 (((__DTOR_END__ - __DTOR_LIST__) / 0x8) - 0x2)
+ *(.dtors)
+                0x000000000000ded8        0x8 QUAD 0x0
+                0x000000000000dee0                __DTOR_END__ = .
+
+.init_array     0x000000000000dee0       0x18
+                0x000000000000dee0                __init_array_start = .
+                0x000000000000dee0                __INIT_ARRAY_LIST__ = .
+                0x000000000000dee0        0x8 QUAD 0x1 (((__INIT_ARRAY_END__ - __INIT_ARRAY_LIST__) / 0x8) - 0x2)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array)
+ .init_array    0x000000000000dee8        0x8 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+                0x000000000000def0        0x8 QUAD 0x0
+                0x000000000000def8                __INIT_ARRAY_END__ = .
+                0x000000000000def8                __init_array_end = .
+
+.fini_array     0x000000000000def8       0x18
+                0x000000000000def8                __fini_array_start = .
+                0x000000000000def8                __FINI_ARRAY_LIST__ = .
+                0x000000000000def8        0x8 QUAD 0x1 (((__FINI_ARRAY_END__ - __FINI_ARRAY_LIST__) / 0x8) - 0x2)
+ *(.fini_array)
+ .fini_array    0x000000000000df00        0x8 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ *(SORT_BY_NAME(.fini_array.*))
+                0x000000000000df08        0x8 QUAD 0x0
+                0x000000000000df10                __FINI_ARRAY_END__ = .
+                0x000000000000df10                __fini_array_end = .
+
+.crecov         0x000000000000df10       0x10
+                0x000000000000df10                __CRECOV_LIST__ = .
+                0x000000000000df10        0x8 QUAD 0x0 (((__CRECOV_END__ - __CRECOV_LIST__) / 0x8) - 0x2)
+ *(.crecov)
+                0x000000000000df18        0x8 QUAD 0x0
+                0x000000000000df20                __CRECOV_END__ = .
+
+.data           0x000000000000df40       0x84
+ *(.data*)
+ .data          0x000000000000df40        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .data.rel.ro   0x000000000000df40        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .data          0x000000000000df40        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ .data.rel.local
+                0x000000000000df40        0x8 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+                0x000000000000df40                __dso_handle
+ .data          0x000000000000df48        0x0 cos_defkernel_api.pic.o
+ *fill*         0x000000000000df48       0x38 
+ .data          0x000000000000df80       0x44 cos_kernel_api.pic.o
+                0x000000000000df80                __thdid_alloc
+ .data          0x000000000000dfc4        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .data          0x000000000000dfc4        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+ *(.ucap*)
+ *(.initonce*)
+ *(.initfile*)
+
+.tm_clone_table
+                0x000000000000dfc8        0x0
+ .tm_clone_table
+                0x000000000000dfc8        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ .tm_clone_table
+                0x000000000000dfc8        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+
+.bss            0x000000000000e000      0x184
+ *(.bss*)
+ .bss           0x000000000000e000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .bss           0x000000000000e000        0x1 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ *fill*         0x000000000000e001       0x1f 
+ .bss           0x000000000000e020      0x114 cos_defkernel_api.pic.o
+ *fill*         0x000000000000e134        0xc 
+ .bss           0x000000000000e140       0x44 cos_kernel_api.pic.o
+                0x000000000000e140                __cos_ulk_info
+ .bss           0x000000000000e184        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .bss           0x000000000000e184        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+                0x000000000000e184                __crt_static_heap_ptr = .
+LOAD cos_defkernel_api.pic.o
+LOAD cos_kernel_api.pic.o
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc.a
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc_s.so
+START GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/libgcc_s.so.1
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc.a
+END GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/libc.so
+START GROUP
+LOAD /lib/x86_64-linux-gnu/libc.so.6
+LOAD /usr/lib/x86_64-linux-gnu/libc_nonshared.a
+LOAD /lib64/ld-linux-x86-64.so.2
+END GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc.a
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc_s.so
+START GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/libgcc_s.so.1
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/libgcc.a
+END GROUP
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+LOAD /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+OUTPUT(libkernel.so elf64-x86-64)
+
+.dynbss         0x000000000000e184        0x0
+ .dynbss        0x000000000000e184        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+
+.note.GNU-stack
+                0x0000000000000000        0x0
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crti.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 cos_defkernel_api.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 cos_kernel_api.pic.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/crtn.o
+
+.comment        0x0000000000000000       0x2d
+ .comment       0x0000000000000000       0x2d /usr/lib/gcc/x86_64-linux-gnu/11/crtbeginS.o
+                                         0x2e (size before relaxing)
+ .comment       0x000000000000002d       0x2e cos_defkernel_api.pic.o
+ .comment       0x000000000000002d       0x2e cos_kernel_api.pic.o
+ .comment       0x000000000000002d       0x2e /usr/lib/gcc/x86_64-linux-gnu/11/crtendS.o
+
+.debug_info     0x0000000000000000    0x13208
+ .debug_info    0x0000000000000000     0x2773 cos_defkernel_api.pic.o
+ .debug_info    0x0000000000002773    0x10a95 cos_kernel_api.pic.o
+
+.debug_abbrev   0x0000000000000000      0xb7d
+ .debug_abbrev  0x0000000000000000      0x4cf cos_defkernel_api.pic.o
+ .debug_abbrev  0x00000000000004cf      0x6ae cos_kernel_api.pic.o
+
+.debug_loclists
+                0x0000000000000000     0xe716
+ .debug_loclists
+                0x0000000000000000     0x1403 cos_defkernel_api.pic.o
+ .debug_loclists
+                0x0000000000001403     0xd313 cos_kernel_api.pic.o
+
+.debug_aranges  0x0000000000000000       0x60
+ .debug_aranges
+                0x0000000000000000       0x30 cos_defkernel_api.pic.o
+ .debug_aranges
+                0x0000000000000030       0x30 cos_kernel_api.pic.o
+
+.debug_rnglists
+                0x0000000000000000     0x14b7
+ .debug_rnglists
+                0x0000000000000000      0x150 cos_defkernel_api.pic.o
+ .debug_rnglists
+                0x0000000000000150     0x1367 cos_kernel_api.pic.o
+
+.debug_line     0x0000000000000000     0x81ea
+ .debug_line    0x0000000000000000      0xf5b cos_defkernel_api.pic.o
+ .debug_line    0x0000000000000f5b     0x728f cos_kernel_api.pic.o
+
+.debug_str      0x0000000000000000     0x1ed8
+ .debug_str     0x0000000000000000      0xa21 cos_defkernel_api.pic.o
+                                        0xabb (size before relaxing)
+ .debug_str     0x0000000000000a21     0x14b7 cos_kernel_api.pic.o
+                                       0x1a66 (size before relaxing)
+
+.debug_line_str
+                0x0000000000000000      0x4dc
+ .debug_line_str
+                0x0000000000000000      0x443 cos_defkernel_api.pic.o
+                                        0x4c7 (size before relaxing)
+ .debug_line_str
+                0x0000000000000443       0x99 cos_kernel_api.pic.o
+                                        0x4c0 (size before relaxing)
