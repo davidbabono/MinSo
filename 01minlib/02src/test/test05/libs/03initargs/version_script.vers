@@ -1,0 +1,17 @@
+{
+  global:
+    args_get;
+    args_get_entry;
+    args_get_from;
+    args_iter;
+    args_iter_next;
+    args_key;
+    args_len;
+    args_value;
+    __initargs_root;
+    __tar_root;
+    _binary_crt_init_tar_start;
+    _binary_crt_init_tar_end;
+  local: *;
+};
+

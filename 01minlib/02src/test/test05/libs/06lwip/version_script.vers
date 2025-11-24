@@ -1,0 +1,30 @@
+DEFAULT {
+  global:
+    etharp_add_static_entry;
+    etharp_output;
+    ethernet_input;
+    lwip_htons;
+    lwip_init;
+    netif_add;
+    netif_set_default;
+    netif_set_link_up;
+    netif_set_up;
+    pbuf_alloc;
+    pbuf_free;
+    tcp_accept;
+    tcp_arg;
+    tcp_bind;
+    tcp_err;
+    tcp_listen_with_backlog;
+    tcp_new;
+    tcp_recv;
+    tcp_recved;
+    tcp_sent;
+    tcp_write;
+    udp_bind;
+    udp_new;
+    udp_recv;
+    udp_sendto_if;
+  local: *;
+};
+

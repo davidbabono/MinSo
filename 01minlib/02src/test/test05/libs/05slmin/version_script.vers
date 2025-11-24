@@ -1,0 +1,41 @@
+DEFAULT {
+  global:
+    __slm_global;
+    slm_cs_enter_contention;
+    slm_cs_exit_contention;
+    slm_get_cycs_per_usec;
+    slm_idle;
+    slm_init;
+    slm_ipi_event_dequeue;
+    slm_ipi_event_empty;
+    slm_ipi_percore_get;
+    slm_sched_fprr_block;
+    slm_sched_fprr_execution;
+    slm_sched_fprr_init;
+    slm_sched_fprr_schedule;
+    slm_sched_fprr_thd_deinit;
+    slm_sched_fprr_thd_init;
+    slm_sched_fprr_thd_update;
+    slm_sched_fprr_wakeup;
+    slm_sched_fprr_yield;
+    slm_sched_loop_nonblock;
+    slm_thd_block;
+    slm_thd_deinit;
+    slm_thd_init;
+    slm_thd_special;
+    slm_thd_wakeup;
+    slm_timer_quantum_add;
+    slm_timer_quantum_cancel;
+    slm_timer_quantum_expire;
+    slm_timer_quantum_init;
+    slm_timer_quantum_thd_deinit;
+    slm_timer_quantum_thd_init;
+    threads;
+    slm_ipi_percore_data;
+    slm_thd_sched_wakeup;
+    slm_thd_event_reset;
+    slm_idle_iteration;
+    slm_idle_comp_initialization;
+  local: *;
+};
+

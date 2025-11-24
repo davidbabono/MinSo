@@ -1,0 +1,535 @@
+[INFO] Validating component input files...
+[OK] Component found: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/real_test/vsftpd/vsftpd-3.0.3/vsftpd
+[INFO] Starting shrink process...
+[STEP] Analyzing 1 input file(s) for undefined symbols...
+[INFO] Scanning: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/real_test/vsftpd/vsftpd-3.0.3/vsftpd
+[INFO] Found 170 undefined symbols in /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/real_test/vsftpd/vsftpd-3.0.3/vsftpd
+  [UNDEF] BIO_ctrl (ver=OPENSSL_3.0.0)
+  [UNDEF] BIO_set_callback (ver=OPENSSL_3.0.0)
+  [UNDEF] EC_KEY_free (ver=OPENSSL_3.0.0)
+  [UNDEF] EC_KEY_new_by_curve_name (ver=OPENSSL_3.0.0)
+  [UNDEF] ERR_error_string (ver=OPENSSL_3.0.0)
+  [UNDEF] ERR_get_error (ver=OPENSSL_3.0.0)
+  [UNDEF] EVP_sha256 (ver=OPENSSL_3.0.0)
+  [UNDEF] OPENSSL_init_ssl (ver=OPENSSL_3.0.0)
+  [UNDEF] RAND_load_file (ver=OPENSSL_3.0.0)
+  [UNDEF] RAND_status (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CIPHER_get_name (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CIPHER_get_version (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_ctrl (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_load_verify_locations (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_new (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_set_cipher_list (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_set_client_CA_list (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_set_options (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_set_session_id_context (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_set_timeout (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_set_verify (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_use_PrivateKey_file (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_use_certificate_chain_file (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_accept (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_free (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_get1_peer_certificate (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_get_current_cipher (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_get_error (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_get_fd (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_get_rbio (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_get_shutdown (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_get_wbio (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_load_client_CA_file (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_new (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_peek (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_read (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_session_reused (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_set_fd (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_shutdown (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_write (ver=OPENSSL_3.0.0)
+  [UNDEF] TLS_server_method (ver=OPENSSL_3.0.0)
+  [UNDEF] X509_digest (ver=OPENSSL_3.0.0)
+  [UNDEF] X509_free (ver=OPENSSL_3.0.0)
+  [UNDEF] _ITM_deregisterTMCloneTable (ver=None)
+  [UNDEF] _ITM_registerTMCloneTable (ver=None)
+  [UNDEF] __ctype_b_loc (ver=GLIBC_2.3)
+  [UNDEF] __ctype_toupper_loc (ver=GLIBC_2.3)
+  [UNDEF] __cxa_finalize (ver=GLIBC_2.2.5)
+  [UNDEF] __errno_location (ver=GLIBC_2.2.5)
+  [UNDEF] __fdelt_chk (ver=GLIBC_2.15)
+  [UNDEF] __gmon_start__ (ver=None)
+  [UNDEF] __libc_start_main (ver=GLIBC_2.34)
+  [UNDEF] __open64_2 (ver=GLIBC_2.7)
+  [UNDEF] __snprintf_chk (ver=GLIBC_2.3.4)
+  [UNDEF] __stack_chk_fail (ver=GLIBC_2.4)
+  [UNDEF] __syslog_chk (ver=GLIBC_2.4)
+  [UNDEF] _exit (ver=GLIBC_2.2.5)
+  [UNDEF] accept (ver=GLIBC_2.2.5)
+  [UNDEF] access (ver=GLIBC_2.2.5)
+  [UNDEF] alarm (ver=GLIBC_2.2.5)
+  [UNDEF] bind (ver=GLIBC_2.2.5)
+  [UNDEF] chdir (ver=GLIBC_2.2.5)
+  [UNDEF] chmod (ver=GLIBC_2.2.5)
+  [UNDEF] chroot (ver=GLIBC_2.2.5)
+  [UNDEF] close (ver=GLIBC_2.2.5)
+  [UNDEF] closedir (ver=GLIBC_2.2.5)
+  [UNDEF] closelog (ver=GLIBC_2.2.5)
+  [UNDEF] connect (ver=GLIBC_2.2.5)
+  [UNDEF] crypt (ver=XCRYPT_2.0)
+  [UNDEF] dirfd (ver=GLIBC_2.2.5)
+  [UNDEF] dup2 (ver=GLIBC_2.2.5)
+  [UNDEF] endusershell (ver=GLIBC_2.2.5)
+  [UNDEF] endutxent (ver=GLIBC_2.2.5)
+  [UNDEF] fchmod (ver=GLIBC_2.2.5)
+  [UNDEF] fchown (ver=GLIBC_2.2.5)
+  [UNDEF] fcntl64 (ver=GLIBC_2.28)
+  [UNDEF] fork (ver=GLIBC_2.2.5)
+  [UNDEF] free (ver=GLIBC_2.2.5)
+  [UNDEF] fstat64 (ver=GLIBC_2.33)
+  [UNDEF] ftruncate64 (ver=GLIBC_2.2.5)
+  [UNDEF] getcwd (ver=GLIBC_2.2.5)
+  [UNDEF] getegid (ver=GLIBC_2.2.5)
+  [UNDEF] getenv (ver=GLIBC_2.2.5)
+  [UNDEF] geteuid (ver=GLIBC_2.2.5)
+  [UNDEF] getgrgid (ver=GLIBC_2.2.5)
+  [UNDEF] gethostbyname (ver=GLIBC_2.2.5)
+  [UNDEF] getpagesize (ver=GLIBC_2.2.5)
+  [UNDEF] getpeername (ver=GLIBC_2.2.5)
+  [UNDEF] getpgrp (ver=GLIBC_2.2.5)
+  [UNDEF] getpwnam (ver=GLIBC_2.2.5)
+  [UNDEF] getpwuid (ver=GLIBC_2.2.5)
+  [UNDEF] getsockname (ver=GLIBC_2.2.5)
+  [UNDEF] getsockopt (ver=GLIBC_2.2.5)
+  [UNDEF] getspnam (ver=GLIBC_2.2.5)
+  [UNDEF] gettimeofday (ver=GLIBC_2.2.5)
+  [UNDEF] getuid (ver=GLIBC_2.2.5)
+  [UNDEF] getusershell (ver=GLIBC_2.2.5)
+  [UNDEF] gmtime (ver=GLIBC_2.2.5)
+  [UNDEF] inet_aton (ver=GLIBC_2.2.5)
+  [UNDEF] inet_ntoa (ver=GLIBC_2.2.5)
+  [UNDEF] inet_ntop (ver=GLIBC_2.2.5)
+  [UNDEF] initgroups (ver=GLIBC_2.2.5)
+  [UNDEF] listen (ver=GLIBC_2.2.5)
+  [UNDEF] localtime (ver=GLIBC_2.2.5)
+  [UNDEF] lseek64 (ver=GLIBC_2.2.5)
+  [UNDEF] lstat64 (ver=GLIBC_2.33)
+  [UNDEF] malloc (ver=GLIBC_2.2.5)
+  [UNDEF] memcmp (ver=GLIBC_2.2.5)
+  [UNDEF] memcpy (ver=GLIBC_2.14)
+  [UNDEF] memset (ver=GLIBC_2.2.5)
+  [UNDEF] mkdir (ver=GLIBC_2.2.5)
+  [UNDEF] mktime (ver=GLIBC_2.2.5)
+  [UNDEF] mmap (ver=GLIBC_2.2.5)
+  [UNDEF] mprotect (ver=GLIBC_2.2.5)
+  [UNDEF] munmap (ver=GLIBC_2.2.5)
+  [UNDEF] nanosleep (ver=GLIBC_2.2.5)
+  [UNDEF] open64 (ver=GLIBC_2.2.5)
+  [UNDEF] opendir (ver=GLIBC_2.2.5)
+  [UNDEF] openlog (ver=GLIBC_2.2.5)
+  [UNDEF] prctl (ver=GLIBC_2.2.5)
+  [UNDEF] putenv (ver=GLIBC_2.2.5)
+  [UNDEF] pututxline (ver=GLIBC_2.2.5)
+  [UNDEF] qsort (ver=GLIBC_2.2.5)
+  [UNDEF] rand (ver=GLIBC_2.2.5)
+  [UNDEF] read (ver=GLIBC_2.2.5)
+  [UNDEF] readdir64 (ver=GLIBC_2.2.5)
+  [UNDEF] readlink (ver=GLIBC_2.2.5)
+  [UNDEF] realloc (ver=GLIBC_2.2.5)
+  [UNDEF] recv (ver=GLIBC_2.2.5)
+  [UNDEF] recvmsg (ver=GLIBC_2.2.5)
+  [UNDEF] rename (ver=GLIBC_2.2.5)
+  [UNDEF] rmdir (ver=GLIBC_2.2.5)
+  [UNDEF] select (ver=GLIBC_2.2.5)
+  [UNDEF] sendfile (ver=GLIBC_2.2.5)
+  [UNDEF] sendmsg (ver=GLIBC_2.2.5)
+  [UNDEF] setgid (ver=GLIBC_2.2.5)
+  [UNDEF] setgroups (ver=GLIBC_2.2.5)
+  [UNDEF] setregid (ver=GLIBC_2.2.5)
+  [UNDEF] setreuid (ver=GLIBC_2.2.5)
+  [UNDEF] setrlimit64 (ver=GLIBC_2.2.5)
+  [UNDEF] setsid (ver=GLIBC_2.2.5)
+  [UNDEF] setsockopt (ver=GLIBC_2.2.5)
+  [UNDEF] setuid (ver=GLIBC_2.2.5)
+  [UNDEF] setutxent (ver=GLIBC_2.2.5)
+  [UNDEF] shutdown (ver=GLIBC_2.2.5)
+  [UNDEF] sigaction (ver=GLIBC_2.2.5)
+  [UNDEF] sigaddset (ver=GLIBC_2.2.5)
+  [UNDEF] sigemptyset (ver=GLIBC_2.2.5)
+  [UNDEF] sigfillset (ver=GLIBC_2.2.5)
+  [UNDEF] sigprocmask (ver=GLIBC_2.2.5)
+  [UNDEF] socket (ver=GLIBC_2.2.5)
+  [UNDEF] socketpair (ver=GLIBC_2.2.5)
+  [UNDEF] srand (ver=GLIBC_2.2.5)
+  [UNDEF] stat64 (ver=GLIBC_2.33)
+  [UNDEF] strcmp (ver=GLIBC_2.2.5)
+  [UNDEF] strdup (ver=GLIBC_2.2.5)
+  [UNDEF] strftime (ver=GLIBC_2.2.5)
+  [UNDEF] strlen (ver=GLIBC_2.2.5)
+  [UNDEF] strncpy (ver=GLIBC_2.2.5)
+  [UNDEF] strtol (ver=GLIBC_2.2.5)
+  [UNDEF] syscall (ver=GLIBC_2.2.5)
+  [UNDEF] time (ver=GLIBC_2.2.5)
+  [UNDEF] tzset (ver=GLIBC_2.2.5)
+  [UNDEF] umask (ver=GLIBC_2.2.5)
+  [UNDEF] unlink (ver=GLIBC_2.2.5)
+  [UNDEF] updwtmpx (ver=GLIBC_2.2.5)
+  [UNDEF] utime (ver=GLIBC_2.2.5)
+  [UNDEF] wait (ver=GLIBC_2.2.5)
+  [UNDEF] waitpid (ver=GLIBC_2.2.5)
+  [UNDEF] write (ver=GLIBC_2.2.5)
+[STEP] Total undefined symbols so far: 170
+[STEP] Resolving symbols to providers...
+[Warning] Symbol OPENSSL_3.3.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[Warning] Symbol OPENSSL_3.2.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[Warning] Symbol OPENSSL_3.4.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[Warning] Symbol OPENSSL_3.5.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[Warning] Symbol OPENSSL_3.0.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[Warning] Symbol GLIBC_2.2.5 defined in multiple libraries: libc.so.6 and libcrypt.so.1
+[INFO] Mapped 165 symbols to shared libraries
+  [MAP] SSL_CTX_use_PrivateKey_file -> libssl.so.3
+  [MAP] getegid -> libc.so.6
+  [MAP] SSL_get_error -> libssl.so.3
+  [MAP] __errno_location -> libc.so.6
+  [MAP] BIO_set_callback -> libcrypto.so.3
+  [MAP] SSL_read -> libssl.so.3
+  [MAP] syscall -> libc.so.6
+  [MAP] tzset -> libc.so.6
+  [MAP] __ctype_toupper_loc -> libc.so.6
+  [MAP] bind -> libc.so.6
+  [MAP] pututxline -> libc.so.6
+  [MAP] __open64_2 -> libc.so.6
+  [MAP] endutxent -> libc.so.6
+  [MAP] SSL_CTX_set_verify -> libssl.so.3
+  [MAP] socket -> libc.so.6
+  [MAP] SSL_session_reused -> libssl.so.3
+  [MAP] endusershell -> libc.so.6
+  [MAP] fork -> libc.so.6
+  [MAP] BIO_ctrl -> libcrypto.so.3
+  [MAP] rand -> libc.so.6
+  [MAP] recvmsg -> libc.so.6
+  [MAP] nanosleep -> libc.so.6
+  [MAP] getpgrp -> libc.so.6
+  [MAP] accept -> libc.so.6
+  [MAP] sigfillset -> libc.so.6
+  [MAP] ERR_error_string -> libcrypto.so.3
+  [MAP] recv -> libc.so.6
+  [MAP] write -> libc.so.6
+  [MAP] rmdir -> libc.so.6
+  [MAP] getspnam -> libc.so.6
+  [MAP] SSL_get_shutdown -> libssl.so.3
+  [MAP] strlen -> libc.so.6
+  [MAP] inet_ntoa -> libc.so.6
+  [MAP] memcmp -> libc.so.6
+  [MAP] mkdir -> libc.so.6
+  [MAP] ftruncate64 -> libc.so.6
+  [MAP] fchmod -> libc.so.6
+  [MAP] unlink -> libc.so.6
+  [MAP] setutxent -> libc.so.6
+  [MAP] sigprocmask -> libc.so.6
+  [MAP] getuid -> libc.so.6
+  [MAP] getcwd -> libc.so.6
+  [MAP] strncpy -> libc.so.6
+  [MAP] SSL_get_current_cipher -> libssl.so.3
+  [MAP] X509_free -> libcrypto.so.3
+  [MAP] utime -> libc.so.6
+  [MAP] dirfd -> libc.so.6
+  [MAP] memset -> libc.so.6
+  [MAP] SSL_free -> libssl.so.3
+  [MAP] munmap -> libc.so.6
+  [MAP] SSL_get_wbio -> libssl.so.3
+  [MAP] geteuid -> libc.so.6
+  [MAP] SSL_CTX_set_timeout -> libssl.so.3
+  [MAP] readdir64 -> libc.so.6
+  [MAP] SSL_set_fd -> libssl.so.3
+  [MAP] __snprintf_chk -> libc.so.6
+  [MAP] rename -> libc.so.6
+  [MAP] mktime -> libc.so.6
+  [MAP] getpeername -> libc.so.6
+  [MAP] inet_aton -> libc.so.6
+  [MAP] localtime -> libc.so.6
+  [MAP] getsockopt -> libc.so.6
+  [MAP] setreuid -> libc.so.6
+  [MAP] SSL_CIPHER_get_version -> libssl.so.3
+  [MAP] waitpid -> libc.so.6
+  [MAP] setrlimit64 -> libc.so.6
+  [MAP] SSL_load_client_CA_file -> libssl.so.3
+  [MAP] SSL_CTX_use_certificate_chain_file -> libssl.so.3
+  [MAP] getpwnam -> libc.so.6
+  [MAP] strftime -> libc.so.6
+  [MAP] sendmsg -> libc.so.6
+  [MAP] setregid -> libc.so.6
+  [MAP] connect -> libc.so.6
+  [MAP] lseek64 -> libc.so.6
+  [MAP] gmtime -> libc.so.6
+  [MAP] openlog -> libc.so.6
+  [MAP] socketpair -> libc.so.6
+  [MAP] OPENSSL_init_ssl -> libssl.so.3
+  [MAP] SSL_CTX_ctrl -> libssl.so.3
+  [MAP] chmod -> libc.so.6
+  [MAP] time -> libc.so.6
+  [MAP] getsockname -> libc.so.6
+  [MAP] dup2 -> libc.so.6
+  [MAP] chroot -> libc.so.6
+  [MAP] SSL_peek -> libssl.so.3
+  [MAP] select -> libc.so.6
+  [MAP] srand -> libc.so.6
+  [MAP] SSL_CTX_set_cipher_list -> libssl.so.3
+  [MAP] closelog -> libc.so.6
+  [MAP] SSL_new -> libssl.so.3
+  [MAP] getusershell -> libc.so.6
+  [MAP] inet_ntop -> libc.so.6
+  [MAP] readlink -> libc.so.6
+  [MAP] SSL_CTX_set_client_CA_list -> libssl.so.3
+  [MAP] putenv -> libc.so.6
+  [MAP] SSL_CIPHER_get_name -> libssl.so.3
+  [MAP] __ctype_b_loc -> libc.so.6
+  [MAP] RAND_load_file -> libcrypto.so.3
+  [MAP] setsid -> libc.so.6
+  [MAP] __syslog_chk -> libc.so.6
+  [MAP] __stack_chk_fail -> libc.so.6
+  [MAP] SSL_shutdown -> libssl.so.3
+  [MAP] listen -> libc.so.6
+  [MAP] gethostbyname -> libc.so.6
+  [MAP] RAND_status -> libcrypto.so.3
+  [MAP] getpwuid -> libc.so.6
+  [MAP] free -> libc.so.6
+  [MAP] getenv -> libc.so.6
+  [MAP] wait -> libc.so.6
+  [MAP] initgroups -> libc.so.6
+  [MAP] sigemptyset -> libc.so.6
+  [MAP] SSL_CTX_load_verify_locations -> libssl.so.3
+  [MAP] sigaction -> libc.so.6
+  [MAP] X509_digest -> libcrypto.so.3
+  [MAP] prctl -> libc.so.6
+  [MAP] ERR_get_error -> libcrypto.so.3
+  [MAP] malloc -> libc.so.6
+  [MAP] SSL_get_rbio -> libssl.so.3
+  [MAP] shutdown -> libc.so.6
+  [MAP] crypt -> libcrypt.so.1
+  [MAP] strcmp -> libc.so.6
+  [MAP] strtol -> libc.so.6
+  [MAP] lstat64 -> libc.so.6
+  [MAP] SSL_CTX_new -> libssl.so.3
+  [MAP] read -> libc.so.6
+  [MAP] chdir -> libc.so.6
+  [MAP] opendir -> libc.so.6
+  [MAP] sendfile -> libc.so.6
+  [MAP] sigaddset -> libc.so.6
+  [MAP] updwtmpx -> libc.so.6
+  [MAP] __fdelt_chk -> libc.so.6
+  [MAP] mprotect -> libc.so.6
+  [MAP] closedir -> libc.so.6
+  [MAP] SSL_CTX_set_session_id_context -> libssl.so.3
+  [MAP] setgroups -> libc.so.6
+  [MAP] gettimeofday -> libc.so.6
+  [MAP] fcntl64 -> libc.so.6
+  [MAP] _exit -> libc.so.6
+  [MAP] realloc -> libc.so.6
+  [MAP] getgrgid -> libc.so.6
+  [MAP] access -> libc.so.6
+  [MAP] fchown -> libc.so.6
+  [MAP] EVP_sha256 -> libcrypto.so.3
+  [MAP] stat64 -> libc.so.6
+  [MAP] open64 -> libc.so.6
+  [MAP] mmap -> libc.so.6
+  [MAP] setgid -> libc.so.6
+  [MAP] umask -> libc.so.6
+  [MAP] setsockopt -> libc.so.6
+  [MAP] EC_KEY_free -> libcrypto.so.3
+  [MAP] getpagesize -> libc.so.6
+  [MAP] fstat64 -> libc.so.6
+  [MAP] strdup -> libc.so.6
+  [MAP] SSL_get_fd -> libssl.so.3
+  [MAP] SSL_get1_peer_certificate -> libssl.so.3
+  [MAP] SSL_accept -> libssl.so.3
+  [MAP] SSL_CTX_set_options -> libssl.so.3
+  [MAP] setuid -> libc.so.6
+  [MAP] alarm -> libc.so.6
+  [MAP] qsort -> libc.so.6
+  [MAP] SSL_write -> libssl.so.3
+  [MAP] EC_KEY_new_by_curve_name -> libcrypto.so.3
+  [MAP] close -> libc.so.6
+  [MAP] TLS_server_method -> libssl.so.3
+  [MAP] __cxa_finalize -> libc.so.6
+[DEBUG] Final symbol list for each provider:
+  Provider: libssl.so.3
+    [EXPORTED] OPENSSL_init_ssl (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CIPHER_get_name (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CIPHER_get_version (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_ctrl (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_load_verify_locations (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_new (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_cipher_list (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_client_CA_list (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_options (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_session_id_context (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_timeout (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_verify (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_use_PrivateKey_file (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_use_certificate_chain_file (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_accept (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_free (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get1_peer_certificate (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_current_cipher (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_error (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_fd (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_rbio (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_shutdown (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_wbio (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_load_client_CA_file (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_new (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_peek (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_read (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_session_reused (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_set_fd (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_shutdown (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_write (ver=OPENSSL_3.0.0)
+    [EXPORTED] TLS_server_method (ver=OPENSSL_3.0.0)
+  Provider: libc.so.6
+    [EXPORTED] __ctype_b_loc (ver=GLIBC_2.3)
+    [EXPORTED] __ctype_toupper_loc (ver=GLIBC_2.3)
+    [EXPORTED] __cxa_finalize (ver=GLIBC_2.2.5)
+    [EXPORTED] __errno_location (ver=GLIBC_2.2.5)
+    [EXPORTED] __fdelt_chk (ver=GLIBC_2.15)
+    [EXPORTED] __open64_2 (ver=GLIBC_2.7)
+    [EXPORTED] __snprintf_chk (ver=GLIBC_2.3.4)
+    [EXPORTED] __stack_chk_fail (ver=GLIBC_2.4)
+    [EXPORTED] __syslog_chk (ver=GLIBC_2.4)
+    [EXPORTED] _exit (ver=GLIBC_2.2.5)
+    [EXPORTED] accept (ver=GLIBC_2.2.5)
+    [EXPORTED] access (ver=GLIBC_2.2.5)
+    [EXPORTED] alarm (ver=GLIBC_2.2.5)
+    [EXPORTED] bind (ver=GLIBC_2.2.5)
+    [EXPORTED] chdir (ver=GLIBC_2.2.5)
+    [EXPORTED] chmod (ver=GLIBC_2.2.5)
+    [EXPORTED] chroot (ver=GLIBC_2.2.5)
+    [EXPORTED] close (ver=GLIBC_2.2.5)
+    [EXPORTED] closedir (ver=GLIBC_2.2.5)
+    [EXPORTED] closelog (ver=GLIBC_2.2.5)
+    [EXPORTED] connect (ver=GLIBC_2.2.5)
+    [EXPORTED] dirfd (ver=GLIBC_2.2.5)
+    [EXPORTED] dup2 (ver=GLIBC_2.2.5)
+    [EXPORTED] endusershell (ver=GLIBC_2.2.5)
+    [EXPORTED] endutxent (ver=GLIBC_2.2.5)
+    [EXPORTED] fchmod (ver=GLIBC_2.2.5)
+    [EXPORTED] fchown (ver=GLIBC_2.2.5)
+    [EXPORTED] fcntl64 (ver=GLIBC_2.28)
+    [EXPORTED] fork (ver=GLIBC_2.2.5)
+    [EXPORTED] free (ver=GLIBC_2.2.5)
+    [EXPORTED] fstat64 (ver=GLIBC_2.33)
+    [EXPORTED] ftruncate64 (ver=GLIBC_2.2.5)
+    [EXPORTED] getcwd (ver=GLIBC_2.2.5)
+    [EXPORTED] getegid (ver=GLIBC_2.2.5)
+    [EXPORTED] getenv (ver=GLIBC_2.2.5)
+    [EXPORTED] geteuid (ver=GLIBC_2.2.5)
+    [EXPORTED] getgrgid (ver=GLIBC_2.2.5)
+    [EXPORTED] gethostbyname (ver=GLIBC_2.2.5)
+    [EXPORTED] getpagesize (ver=GLIBC_2.2.5)
+    [EXPORTED] getpeername (ver=GLIBC_2.2.5)
+    [EXPORTED] getpgrp (ver=GLIBC_2.2.5)
+    [EXPORTED] getpwnam (ver=GLIBC_2.2.5)
+    [EXPORTED] getpwuid (ver=GLIBC_2.2.5)
+    [EXPORTED] getsockname (ver=GLIBC_2.2.5)
+    [EXPORTED] getsockopt (ver=GLIBC_2.2.5)
+    [EXPORTED] getspnam (ver=GLIBC_2.2.5)
+    [EXPORTED] gettimeofday (ver=GLIBC_2.2.5)
+    [EXPORTED] getuid (ver=GLIBC_2.2.5)
+    [EXPORTED] getusershell (ver=GLIBC_2.2.5)
+    [EXPORTED] gmtime (ver=GLIBC_2.2.5)
+    [EXPORTED] inet_aton (ver=GLIBC_2.2.5)
+    [EXPORTED] inet_ntoa (ver=GLIBC_2.2.5)
+    [EXPORTED] inet_ntop (ver=GLIBC_2.2.5)
+    [EXPORTED] initgroups (ver=GLIBC_2.2.5)
+    [EXPORTED] listen (ver=GLIBC_2.2.5)
+    [EXPORTED] localtime (ver=GLIBC_2.2.5)
+    [EXPORTED] lseek64 (ver=GLIBC_2.2.5)
+    [EXPORTED] lstat64 (ver=GLIBC_2.33)
+    [EXPORTED] malloc (ver=GLIBC_2.2.5)
+    [EXPORTED] memcmp (ver=GLIBC_2.2.5)
+    [EXPORTED] memset (ver=GLIBC_2.2.5)
+    [EXPORTED] mkdir (ver=GLIBC_2.2.5)
+    [EXPORTED] mktime (ver=GLIBC_2.2.5)
+    [EXPORTED] mmap (ver=GLIBC_2.2.5)
+    [EXPORTED] mprotect (ver=GLIBC_2.2.5)
+    [EXPORTED] munmap (ver=GLIBC_2.2.5)
+    [EXPORTED] nanosleep (ver=GLIBC_2.2.5)
+    [EXPORTED] open64 (ver=GLIBC_2.2.5)
+    [EXPORTED] opendir (ver=GLIBC_2.2.5)
+    [EXPORTED] openlog (ver=GLIBC_2.2.5)
+    [EXPORTED] prctl (ver=GLIBC_2.2.5)
+    [EXPORTED] putenv (ver=GLIBC_2.2.5)
+    [EXPORTED] pututxline (ver=GLIBC_2.2.5)
+    [EXPORTED] qsort (ver=GLIBC_2.2.5)
+    [EXPORTED] rand (ver=GLIBC_2.2.5)
+    [EXPORTED] read (ver=GLIBC_2.2.5)
+    [EXPORTED] readdir64 (ver=GLIBC_2.2.5)
+    [EXPORTED] readlink (ver=GLIBC_2.2.5)
+    [EXPORTED] realloc (ver=GLIBC_2.2.5)
+    [EXPORTED] recv (ver=GLIBC_2.2.5)
+    [EXPORTED] recvmsg (ver=GLIBC_2.2.5)
+    [EXPORTED] rename (ver=GLIBC_2.2.5)
+    [EXPORTED] rmdir (ver=GLIBC_2.2.5)
+    [EXPORTED] select (ver=GLIBC_2.2.5)
+    [EXPORTED] sendfile (ver=GLIBC_2.2.5)
+    [EXPORTED] sendmsg (ver=GLIBC_2.2.5)
+    [EXPORTED] setgid (ver=GLIBC_2.2.5)
+    [EXPORTED] setgroups (ver=GLIBC_2.2.5)
+    [EXPORTED] setregid (ver=GLIBC_2.2.5)
+    [EXPORTED] setreuid (ver=GLIBC_2.2.5)
+    [EXPORTED] setrlimit64 (ver=GLIBC_2.2.5)
+    [EXPORTED] setsid (ver=GLIBC_2.2.5)
+    [EXPORTED] setsockopt (ver=GLIBC_2.2.5)
+    [EXPORTED] setuid (ver=GLIBC_2.2.5)
+    [EXPORTED] setutxent (ver=GLIBC_2.2.5)
+    [EXPORTED] shutdown (ver=GLIBC_2.2.5)
+    [EXPORTED] sigaction (ver=GLIBC_2.2.5)
+    [EXPORTED] sigaddset (ver=GLIBC_2.2.5)
+    [EXPORTED] sigemptyset (ver=GLIBC_2.2.5)
+    [EXPORTED] sigfillset (ver=GLIBC_2.2.5)
+    [EXPORTED] sigprocmask (ver=GLIBC_2.2.5)
+    [EXPORTED] socket (ver=GLIBC_2.2.5)
+    [EXPORTED] socketpair (ver=GLIBC_2.2.5)
+    [EXPORTED] srand (ver=GLIBC_2.2.5)
+    [EXPORTED] stat64 (ver=GLIBC_2.33)
+    [EXPORTED] strcmp (ver=GLIBC_2.2.5)
+    [EXPORTED] strdup (ver=GLIBC_2.2.5)
+    [EXPORTED] strftime (ver=GLIBC_2.2.5)
+    [EXPORTED] strlen (ver=GLIBC_2.2.5)
+    [EXPORTED] strncpy (ver=GLIBC_2.2.5)
+    [EXPORTED] strtol (ver=GLIBC_2.2.5)
+    [EXPORTED] syscall (ver=GLIBC_2.2.5)
+    [EXPORTED] time (ver=GLIBC_2.2.5)
+    [EXPORTED] tzset (ver=GLIBC_2.2.5)
+    [EXPORTED] umask (ver=GLIBC_2.2.5)
+    [EXPORTED] unlink (ver=GLIBC_2.2.5)
+    [EXPORTED] updwtmpx (ver=GLIBC_2.2.5)
+    [EXPORTED] utime (ver=GLIBC_2.2.5)
+    [EXPORTED] wait (ver=GLIBC_2.2.5)
+    [EXPORTED] waitpid (ver=GLIBC_2.2.5)
+    [EXPORTED] write (ver=GLIBC_2.2.5)
+  Provider: libcrypto.so.3
+    [EXPORTED] BIO_ctrl (ver=OPENSSL_3.0.0)
+    [EXPORTED] BIO_set_callback (ver=OPENSSL_3.0.0)
+    [EXPORTED] EC_KEY_free (ver=OPENSSL_3.0.0)
+    [EXPORTED] EC_KEY_new_by_curve_name (ver=OPENSSL_3.0.0)
+    [EXPORTED] ERR_error_string (ver=OPENSSL_3.0.0)
+    [EXPORTED] ERR_get_error (ver=OPENSSL_3.0.0)
+    [EXPORTED] EVP_sha256 (ver=OPENSSL_3.0.0)
+    [EXPORTED] RAND_load_file (ver=OPENSSL_3.0.0)
+    [EXPORTED] RAND_status (ver=OPENSSL_3.0.0)
+    [EXPORTED] X509_digest (ver=OPENSSL_3.0.0)
+    [EXPORTED] X509_free (ver=OPENSSL_3.0.0)
+  Provider: libcrypt.so.1
+    [EXPORTED] crypt (ver=XCRYPT_2.0)
+[STEP] Patching undefined symbols with version info from original shared libraries...
+  [PATCH] _ITM_deregisterTMCloneTable -> version None
+  [PATCH] __gmon_start__ -> version None
+  [PATCH] _ITM_registerTMCloneTable -> version None
+  [PATCH] _ITM_deregisterTMCloneTable -> version None
+  [PATCH] __gmon_start__ -> version None
+  [PATCH] _ITM_registerTMCloneTable -> version None
+  [PATCH] _ITM_deregisterTMCloneTable -> version None
+  [PATCH] __gmon_start__ -> version None
+  [PATCH] _ITM_registerTMCloneTable -> version None
+[STEP] Preparing to rebuild 4 shared libraries
+[INFO] Processing provider: libssl.so.3
+[INFO] Extracting and merging archive: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/libssl.a
+[OK] Merged object created: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/libssl_custom.o
+[INFO] Rebuilding shared library: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/shrunk_libssl.so.3

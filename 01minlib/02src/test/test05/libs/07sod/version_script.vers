@@ -1,0 +1,13 @@
+DEFAULT {
+  global:
+    sod_canny_edge_image;
+    sod_dilate_image;
+    sod_image_blob_boxes_release;
+    sod_image_draw_bbox_width;
+    sod_image_find_blobs;
+    sod_resize_image;
+    sod_rotate_image;
+    sod_threshold_image;
+  local: *;
+};
+

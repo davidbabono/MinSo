@@ -1,0 +1,3444 @@
+[INFO] Validating component input files...
+[OK] Component found: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/real_test/vsftpd/vsftpd-3.0.3/vsftpd
+[INFO] Starting shrink process...
+[STEP] Analyzing 1 input file(s) for undefined symbols...
+[INFO] Scanning: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/real_test/vsftpd/vsftpd-3.0.3/vsftpd
+[INFO] Found 170 undefined symbols in /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/real_test/vsftpd/vsftpd-3.0.3/vsftpd
+  [UNDEF] BIO_ctrl (ver=OPENSSL_3.0.0)
+  [UNDEF] BIO_set_callback (ver=OPENSSL_3.0.0)
+  [UNDEF] EC_KEY_free (ver=OPENSSL_3.0.0)
+  [UNDEF] EC_KEY_new_by_curve_name (ver=OPENSSL_3.0.0)
+  [UNDEF] ERR_error_string (ver=OPENSSL_3.0.0)
+  [UNDEF] ERR_get_error (ver=OPENSSL_3.0.0)
+  [UNDEF] EVP_sha256 (ver=OPENSSL_3.0.0)
+  [UNDEF] OPENSSL_init_ssl (ver=OPENSSL_3.0.0)
+  [UNDEF] RAND_load_file (ver=OPENSSL_3.0.0)
+  [UNDEF] RAND_status (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CIPHER_get_name (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CIPHER_get_version (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_ctrl (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_load_verify_locations (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_new (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_set_cipher_list (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_set_client_CA_list (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_set_options (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_set_session_id_context (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_set_timeout (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_set_verify (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_use_PrivateKey_file (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_CTX_use_certificate_chain_file (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_accept (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_free (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_get1_peer_certificate (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_get_current_cipher (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_get_error (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_get_fd (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_get_rbio (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_get_shutdown (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_get_wbio (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_load_client_CA_file (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_new (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_peek (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_read (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_session_reused (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_set_fd (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_shutdown (ver=OPENSSL_3.0.0)
+  [UNDEF] SSL_write (ver=OPENSSL_3.0.0)
+  [UNDEF] TLS_server_method (ver=OPENSSL_3.0.0)
+  [UNDEF] X509_digest (ver=OPENSSL_3.0.0)
+  [UNDEF] X509_free (ver=OPENSSL_3.0.0)
+  [UNDEF] _ITM_deregisterTMCloneTable (ver=None)
+  [UNDEF] _ITM_registerTMCloneTable (ver=None)
+  [UNDEF] __ctype_b_loc (ver=GLIBC_2.3)
+  [UNDEF] __ctype_toupper_loc (ver=GLIBC_2.3)
+  [UNDEF] __cxa_finalize (ver=GLIBC_2.2.5)
+  [UNDEF] __errno_location (ver=GLIBC_2.2.5)
+  [UNDEF] __fdelt_chk (ver=GLIBC_2.15)
+  [UNDEF] __gmon_start__ (ver=None)
+  [UNDEF] __libc_start_main (ver=GLIBC_2.34)
+  [UNDEF] __open64_2 (ver=GLIBC_2.7)
+  [UNDEF] __snprintf_chk (ver=GLIBC_2.3.4)
+  [UNDEF] __stack_chk_fail (ver=GLIBC_2.4)
+  [UNDEF] __syslog_chk (ver=GLIBC_2.4)
+  [UNDEF] _exit (ver=GLIBC_2.2.5)
+  [UNDEF] accept (ver=GLIBC_2.2.5)
+  [UNDEF] access (ver=GLIBC_2.2.5)
+  [UNDEF] alarm (ver=GLIBC_2.2.5)
+  [UNDEF] bind (ver=GLIBC_2.2.5)
+  [UNDEF] chdir (ver=GLIBC_2.2.5)
+  [UNDEF] chmod (ver=GLIBC_2.2.5)
+  [UNDEF] chroot (ver=GLIBC_2.2.5)
+  [UNDEF] close (ver=GLIBC_2.2.5)
+  [UNDEF] closedir (ver=GLIBC_2.2.5)
+  [UNDEF] closelog (ver=GLIBC_2.2.5)
+  [UNDEF] connect (ver=GLIBC_2.2.5)
+  [UNDEF] crypt (ver=XCRYPT_2.0)
+  [UNDEF] dirfd (ver=GLIBC_2.2.5)
+  [UNDEF] dup2 (ver=GLIBC_2.2.5)
+  [UNDEF] endusershell (ver=GLIBC_2.2.5)
+  [UNDEF] endutxent (ver=GLIBC_2.2.5)
+  [UNDEF] fchmod (ver=GLIBC_2.2.5)
+  [UNDEF] fchown (ver=GLIBC_2.2.5)
+  [UNDEF] fcntl64 (ver=GLIBC_2.28)
+  [UNDEF] fork (ver=GLIBC_2.2.5)
+  [UNDEF] free (ver=GLIBC_2.2.5)
+  [UNDEF] fstat64 (ver=GLIBC_2.33)
+  [UNDEF] ftruncate64 (ver=GLIBC_2.2.5)
+  [UNDEF] getcwd (ver=GLIBC_2.2.5)
+  [UNDEF] getegid (ver=GLIBC_2.2.5)
+  [UNDEF] getenv (ver=GLIBC_2.2.5)
+  [UNDEF] geteuid (ver=GLIBC_2.2.5)
+  [UNDEF] getgrgid (ver=GLIBC_2.2.5)
+  [UNDEF] gethostbyname (ver=GLIBC_2.2.5)
+  [UNDEF] getpagesize (ver=GLIBC_2.2.5)
+  [UNDEF] getpeername (ver=GLIBC_2.2.5)
+  [UNDEF] getpgrp (ver=GLIBC_2.2.5)
+  [UNDEF] getpwnam (ver=GLIBC_2.2.5)
+  [UNDEF] getpwuid (ver=GLIBC_2.2.5)
+  [UNDEF] getsockname (ver=GLIBC_2.2.5)
+  [UNDEF] getsockopt (ver=GLIBC_2.2.5)
+  [UNDEF] getspnam (ver=GLIBC_2.2.5)
+  [UNDEF] gettimeofday (ver=GLIBC_2.2.5)
+  [UNDEF] getuid (ver=GLIBC_2.2.5)
+  [UNDEF] getusershell (ver=GLIBC_2.2.5)
+  [UNDEF] gmtime (ver=GLIBC_2.2.5)
+  [UNDEF] inet_aton (ver=GLIBC_2.2.5)
+  [UNDEF] inet_ntoa (ver=GLIBC_2.2.5)
+  [UNDEF] inet_ntop (ver=GLIBC_2.2.5)
+  [UNDEF] initgroups (ver=GLIBC_2.2.5)
+  [UNDEF] listen (ver=GLIBC_2.2.5)
+  [UNDEF] localtime (ver=GLIBC_2.2.5)
+  [UNDEF] lseek64 (ver=GLIBC_2.2.5)
+  [UNDEF] lstat64 (ver=GLIBC_2.33)
+  [UNDEF] malloc (ver=GLIBC_2.2.5)
+  [UNDEF] memcmp (ver=GLIBC_2.2.5)
+  [UNDEF] memcpy (ver=GLIBC_2.14)
+  [UNDEF] memset (ver=GLIBC_2.2.5)
+  [UNDEF] mkdir (ver=GLIBC_2.2.5)
+  [UNDEF] mktime (ver=GLIBC_2.2.5)
+  [UNDEF] mmap (ver=GLIBC_2.2.5)
+  [UNDEF] mprotect (ver=GLIBC_2.2.5)
+  [UNDEF] munmap (ver=GLIBC_2.2.5)
+  [UNDEF] nanosleep (ver=GLIBC_2.2.5)
+  [UNDEF] open64 (ver=GLIBC_2.2.5)
+  [UNDEF] opendir (ver=GLIBC_2.2.5)
+  [UNDEF] openlog (ver=GLIBC_2.2.5)
+  [UNDEF] prctl (ver=GLIBC_2.2.5)
+  [UNDEF] putenv (ver=GLIBC_2.2.5)
+  [UNDEF] pututxline (ver=GLIBC_2.2.5)
+  [UNDEF] qsort (ver=GLIBC_2.2.5)
+  [UNDEF] rand (ver=GLIBC_2.2.5)
+  [UNDEF] read (ver=GLIBC_2.2.5)
+  [UNDEF] readdir64 (ver=GLIBC_2.2.5)
+  [UNDEF] readlink (ver=GLIBC_2.2.5)
+  [UNDEF] realloc (ver=GLIBC_2.2.5)
+  [UNDEF] recv (ver=GLIBC_2.2.5)
+  [UNDEF] recvmsg (ver=GLIBC_2.2.5)
+  [UNDEF] rename (ver=GLIBC_2.2.5)
+  [UNDEF] rmdir (ver=GLIBC_2.2.5)
+  [UNDEF] select (ver=GLIBC_2.2.5)
+  [UNDEF] sendfile (ver=GLIBC_2.2.5)
+  [UNDEF] sendmsg (ver=GLIBC_2.2.5)
+  [UNDEF] setgid (ver=GLIBC_2.2.5)
+  [UNDEF] setgroups (ver=GLIBC_2.2.5)
+  [UNDEF] setregid (ver=GLIBC_2.2.5)
+  [UNDEF] setreuid (ver=GLIBC_2.2.5)
+  [UNDEF] setrlimit64 (ver=GLIBC_2.2.5)
+  [UNDEF] setsid (ver=GLIBC_2.2.5)
+  [UNDEF] setsockopt (ver=GLIBC_2.2.5)
+  [UNDEF] setuid (ver=GLIBC_2.2.5)
+  [UNDEF] setutxent (ver=GLIBC_2.2.5)
+  [UNDEF] shutdown (ver=GLIBC_2.2.5)
+  [UNDEF] sigaction (ver=GLIBC_2.2.5)
+  [UNDEF] sigaddset (ver=GLIBC_2.2.5)
+  [UNDEF] sigemptyset (ver=GLIBC_2.2.5)
+  [UNDEF] sigfillset (ver=GLIBC_2.2.5)
+  [UNDEF] sigprocmask (ver=GLIBC_2.2.5)
+  [UNDEF] socket (ver=GLIBC_2.2.5)
+  [UNDEF] socketpair (ver=GLIBC_2.2.5)
+  [UNDEF] srand (ver=GLIBC_2.2.5)
+  [UNDEF] stat64 (ver=GLIBC_2.33)
+  [UNDEF] strcmp (ver=GLIBC_2.2.5)
+  [UNDEF] strdup (ver=GLIBC_2.2.5)
+  [UNDEF] strftime (ver=GLIBC_2.2.5)
+  [UNDEF] strlen (ver=GLIBC_2.2.5)
+  [UNDEF] strncpy (ver=GLIBC_2.2.5)
+  [UNDEF] strtol (ver=GLIBC_2.2.5)
+  [UNDEF] syscall (ver=GLIBC_2.2.5)
+  [UNDEF] time (ver=GLIBC_2.2.5)
+  [UNDEF] tzset (ver=GLIBC_2.2.5)
+  [UNDEF] umask (ver=GLIBC_2.2.5)
+  [UNDEF] unlink (ver=GLIBC_2.2.5)
+  [UNDEF] updwtmpx (ver=GLIBC_2.2.5)
+  [UNDEF] utime (ver=GLIBC_2.2.5)
+  [UNDEF] wait (ver=GLIBC_2.2.5)
+  [UNDEF] waitpid (ver=GLIBC_2.2.5)
+  [UNDEF] write (ver=GLIBC_2.2.5)
+[STEP] Total undefined symbols so far: 170
+[STEP] Resolving symbols to providers...
+[Warning] Symbol OPENSSL_3.3.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[Warning] Symbol OPENSSL_3.2.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[Warning] Symbol OPENSSL_3.4.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[Warning] Symbol OPENSSL_3.5.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[Warning] Symbol OPENSSL_3.0.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[INFO] Mapped 43 symbols to shared libraries
+  [MAP] SSL_CTX_use_PrivateKey_file -> libssl.so.3
+  [MAP] SSL_get_error -> libssl.so.3
+  [MAP] BIO_set_callback -> libcrypto.so.3
+  [MAP] SSL_read -> libssl.so.3
+  [MAP] SSL_CTX_set_verify -> libssl.so.3
+  [MAP] SSL_session_reused -> libssl.so.3
+  [MAP] BIO_ctrl -> libcrypto.so.3
+  [MAP] ERR_error_string -> libcrypto.so.3
+  [MAP] SSL_get_shutdown -> libssl.so.3
+  [MAP] SSL_get_current_cipher -> libssl.so.3
+  [MAP] X509_free -> libcrypto.so.3
+  [MAP] SSL_free -> libssl.so.3
+  [MAP] SSL_get_wbio -> libssl.so.3
+  [MAP] SSL_CTX_set_timeout -> libssl.so.3
+  [MAP] SSL_set_fd -> libssl.so.3
+  [MAP] SSL_CIPHER_get_version -> libssl.so.3
+  [MAP] SSL_load_client_CA_file -> libssl.so.3
+  [MAP] SSL_CTX_use_certificate_chain_file -> libssl.so.3
+  [MAP] OPENSSL_init_ssl -> libssl.so.3
+  [MAP] SSL_CTX_ctrl -> libssl.so.3
+  [MAP] SSL_peek -> libssl.so.3
+  [MAP] SSL_CTX_set_cipher_list -> libssl.so.3
+  [MAP] SSL_new -> libssl.so.3
+  [MAP] SSL_CTX_set_client_CA_list -> libssl.so.3
+  [MAP] SSL_CIPHER_get_name -> libssl.so.3
+  [MAP] RAND_load_file -> libcrypto.so.3
+  [MAP] SSL_shutdown -> libssl.so.3
+  [MAP] RAND_status -> libcrypto.so.3
+  [MAP] SSL_CTX_load_verify_locations -> libssl.so.3
+  [MAP] X509_digest -> libcrypto.so.3
+  [MAP] ERR_get_error -> libcrypto.so.3
+  [MAP] SSL_get_rbio -> libssl.so.3
+  [MAP] SSL_CTX_new -> libssl.so.3
+  [MAP] SSL_CTX_set_session_id_context -> libssl.so.3
+  [MAP] EVP_sha256 -> libcrypto.so.3
+  [MAP] EC_KEY_free -> libcrypto.so.3
+  [MAP] SSL_get_fd -> libssl.so.3
+  [MAP] SSL_get1_peer_certificate -> libssl.so.3
+  [MAP] SSL_accept -> libssl.so.3
+  [MAP] SSL_CTX_set_options -> libssl.so.3
+  [MAP] SSL_write -> libssl.so.3
+  [MAP] EC_KEY_new_by_curve_name -> libcrypto.so.3
+  [MAP] TLS_server_method -> libssl.so.3
+[DEBUG] Final symbol list for each provider:
+  Provider: libssl.so.3
+    [EXPORTED] OPENSSL_init_ssl (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CIPHER_get_name (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CIPHER_get_version (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_ctrl (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_load_verify_locations (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_new (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_cipher_list (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_client_CA_list (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_options (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_session_id_context (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_timeout (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_verify (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_use_PrivateKey_file (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_use_certificate_chain_file (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_accept (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_free (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get1_peer_certificate (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_current_cipher (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_error (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_fd (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_rbio (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_shutdown (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_wbio (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_load_client_CA_file (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_new (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_peek (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_read (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_session_reused (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_set_fd (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_shutdown (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_write (ver=OPENSSL_3.0.0)
+    [EXPORTED] TLS_server_method (ver=OPENSSL_3.0.0)
+  Provider: libcrypto.so.3
+    [EXPORTED] BIO_ctrl (ver=OPENSSL_3.0.0)
+    [EXPORTED] BIO_set_callback (ver=OPENSSL_3.0.0)
+    [EXPORTED] EC_KEY_free (ver=OPENSSL_3.0.0)
+    [EXPORTED] EC_KEY_new_by_curve_name (ver=OPENSSL_3.0.0)
+    [EXPORTED] ERR_error_string (ver=OPENSSL_3.0.0)
+    [EXPORTED] ERR_get_error (ver=OPENSSL_3.0.0)
+    [EXPORTED] EVP_sha256 (ver=OPENSSL_3.0.0)
+    [EXPORTED] RAND_load_file (ver=OPENSSL_3.0.0)
+    [EXPORTED] RAND_status (ver=OPENSSL_3.0.0)
+    [EXPORTED] X509_digest (ver=OPENSSL_3.0.0)
+    [EXPORTED] X509_free (ver=OPENSSL_3.0.0)
+[STEP] Preparing to rebuild 2 shared libraries
+[INFO] Processing provider: libssl.so.3
+[INFO] Extracting and merging archive: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/libssl.a
+[OK] Merged object created: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/libssl_custom.o
+[INFO] Rebuilding shared library: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/shrunk_libssl.so.3
+[OK] Rebuilt library: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/shrunk_libssl.so.3
+[INFO] Processing provider: libcrypto.so.3
+[INFO] Extracting and merging archive: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/02crypto/libcrypto.a
+[OK] Merged object created: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/02crypto/libcrypto_custom.o
+[INFO] Rebuilding shared library: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/02crypto/shrunk_libcrypto.so.3
+[OK] Rebuilt library: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/02crypto/shrunk_libcrypto.so.3
+[STEP] Recursing shrink process...
+[STEP] Analyzing 2 input file(s) for undefined symbols...
+[INFO] Scanning: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/shrunk_libssl.so.3
+[INFO] Found 530 undefined symbols in /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/shrunk_libssl.so.3
+  [UNDEF] ASN1_ANY_it (ver=None)
+  [UNDEF] ASN1_OCTET_STRING_it (ver=None)
+  [UNDEF] ASN1_TYPE_get (ver=None)
+  [UNDEF] ASN1_item_d2i (ver=None)
+  [UNDEF] ASN1_item_free (ver=None)
+  [UNDEF] ASN1_item_i2d (ver=None)
+  [UNDEF] ASYNC_WAIT_CTX_free (ver=None)
+  [UNDEF] ASYNC_WAIT_CTX_new (ver=None)
+  [UNDEF] ASYNC_WAIT_CTX_set_callback (ver=None)
+  [UNDEF] ASYNC_get_current_job (ver=None)
+  [UNDEF] ASYNC_start_job (ver=None)
+  [UNDEF] BIO_ADDR_clear (ver=None)
+  [UNDEF] BIO_ADDR_copy (ver=None)
+  [UNDEF] BIO_ADDR_family (ver=None)
+  [UNDEF] BIO_ADDR_rawaddress (ver=None)
+  [UNDEF] BIO_ADDR_rawport (ver=None)
+  [UNDEF] BIO_clear_flags (ver=None)
+  [UNDEF] BIO_closesocket (ver=None)
+  [UNDEF] BIO_err_is_non_fatal (ver=None)
+  [UNDEF] BIO_f_buffer (ver=None)
+  [UNDEF] BIO_fd_non_fatal_error (ver=None)
+  [UNDEF] BIO_find_type (ver=None)
+  [UNDEF] BIO_free (ver=None)
+  [UNDEF] BIO_free_all (ver=None)
+  [UNDEF] BIO_get_retry_reason (ver=None)
+  [UNDEF] BIO_get_rpoll_descriptor (ver=None)
+  [UNDEF] BIO_get_wpoll_descriptor (ver=None)
+  [UNDEF] BIO_int_ctrl (ver=None)
+  [UNDEF] BIO_new (ver=None)
+  [UNDEF] BIO_new_file (ver=None)
+  [UNDEF] BIO_next (ver=None)
+  [UNDEF] BIO_pop (ver=None)
+  [UNDEF] BIO_push (ver=None)
+  [UNDEF] BIO_read (ver=None)
+  [UNDEF] BIO_recvmmsg (ver=None)
+  [UNDEF] BIO_s_datagram (ver=None)
+  [UNDEF] BIO_s_dgram_mem (ver=None)
+  [UNDEF] BIO_s_file (ver=None)
+  [UNDEF] BIO_s_mem (ver=None)
+  [UNDEF] BIO_s_null (ver=None)
+  [UNDEF] BIO_s_socket (ver=None)
+  [UNDEF] BIO_sendmmsg (ver=None)
+  [UNDEF] BIO_set_flags (ver=None)
+  [UNDEF] BIO_snprintf (ver=None)
+  [UNDEF] BIO_test_flags (ver=None)
+  [UNDEF] BIO_up_ref (ver=None)
+  [UNDEF] BIO_write (ver=None)
+  [UNDEF] BIO_write_ex (ver=None)
+  [UNDEF] BN_bin2bn (ver=None)
+  [UNDEF] BN_bn2bin (ver=None)
+  [UNDEF] BN_clear_free (ver=None)
+  [UNDEF] BN_dup (ver=None)
+  [UNDEF] BN_free (ver=None)
+  [UNDEF] BN_get_rfc2409_prime_1024 (ver=None)
+  [UNDEF] BN_get_rfc3526_prime_2048 (ver=None)
+  [UNDEF] BN_get_rfc3526_prime_3072 (ver=None)
+  [UNDEF] BN_get_rfc3526_prime_4096 (ver=None)
+  [UNDEF] BN_get_rfc3526_prime_8192 (ver=None)
+  [UNDEF] BN_is_zero (ver=None)
+  [UNDEF] BN_num_bits (ver=None)
+  [UNDEF] BN_ucmp (ver=None)
+  [UNDEF] BUF_MEM_free (ver=None)
+  [UNDEF] BUF_MEM_grow (ver=None)
+  [UNDEF] BUF_MEM_grow_clean (ver=None)
+  [UNDEF] BUF_MEM_new (ver=None)
+  [UNDEF] BUF_reverse (ver=None)
+  [UNDEF] COMP_CTX_free (ver=None)
+  [UNDEF] COMP_CTX_get_method (ver=None)
+  [UNDEF] COMP_CTX_new (ver=None)
+  [UNDEF] COMP_compress_block (ver=None)
+  [UNDEF] COMP_expand_block (ver=None)
+  [UNDEF] CONF_parse_list (ver=None)
+  [UNDEF] CRYPTO_THREAD_lock_free (ver=None)
+  [UNDEF] CRYPTO_THREAD_lock_new (ver=None)
+  [UNDEF] CRYPTO_THREAD_read_lock (ver=None)
+  [UNDEF] CRYPTO_THREAD_run_once (ver=None)
+  [UNDEF] CRYPTO_THREAD_unlock (ver=None)
+  [UNDEF] CRYPTO_THREAD_write_lock (ver=None)
+  [UNDEF] CRYPTO_clear_free (ver=None)
+  [UNDEF] CRYPTO_dup_ex_data (ver=None)
+  [UNDEF] CRYPTO_free (ver=None)
+  [UNDEF] CRYPTO_free_ex_data (ver=None)
+  [UNDEF] CRYPTO_get_ex_new_index (ver=None)
+  [UNDEF] CRYPTO_malloc (ver=None)
+  [UNDEF] CRYPTO_memcmp (ver=None)
+  [UNDEF] CRYPTO_memdup (ver=None)
+  [UNDEF] CRYPTO_new_ex_data (ver=None)
+  [UNDEF] CRYPTO_realloc (ver=None)
+  [UNDEF] CRYPTO_secure_free (ver=None)
+  [UNDEF] CRYPTO_secure_zalloc (ver=None)
+  [UNDEF] CRYPTO_strdup (ver=None)
+  [UNDEF] CRYPTO_strndup (ver=None)
+  [UNDEF] CRYPTO_zalloc (ver=None)
+  [UNDEF] CTLOG_STORE_free (ver=None)
+  [UNDEF] CTLOG_STORE_new_ex (ver=None)
+  [UNDEF] CT_POLICY_EVAL_CTX_free (ver=None)
+  [UNDEF] CT_POLICY_EVAL_CTX_new_ex (ver=None)
+  [UNDEF] CT_POLICY_EVAL_CTX_set1_cert (ver=None)
+  [UNDEF] CT_POLICY_EVAL_CTX_set1_issuer (ver=None)
+  [UNDEF] CT_POLICY_EVAL_CTX_set_shared_CTLOG_STORE (ver=None)
+  [UNDEF] CT_POLICY_EVAL_CTX_set_time (ver=None)
+  [UNDEF] EC_GROUP_get_curve_name (ver=None)
+  [UNDEF] EC_KEY_get0_group (ver=None)
+  [UNDEF] ENGINE_finish (ver=None)
+  [UNDEF] ENGINE_get_cipher (ver=None)
+  [UNDEF] ENGINE_get_cipher_engine (ver=None)
+  [UNDEF] ENGINE_get_digest (ver=None)
+  [UNDEF] ENGINE_get_digest_engine (ver=None)
+  [UNDEF] ENGINE_load_ssl_client_cert (ver=None)
+  [UNDEF] ERR_clear_error (ver=None)
+  [UNDEF] ERR_clear_last_mark (ver=None)
+  [UNDEF] ERR_count_to_mark (ver=None)
+  [UNDEF] ERR_new (ver=None)
+  [UNDEF] ERR_peek_error (ver=None)
+  [UNDEF] ERR_peek_last_error (ver=None)
+  [UNDEF] ERR_pop_to_mark (ver=None)
+  [UNDEF] ERR_set_debug (ver=None)
+  [UNDEF] ERR_set_error (ver=None)
+  [UNDEF] ERR_set_mark (ver=None)
+  [UNDEF] ERR_vset_error (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_ctrl (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_free (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_get0_cipher (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_get_block_size (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_get_iv_length (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_get_key_length (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_get_params (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_get_tag_length (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_new (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_set_params (ver=None)
+  [UNDEF] EVP_CIPHER_fetch (ver=None)
+  [UNDEF] EVP_CIPHER_free (ver=None)
+  [UNDEF] EVP_CIPHER_get0_provider (ver=None)
+  [UNDEF] EVP_CIPHER_get_block_size (ver=None)
+  [UNDEF] EVP_CIPHER_get_flags (ver=None)
+  [UNDEF] EVP_CIPHER_get_iv_length (ver=None)
+  [UNDEF] EVP_CIPHER_get_key_length (ver=None)
+  [UNDEF] EVP_CIPHER_get_mode (ver=None)
+  [UNDEF] EVP_CIPHER_get_params (ver=None)
+  [UNDEF] EVP_CIPHER_is_a (ver=None)
+  [UNDEF] EVP_CIPHER_up_ref (ver=None)
+  [UNDEF] EVP_Cipher (ver=None)
+  [UNDEF] EVP_CipherFinal_ex (ver=None)
+  [UNDEF] EVP_CipherInit_ex (ver=None)
+  [UNDEF] EVP_CipherUpdate (ver=None)
+  [UNDEF] EVP_DecryptFinal (ver=None)
+  [UNDEF] EVP_DecryptFinal_ex (ver=None)
+  [UNDEF] EVP_DecryptInit_ex (ver=None)
+  [UNDEF] EVP_DecryptUpdate (ver=None)
+  [UNDEF] EVP_Digest (ver=None)
+  [UNDEF] EVP_DigestFinal_ex (ver=None)
+  [UNDEF] EVP_DigestInit (ver=None)
+  [UNDEF] EVP_DigestInit_ex (ver=None)
+  [UNDEF] EVP_DigestSign (ver=None)
+  [UNDEF] EVP_DigestSignFinal (ver=None)
+  [UNDEF] EVP_DigestSignInit_ex (ver=None)
+  [UNDEF] EVP_DigestSignUpdate (ver=None)
+  [UNDEF] EVP_DigestUpdate (ver=None)
+  [UNDEF] EVP_DigestVerify (ver=None)
+  [UNDEF] EVP_DigestVerifyFinal (ver=None)
+  [UNDEF] EVP_DigestVerifyInit_ex (ver=None)
+  [UNDEF] EVP_DigestVerifyUpdate (ver=None)
+  [UNDEF] EVP_EncryptFinal (ver=None)
+  [UNDEF] EVP_EncryptFinal_ex (ver=None)
+  [UNDEF] EVP_EncryptInit_ex (ver=None)
+  [UNDEF] EVP_EncryptInit_ex2 (ver=None)
+  [UNDEF] EVP_EncryptUpdate (ver=None)
+  [UNDEF] EVP_KDF_CTX_free (ver=None)
+  [UNDEF] EVP_KDF_CTX_new (ver=None)
+  [UNDEF] EVP_KDF_derive (ver=None)
+  [UNDEF] EVP_KDF_fetch (ver=None)
+  [UNDEF] EVP_KDF_free (ver=None)
+  [UNDEF] EVP_KEYEXCH_fetch (ver=None)
+  [UNDEF] EVP_KEYEXCH_free (ver=None)
+  [UNDEF] EVP_KEYMGMT_fetch (ver=None)
+  [UNDEF] EVP_KEYMGMT_free (ver=None)
+  [UNDEF] EVP_KEYMGMT_get0_provider (ver=None)
+  [UNDEF] EVP_MAC_CTX_dup (ver=None)
+  [UNDEF] EVP_MAC_CTX_free (ver=None)
+  [UNDEF] EVP_MAC_CTX_get_mac_size (ver=None)
+  [UNDEF] EVP_MAC_CTX_new (ver=None)
+  [UNDEF] EVP_MAC_fetch (ver=None)
+  [UNDEF] EVP_MAC_final (ver=None)
+  [UNDEF] EVP_MAC_free (ver=None)
+  [UNDEF] EVP_MAC_init (ver=None)
+  [UNDEF] EVP_MAC_update (ver=None)
+  [UNDEF] EVP_MD_CTX_copy (ver=None)
+  [UNDEF] EVP_MD_CTX_copy_ex (ver=None)
+  [UNDEF] EVP_MD_CTX_ctrl (ver=None)
+  [UNDEF] EVP_MD_CTX_free (ver=None)
+  [UNDEF] EVP_MD_CTX_get0_md (ver=None)
+  [UNDEF] EVP_MD_CTX_get_pkey_ctx (ver=None)
+  [UNDEF] EVP_MD_CTX_get_size_ex (ver=None)
+  [UNDEF] EVP_MD_CTX_new (ver=None)
+  [UNDEF] EVP_MD_fetch (ver=None)
+  [UNDEF] EVP_MD_free (ver=None)
+  [UNDEF] EVP_MD_get0_name (ver=None)
+  [UNDEF] EVP_MD_get0_provider (ver=None)
+  [UNDEF] EVP_MD_get_size (ver=None)
+  [UNDEF] EVP_MD_get_type (ver=None)
+  [UNDEF] EVP_MD_is_a (ver=None)
+  [UNDEF] EVP_MD_up_ref (ver=None)
+  [UNDEF] EVP_PKEY_CTX_ctrl (ver=None)
+  [UNDEF] EVP_PKEY_CTX_free (ver=None)
+  [UNDEF] EVP_PKEY_CTX_new_from_name (ver=None)
+  [UNDEF] EVP_PKEY_CTX_new_from_pkey (ver=None)
+  [UNDEF] EVP_PKEY_CTX_set_dh_pad (ver=None)
+  [UNDEF] EVP_PKEY_CTX_set_group_name (ver=None)
+  [UNDEF] EVP_PKEY_CTX_set_params (ver=None)
+  [UNDEF] EVP_PKEY_CTX_set_rsa_padding (ver=None)
+  [UNDEF] EVP_PKEY_CTX_set_rsa_pss_saltlen (ver=None)
+  [UNDEF] EVP_PKEY_asn1_find_str (ver=None)
+  [UNDEF] EVP_PKEY_asn1_get0_info (ver=None)
+  [UNDEF] EVP_PKEY_can_sign (ver=None)
+  [UNDEF] EVP_PKEY_copy_parameters (ver=None)
+  [UNDEF] EVP_PKEY_decapsulate (ver=None)
+  [UNDEF] EVP_PKEY_decapsulate_init (ver=None)
+  [UNDEF] EVP_PKEY_decrypt (ver=None)
+  [UNDEF] EVP_PKEY_decrypt_init (ver=None)
+  [UNDEF] EVP_PKEY_derive (ver=None)
+  [UNDEF] EVP_PKEY_derive_init (ver=None)
+  [UNDEF] EVP_PKEY_derive_set_peer (ver=None)
+  [UNDEF] EVP_PKEY_digestsign_supports_digest (ver=None)
+  [UNDEF] EVP_PKEY_encapsulate (ver=None)
+  [UNDEF] EVP_PKEY_encapsulate_init (ver=None)
+  [UNDEF] EVP_PKEY_encrypt (ver=None)
+  [UNDEF] EVP_PKEY_encrypt_init (ver=None)
+  [UNDEF] EVP_PKEY_free (ver=None)
+  [UNDEF] EVP_PKEY_fromdata (ver=None)
+  [UNDEF] EVP_PKEY_fromdata_init (ver=None)
+  [UNDEF] EVP_PKEY_get1_encoded_public_key (ver=None)
+  [UNDEF] EVP_PKEY_get_bits (ver=None)
+  [UNDEF] EVP_PKEY_get_bn_param (ver=None)
+  [UNDEF] EVP_PKEY_get_ec_point_conv_form (ver=None)
+  [UNDEF] EVP_PKEY_get_field_type (ver=None)
+  [UNDEF] EVP_PKEY_get_group_name (ver=None)
+  [UNDEF] EVP_PKEY_get_id (ver=None)
+  [UNDEF] EVP_PKEY_get_security_bits (ver=None)
+  [UNDEF] EVP_PKEY_get_size (ver=None)
+  [UNDEF] EVP_PKEY_is_a (ver=None)
+  [UNDEF] EVP_PKEY_keygen (ver=None)
+  [UNDEF] EVP_PKEY_keygen_init (ver=None)
+  [UNDEF] EVP_PKEY_missing_parameters (ver=None)
+  [UNDEF] EVP_PKEY_new (ver=None)
+  [UNDEF] EVP_PKEY_new_mac_key (ver=None)
+  [UNDEF] EVP_PKEY_new_raw_private_key_ex (ver=None)
+  [UNDEF] EVP_PKEY_param_check_quick (ver=None)
+  [UNDEF] EVP_PKEY_paramgen (ver=None)
+  [UNDEF] EVP_PKEY_paramgen_init (ver=None)
+  [UNDEF] EVP_PKEY_public_check (ver=None)
+  [UNDEF] EVP_PKEY_set1_DH (ver=None)
+  [UNDEF] EVP_PKEY_set1_encoded_public_key (ver=None)
+  [UNDEF] EVP_PKEY_set_type (ver=None)
+  [UNDEF] EVP_PKEY_up_ref (ver=None)
+  [UNDEF] EVP_Q_mac (ver=None)
+  [UNDEF] EVP_SIGNATURE_fetch (ver=None)
+  [UNDEF] EVP_SIGNATURE_free (ver=None)
+  [UNDEF] EVP_get_digestbyname (ver=None)
+  [UNDEF] HMAC_CTX_free (ver=None)
+  [UNDEF] HMAC_CTX_new (ver=None)
+  [UNDEF] HMAC_Final (ver=None)
+  [UNDEF] HMAC_Init_ex (ver=None)
+  [UNDEF] HMAC_Update (ver=None)
+  [UNDEF] HMAC_size (ver=None)
+  [UNDEF] INT32_it (ver=None)
+  [UNDEF] OBJ_add_sigid (ver=None)
+  [UNDEF] OBJ_bsearch_ (ver=None)
+  [UNDEF] OBJ_create (ver=None)
+  [UNDEF] OBJ_find_sigid_algs (ver=None)
+  [UNDEF] OBJ_ln2nid (ver=None)
+  [UNDEF] OBJ_nid2ln (ver=None)
+  [UNDEF] OBJ_nid2obj (ver=None)
+  [UNDEF] OBJ_nid2sn (ver=None)
+  [UNDEF] OBJ_sn2nid (ver=None)
+  [UNDEF] OBJ_txt2nid (ver=None)
+  [UNDEF] OCSP_BASICRESP_free (ver=None)
+  [UNDEF] OCSP_RESPID_free (ver=None)
+  [UNDEF] OCSP_RESPONSE_free (ver=None)
+  [UNDEF] OCSP_SINGLERESP_get1_ext_d2i (ver=None)
+  [UNDEF] OCSP_resp_count (ver=None)
+  [UNDEF] OCSP_resp_get0 (ver=None)
+  [UNDEF] OCSP_response_get1_basic (ver=None)
+  [UNDEF] OPENSSL_DIR_end (ver=None)
+  [UNDEF] OPENSSL_DIR_read (ver=None)
+  [UNDEF] OPENSSL_LH_delete (ver=None)
+  [UNDEF] OPENSSL_LH_doall (ver=None)
+  [UNDEF] OPENSSL_LH_doall_arg (ver=None)
+  [UNDEF] OPENSSL_LH_error (ver=None)
+  [UNDEF] OPENSSL_LH_free (ver=None)
+  [UNDEF] OPENSSL_LH_get_down_load (ver=None)
+  [UNDEF] OPENSSL_LH_insert (ver=None)
+  [UNDEF] OPENSSL_LH_new (ver=None)
+  [UNDEF] OPENSSL_LH_num_items (ver=None)
+  [UNDEF] OPENSSL_LH_retrieve (ver=None)
+  [UNDEF] OPENSSL_LH_set_down_load (ver=None)
+  [UNDEF] OPENSSL_LH_set_thunks (ver=None)
+  [UNDEF] OPENSSL_cleanse (ver=None)
+  [UNDEF] OPENSSL_init_crypto (ver=None)
+  [UNDEF] OPENSSL_sk_delete (ver=None)
+  [UNDEF] OPENSSL_sk_dup (ver=None)
+  [UNDEF] OPENSSL_sk_find (ver=None)
+  [UNDEF] OPENSSL_sk_free (ver=None)
+  [UNDEF] OPENSSL_sk_new (ver=None)
+  [UNDEF] OPENSSL_sk_new_null (ver=None)
+  [UNDEF] OPENSSL_sk_new_reserve (ver=None)
+  [UNDEF] OPENSSL_sk_num (ver=None)
+  [UNDEF] OPENSSL_sk_pop (ver=None)
+  [UNDEF] OPENSSL_sk_pop_free (ver=None)
+  [UNDEF] OPENSSL_sk_push (ver=None)
+  [UNDEF] OPENSSL_sk_set_cmp_func (ver=None)
+  [UNDEF] OPENSSL_sk_set_thunks (ver=None)
+  [UNDEF] OPENSSL_sk_shift (ver=None)
+  [UNDEF] OPENSSL_sk_sort (ver=None)
+  [UNDEF] OPENSSL_sk_unshift (ver=None)
+  [UNDEF] OPENSSL_sk_value (ver=None)
+  [UNDEF] OPENSSL_strcasecmp (ver=None)
+  [UNDEF] OPENSSL_strncasecmp (ver=None)
+  [UNDEF] OPENSSL_strtoul (ver=None)
+  [UNDEF] OSSL_DECODER_CTX_free (ver=None)
+  [UNDEF] OSSL_DECODER_CTX_new_for_pkey (ver=None)
+  [UNDEF] OSSL_DECODER_from_bio (ver=None)
+  [UNDEF] OSSL_ERR_STATE_free (ver=None)
+  [UNDEF] OSSL_ERR_STATE_new (ver=None)
+  [UNDEF] OSSL_ERR_STATE_restore (ver=None)
+  [UNDEF] OSSL_ERR_STATE_save (ver=None)
+  [UNDEF] OSSL_ERR_STATE_save_to_mark (ver=None)
+  [UNDEF] OSSL_LIB_CTX_get_conf_diagnostics (ver=None)
+  [UNDEF] OSSL_LIB_CTX_get_data (ver=None)
+  [UNDEF] OSSL_LIB_CTX_set0_default (ver=None)
+  [UNDEF] OSSL_PARAM_BLD_free (ver=None)
+  [UNDEF] OSSL_PARAM_BLD_new (ver=None)
+  [UNDEF] OSSL_PARAM_BLD_push_BN (ver=None)
+  [UNDEF] OSSL_PARAM_BLD_push_uint (ver=None)
+  [UNDEF] OSSL_PARAM_BLD_to_param (ver=None)
+  [UNDEF] OSSL_PARAM_construct_end (ver=None)
+  [UNDEF] OSSL_PARAM_construct_int (ver=None)
+  [UNDEF] OSSL_PARAM_construct_octet_ptr (ver=None)
+  [UNDEF] OSSL_PARAM_construct_octet_string (ver=None)
+  [UNDEF] OSSL_PARAM_construct_size_t (ver=None)
+  [UNDEF] OSSL_PARAM_construct_uint (ver=None)
+  [UNDEF] OSSL_PARAM_construct_uint32 (ver=None)
+  [UNDEF] OSSL_PARAM_construct_uint64 (ver=None)
+  [UNDEF] OSSL_PARAM_construct_utf8_string (ver=None)
+  [UNDEF] OSSL_PARAM_free (ver=None)
+  [UNDEF] OSSL_PARAM_get_int (ver=None)
+  [UNDEF] OSSL_PARAM_get_size_t (ver=None)
+  [UNDEF] OSSL_PARAM_get_uint (ver=None)
+  [UNDEF] OSSL_PARAM_get_uint32 (ver=None)
+  [UNDEF] OSSL_PARAM_get_uint64 (ver=None)
+  [UNDEF] OSSL_PARAM_locate_const (ver=None)
+  [UNDEF] OSSL_PROVIDER_do_all (ver=None)
+  [UNDEF] OSSL_PROVIDER_get_capabilities (ver=None)
+  [UNDEF] OSSL_STACK_OF_X509_free (ver=None)
+  [UNDEF] OSSL_STORE_INFO_free (ver=None)
+  [UNDEF] OSSL_STORE_INFO_get0_CERT (ver=None)
+  [UNDEF] OSSL_STORE_INFO_get0_NAME (ver=None)
+  [UNDEF] OSSL_STORE_INFO_get_type (ver=None)
+  [UNDEF] OSSL_STORE_close (ver=None)
+  [UNDEF] OSSL_STORE_eof (ver=None)
+  [UNDEF] OSSL_STORE_error (ver=None)
+  [UNDEF] OSSL_STORE_load (ver=None)
+  [UNDEF] OSSL_STORE_open (ver=None)
+  [UNDEF] OpenSSL_version (ver=None)
+  [UNDEF] PEM_read_bio (ver=None)
+  [UNDEF] PEM_read_bio_PrivateKey_ex (ver=None)
+  [UNDEF] PEM_read_bio_X509 (ver=None)
+  [UNDEF] PEM_read_bio_X509_AUX (ver=None)
+  [UNDEF] RAND_bytes_ex (ver=None)
+  [UNDEF] RAND_priv_bytes_ex (ver=None)
+  [UNDEF] SCT_LIST_free (ver=None)
+  [UNDEF] SCT_LIST_validate (ver=None)
+  [UNDEF] SCT_free (ver=None)
+  [UNDEF] SCT_set_source (ver=None)
+  [UNDEF] SRP_Calc_A (ver=None)
+  [UNDEF] SRP_Calc_B_ex (ver=None)
+  [UNDEF] SRP_Calc_client_key_ex (ver=None)
+  [UNDEF] SRP_Calc_server_key (ver=None)
+  [UNDEF] SRP_Calc_u_ex (ver=None)
+  [UNDEF] SRP_Calc_x_ex (ver=None)
+  [UNDEF] SRP_Verify_A_mod_N (ver=None)
+  [UNDEF] SRP_Verify_B_mod_N (ver=None)
+  [UNDEF] SRP_check_known_gN_param (ver=None)
+  [UNDEF] SipHash_Final (ver=None)
+  [UNDEF] SipHash_Init (ver=None)
+  [UNDEF] SipHash_Update (ver=None)
+  [UNDEF] SipHash_set_hash_size (ver=None)
+  [UNDEF] UINT32_it (ver=None)
+  [UNDEF] WPACKET_allocate_bytes (ver=None)
+  [UNDEF] WPACKET_cleanup (ver=None)
+  [UNDEF] WPACKET_close (ver=None)
+  [UNDEF] WPACKET_fill_lengths (ver=None)
+  [UNDEF] WPACKET_finish (ver=None)
+  [UNDEF] WPACKET_get_curr (ver=None)
+  [UNDEF] WPACKET_get_length (ver=None)
+  [UNDEF] WPACKET_get_total_written (ver=None)
+  [UNDEF] WPACKET_init (ver=None)
+  [UNDEF] WPACKET_init_static_len (ver=None)
+  [UNDEF] WPACKET_memcpy (ver=None)
+  [UNDEF] WPACKET_memset (ver=None)
+  [UNDEF] WPACKET_put_bytes__ (ver=None)
+  [UNDEF] WPACKET_quic_write_vlint (ver=None)
+  [UNDEF] WPACKET_reserve_bytes (ver=None)
+  [UNDEF] WPACKET_set_flags (ver=None)
+  [UNDEF] WPACKET_set_max_size (ver=None)
+  [UNDEF] WPACKET_start_sub_packet (ver=None)
+  [UNDEF] WPACKET_start_sub_packet_len__ (ver=None)
+  [UNDEF] WPACKET_sub_allocate_bytes__ (ver=None)
+  [UNDEF] WPACKET_sub_memcpy__ (ver=None)
+  [UNDEF] WPACKET_sub_reserve_bytes__ (ver=None)
+  [UNDEF] X509_EXTENSION_free (ver=None)
+  [UNDEF] X509_NAME_cmp (ver=None)
+  [UNDEF] X509_NAME_dup (ver=None)
+  [UNDEF] X509_NAME_free (ver=None)
+  [UNDEF] X509_NAME_hash_ex (ver=None)
+  [UNDEF] X509_STORE_CTX_free (ver=None)
+  [UNDEF] X509_STORE_CTX_get0_chain (ver=None)
+  [UNDEF] X509_STORE_CTX_get0_param (ver=None)
+  [UNDEF] X509_STORE_CTX_get1_chain (ver=None)
+  [UNDEF] X509_STORE_CTX_get_error (ver=None)
+  [UNDEF] X509_STORE_CTX_init (ver=None)
+  [UNDEF] X509_STORE_CTX_init_rpk (ver=None)
+  [UNDEF] X509_STORE_CTX_new_ex (ver=None)
+  [UNDEF] X509_STORE_CTX_set0_dane (ver=None)
+  [UNDEF] X509_STORE_CTX_set_default (ver=None)
+  [UNDEF] X509_STORE_CTX_set_ex_data (ver=None)
+  [UNDEF] X509_STORE_CTX_set_flags (ver=None)
+  [UNDEF] X509_STORE_CTX_set_verify_cb (ver=None)
+  [UNDEF] X509_STORE_add_cert (ver=None)
+  [UNDEF] X509_STORE_free (ver=None)
+  [UNDEF] X509_STORE_load_file_ex (ver=None)
+  [UNDEF] X509_STORE_load_path (ver=None)
+  [UNDEF] X509_STORE_load_store_ex (ver=None)
+  [UNDEF] X509_STORE_new (ver=None)
+  [UNDEF] X509_STORE_up_ref (ver=None)
+  [UNDEF] X509_VERIFY_PARAM_free (ver=None)
+  [UNDEF] X509_VERIFY_PARAM_inherit (ver=None)
+  [UNDEF] X509_VERIFY_PARAM_move_peername (ver=None)
+  [UNDEF] X509_VERIFY_PARAM_new (ver=None)
+  [UNDEF] X509_VERIFY_PARAM_set1 (ver=None)
+  [UNDEF] X509_VERIFY_PARAM_set_auth_level (ver=None)
+  [UNDEF] X509_chain_check_suiteb (ver=None)
+  [UNDEF] X509_chain_up_ref (ver=None)
+  [UNDEF] X509_check_private_key (ver=None)
+  [UNDEF] X509_cmp (ver=None)
+  [UNDEF] X509_get0_pubkey (ver=None)
+  [UNDEF] X509_get_X509_PUBKEY (ver=None)
+  [UNDEF] X509_get_ext_d2i (ver=None)
+  [UNDEF] X509_get_extension_flags (ver=None)
+  [UNDEF] X509_get_issuer_name (ver=None)
+  [UNDEF] X509_get_key_usage (ver=None)
+  [UNDEF] X509_get_signature_info (ver=None)
+  [UNDEF] X509_get_signature_nid (ver=None)
+  [UNDEF] X509_get_subject_name (ver=None)
+  [UNDEF] X509_it (ver=None)
+  [UNDEF] X509_new_ex (ver=None)
+  [UNDEF] X509_self_signed (ver=None)
+  [UNDEF] X509_up_ref (ver=None)
+  [UNDEF] X509_verify_cert (ver=None)
+  [UNDEF] X509_verify_cert_error_string (ver=None)
+  [UNDEF] ZINT32_it (ver=None)
+  [UNDEF] ZINT64_it (ver=None)
+  [UNDEF] ZUINT32_it (ver=None)
+  [UNDEF] ZUINT64_it (ver=None)
+  [UNDEF] __memcpy_chk (ver=GLIBC_2.3.4)
+  [UNDEF] conf_ssl_get (ver=None)
+  [UNDEF] conf_ssl_get_cmd (ver=None)
+  [UNDEF] conf_ssl_name_find (ver=None)
+  [UNDEF] d2i_OCSP_RESPID (ver=None)
+  [UNDEF] d2i_OCSP_RESPONSE (ver=None)
+  [UNDEF] d2i_PUBKEY_ex (ver=None)
+  [UNDEF] d2i_PrivateKey_ex_bio (ver=None)
+  [UNDEF] d2i_X509 (ver=None)
+  [UNDEF] d2i_X509_EXTENSIONS (ver=None)
+  [UNDEF] d2i_X509_NAME (ver=None)
+  [UNDEF] getpid (ver=GLIBC_2.2.5)
+  [UNDEF] i2d_OCSP_RESPID (ver=None)
+  [UNDEF] i2d_PUBKEY (ver=None)
+  [UNDEF] i2d_X509 (ver=None)
+  [UNDEF] i2d_X509_EXTENSIONS (ver=None)
+  [UNDEF] i2d_X509_NAME (ver=None)
+  [UNDEF] i2d_X509_PUBKEY (ver=None)
+  [UNDEF] memchr (ver=GLIBC_2.2.5)
+  [UNDEF] memmove (ver=GLIBC_2.2.5)
+  [UNDEF] o2i_SCT_LIST (ver=None)
+  [UNDEF] ossl_crypto_condvar_broadcast (ver=None)
+  [UNDEF] ossl_crypto_condvar_free (ver=None)
+  [UNDEF] ossl_crypto_condvar_new (ver=None)
+  [UNDEF] ossl_crypto_condvar_signal (ver=None)
+  [UNDEF] ossl_crypto_condvar_wait (ver=None)
+  [UNDEF] ossl_crypto_condvar_wait_timeout (ver=None)
+  [UNDEF] ossl_crypto_mutex_free (ver=None)
+  [UNDEF] ossl_crypto_mutex_lock (ver=None)
+  [UNDEF] ossl_crypto_mutex_new (ver=None)
+  [UNDEF] ossl_crypto_mutex_unlock (ver=None)
+  [UNDEF] ossl_crypto_thread_native_clean (ver=None)
+  [UNDEF] ossl_crypto_thread_native_join (ver=None)
+  [UNDEF] ossl_crypto_thread_native_start (ver=None)
+  [UNDEF] ossl_ctype_check (ver=None)
+  [UNDEF] ossl_fnv1a_hash (ver=None)
+  [UNDEF] ossl_isdigit (ver=None)
+  [UNDEF] ossl_quic_vlint_decode_unchecked (ver=None)
+  [UNDEF] ossl_safe_getenv (ver=None)
+  [UNDEF] ossl_time_now (ver=None)
+  [UNDEF] poll (ver=GLIBC_2.2.5)
+  [UNDEF] ssl3_cbc_digest_record (ver=None)
+  [UNDEF] ssl3_cbc_remove_padding_and_mac (ver=None)
+  [UNDEF] stat (ver=GLIBC_2.33)
+  [UNDEF] strchr (ver=GLIBC_2.2.5)
+  [UNDEF] strncmp (ver=GLIBC_2.2.5)
+  [UNDEF] tls1_cbc_remove_padding_and_mac (ver=None)
+[INFO] Scanning: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/02crypto/shrunk_libcrypto.so.3
+[INFO] Found 114 undefined symbols in /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/02crypto/shrunk_libcrypto.so.3
+  [UNDEF] ASN1_ANY_it (ver=None)
+  [UNDEF] ASN1_OCTET_STRING_it (ver=None)
+  [UNDEF] ASN1_TYPE_get (ver=None)
+  [UNDEF] ASN1_item_d2i (ver=None)
+  [UNDEF] ASN1_item_free (ver=None)
+  [UNDEF] ASN1_item_i2d (ver=None)
+  [UNDEF] ASYNC_WAIT_CTX_free (ver=None)
+  [UNDEF] ASYNC_WAIT_CTX_new (ver=None)
+  [UNDEF] ASYNC_WAIT_CTX_set_callback (ver=None)
+  [UNDEF] ASYNC_get_current_job (ver=None)
+  [UNDEF] ASYNC_start_job (ver=None)
+  [UNDEF] BIO_ADDR_clear (ver=None)
+  [UNDEF] BIO_ADDR_copy (ver=None)
+  [UNDEF] BIO_ADDR_family (ver=None)
+  [UNDEF] BIO_ADDR_rawaddress (ver=None)
+  [UNDEF] BIO_ADDR_rawport (ver=None)
+  [UNDEF] BIO_clear_flags (ver=None)
+  [UNDEF] BIO_closesocket (ver=None)
+  [UNDEF] BIO_err_is_non_fatal (ver=None)
+  [UNDEF] BIO_f_buffer (ver=None)
+  [UNDEF] BIO_fd_non_fatal_error (ver=None)
+  [UNDEF] BIO_find_type (ver=None)
+  [UNDEF] BIO_free (ver=None)
+  [UNDEF] BIO_free_all (ver=None)
+  [UNDEF] BIO_get_retry_reason (ver=None)
+  [UNDEF] BIO_get_rpoll_descriptor (ver=None)
+  [UNDEF] BIO_get_wpoll_descriptor (ver=None)
+  [UNDEF] BIO_int_ctrl (ver=None)
+  [UNDEF] BIO_new (ver=None)
+  [UNDEF] BIO_new_file (ver=None)
+  [UNDEF] BIO_next (ver=None)
+  [UNDEF] BIO_pop (ver=None)
+  [UNDEF] BIO_push (ver=None)
+  [UNDEF] BIO_read (ver=None)
+  [UNDEF] BIO_recvmmsg (ver=None)
+  [UNDEF] BIO_s_datagram (ver=None)
+  [UNDEF] BIO_s_dgram_mem (ver=None)
+  [UNDEF] BIO_s_file (ver=None)
+  [UNDEF] BIO_s_mem (ver=None)
+  [UNDEF] BIO_s_null (ver=None)
+  [UNDEF] BIO_s_socket (ver=None)
+  [UNDEF] BIO_sendmmsg (ver=None)
+  [UNDEF] BIO_set_flags (ver=None)
+  [UNDEF] BIO_snprintf (ver=None)
+  [UNDEF] BIO_test_flags (ver=None)
+  [UNDEF] BIO_up_ref (ver=None)
+  [UNDEF] BIO_write (ver=None)
+  [UNDEF] BIO_write_ex (ver=None)
+  [UNDEF] BN_bin2bn (ver=None)
+  [UNDEF] BN_bn2bin (ver=None)
+  [UNDEF] BN_clear_free (ver=None)
+  [UNDEF] BN_dup (ver=None)
+  [UNDEF] BN_free (ver=None)
+  [UNDEF] BN_get_rfc2409_prime_1024 (ver=None)
+  [UNDEF] BN_get_rfc3526_prime_2048 (ver=None)
+  [UNDEF] BN_get_rfc3526_prime_3072 (ver=None)
+  [UNDEF] BN_get_rfc3526_prime_4096 (ver=None)
+  [UNDEF] BN_get_rfc3526_prime_8192 (ver=None)
+  [UNDEF] BN_is_zero (ver=None)
+  [UNDEF] BN_num_bits (ver=None)
+  [UNDEF] BN_ucmp (ver=None)
+  [UNDEF] BUF_MEM_free (ver=None)
+  [UNDEF] BUF_MEM_grow (ver=None)
+  [UNDEF] BUF_MEM_grow_clean (ver=None)
+  [UNDEF] BUF_MEM_new (ver=None)
+  [UNDEF] BUF_reverse (ver=None)
+  [UNDEF] COMP_CTX_free (ver=None)
+  [UNDEF] COMP_CTX_get_method (ver=None)
+  [UNDEF] COMP_CTX_new (ver=None)
+  [UNDEF] COMP_compress_block (ver=None)
+  [UNDEF] COMP_expand_block (ver=None)
+  [UNDEF] CONF_parse_list (ver=None)
+  [UNDEF] CRYPTO_THREAD_lock_free (ver=None)
+  [UNDEF] CRYPTO_THREAD_lock_new (ver=None)
+  [UNDEF] CRYPTO_THREAD_read_lock (ver=None)
+  [UNDEF] CRYPTO_THREAD_run_once (ver=None)
+  [UNDEF] CRYPTO_THREAD_unlock (ver=None)
+  [UNDEF] CRYPTO_THREAD_write_lock (ver=None)
+  [UNDEF] CRYPTO_clear_free (ver=None)
+  [UNDEF] CRYPTO_dup_ex_data (ver=None)
+  [UNDEF] CRYPTO_free (ver=None)
+  [UNDEF] CRYPTO_free_ex_data (ver=None)
+  [UNDEF] CRYPTO_get_ex_new_index (ver=None)
+  [UNDEF] CRYPTO_malloc (ver=None)
+  [UNDEF] CRYPTO_memcmp (ver=None)
+  [UNDEF] CRYPTO_memdup (ver=None)
+  [UNDEF] CRYPTO_new_ex_data (ver=None)
+  [UNDEF] CRYPTO_realloc (ver=None)
+  [UNDEF] CRYPTO_secure_free (ver=None)
+  [UNDEF] CRYPTO_secure_zalloc (ver=None)
+  [UNDEF] CRYPTO_strdup (ver=None)
+  [UNDEF] CRYPTO_strndup (ver=None)
+  [UNDEF] CRYPTO_zalloc (ver=None)
+  [UNDEF] CTLOG_STORE_free (ver=None)
+  [UNDEF] CTLOG_STORE_new_ex (ver=None)
+  [UNDEF] CT_POLICY_EVAL_CTX_free (ver=None)
+  [UNDEF] CT_POLICY_EVAL_CTX_new_ex (ver=None)
+  [UNDEF] CT_POLICY_EVAL_CTX_set1_cert (ver=None)
+  [UNDEF] CT_POLICY_EVAL_CTX_set1_issuer (ver=None)
+  [UNDEF] CT_POLICY_EVAL_CTX_set_shared_CTLOG_STORE (ver=None)
+  [UNDEF] CT_POLICY_EVAL_CTX_set_time (ver=None)
+  [UNDEF] EC_GROUP_get_curve_name (ver=None)
+  [UNDEF] EC_KEY_get0_group (ver=None)
+  [UNDEF] ENGINE_finish (ver=None)
+  [UNDEF] ENGINE_get_cipher (ver=None)
+  [UNDEF] ENGINE_get_cipher_engine (ver=None)
+  [UNDEF] ENGINE_get_digest (ver=None)
+  [UNDEF] ENGINE_get_digest_engine (ver=None)
+  [UNDEF] ENGINE_load_ssl_client_cert (ver=None)
+  [UNDEF] ERR_clear_error (ver=None)
+  [UNDEF] ERR_clear_last_mark (ver=None)
+  [UNDEF] ERR_count_to_mark (ver=None)
+  [UNDEF] ERR_new (ver=None)
+  [UNDEF] ERR_peek_error (ver=None)
+  [UNDEF] ERR_peek_last_error (ver=None)
+  [UNDEF] ERR_pop_to_mark (ver=None)
+  [UNDEF] ERR_set_debug (ver=None)
+  [UNDEF] ERR_set_error (ver=None)
+  [UNDEF] ERR_set_mark (ver=None)
+  [UNDEF] ERR_vset_error (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_ctrl (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_free (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_get0_cipher (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_get_block_size (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_get_iv_length (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_get_key_length (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_get_params (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_get_tag_length (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_new (ver=None)
+  [UNDEF] EVP_CIPHER_CTX_set_params (ver=None)
+  [UNDEF] EVP_CIPHER_fetch (ver=None)
+  [UNDEF] EVP_CIPHER_free (ver=None)
+  [UNDEF] EVP_CIPHER_get0_provider (ver=None)
+  [UNDEF] EVP_CIPHER_get_block_size (ver=None)
+  [UNDEF] EVP_CIPHER_get_flags (ver=None)
+  [UNDEF] EVP_CIPHER_get_iv_length (ver=None)
+  [UNDEF] EVP_CIPHER_get_key_length (ver=None)
+  [UNDEF] EVP_CIPHER_get_mode (ver=None)
+  [UNDEF] EVP_CIPHER_get_params (ver=None)
+  [UNDEF] EVP_CIPHER_is_a (ver=None)
+  [UNDEF] EVP_CIPHER_up_ref (ver=None)
+  [UNDEF] EVP_Cipher (ver=None)
+  [UNDEF] EVP_CipherFinal_ex (ver=None)
+  [UNDEF] EVP_CipherInit_ex (ver=None)
+  [UNDEF] EVP_CipherUpdate (ver=None)
+  [UNDEF] EVP_DecryptFinal (ver=None)
+  [UNDEF] EVP_DecryptFinal_ex (ver=None)
+  [UNDEF] EVP_DecryptInit_ex (ver=None)
+  [UNDEF] EVP_DecryptUpdate (ver=None)
+  [UNDEF] EVP_Digest (ver=None)
+  [UNDEF] EVP_DigestFinal_ex (ver=None)
+  [UNDEF] EVP_DigestInit (ver=None)
+  [UNDEF] EVP_DigestInit_ex (ver=None)
+  [UNDEF] EVP_DigestSign (ver=None)
+  [UNDEF] EVP_DigestSignFinal (ver=None)
+  [UNDEF] EVP_DigestSignInit_ex (ver=None)
+  [UNDEF] EVP_DigestSignUpdate (ver=None)
+  [UNDEF] EVP_DigestUpdate (ver=None)
+  [UNDEF] EVP_DigestVerify (ver=None)
+  [UNDEF] EVP_DigestVerifyFinal (ver=None)
+  [UNDEF] EVP_DigestVerifyInit_ex (ver=None)
+  [UNDEF] EVP_DigestVerifyUpdate (ver=None)
+  [UNDEF] EVP_EncryptFinal (ver=None)
+  [UNDEF] EVP_EncryptFinal_ex (ver=None)
+  [UNDEF] EVP_EncryptInit_ex (ver=None)
+  [UNDEF] EVP_EncryptInit_ex2 (ver=None)
+  [UNDEF] EVP_EncryptUpdate (ver=None)
+  [UNDEF] EVP_KDF_CTX_free (ver=None)
+  [UNDEF] EVP_KDF_CTX_new (ver=None)
+  [UNDEF] EVP_KDF_derive (ver=None)
+  [UNDEF] EVP_KDF_fetch (ver=None)
+  [UNDEF] EVP_KDF_free (ver=None)
+  [UNDEF] EVP_KEYEXCH_fetch (ver=None)
+  [UNDEF] EVP_KEYEXCH_free (ver=None)
+  [UNDEF] EVP_KEYMGMT_fetch (ver=None)
+  [UNDEF] EVP_KEYMGMT_free (ver=None)
+  [UNDEF] EVP_KEYMGMT_get0_provider (ver=None)
+  [UNDEF] EVP_MAC_CTX_dup (ver=None)
+  [UNDEF] EVP_MAC_CTX_free (ver=None)
+  [UNDEF] EVP_MAC_CTX_get_mac_size (ver=None)
+  [UNDEF] EVP_MAC_CTX_new (ver=None)
+  [UNDEF] EVP_MAC_fetch (ver=None)
+  [UNDEF] EVP_MAC_final (ver=None)
+  [UNDEF] EVP_MAC_free (ver=None)
+  [UNDEF] EVP_MAC_init (ver=None)
+  [UNDEF] EVP_MAC_update (ver=None)
+  [UNDEF] EVP_MD_CTX_copy (ver=None)
+  [UNDEF] EVP_MD_CTX_copy_ex (ver=None)
+  [UNDEF] EVP_MD_CTX_ctrl (ver=None)
+  [UNDEF] EVP_MD_CTX_free (ver=None)
+  [UNDEF] EVP_MD_CTX_get0_md (ver=None)
+  [UNDEF] EVP_MD_CTX_get_pkey_ctx (ver=None)
+  [UNDEF] EVP_MD_CTX_get_size_ex (ver=None)
+  [UNDEF] EVP_MD_CTX_new (ver=None)
+  [UNDEF] EVP_MD_fetch (ver=None)
+  [UNDEF] EVP_MD_free (ver=None)
+  [UNDEF] EVP_MD_get0_name (ver=None)
+  [UNDEF] EVP_MD_get0_provider (ver=None)
+  [UNDEF] EVP_MD_get_size (ver=None)
+  [UNDEF] EVP_MD_get_type (ver=None)
+  [UNDEF] EVP_MD_is_a (ver=None)
+  [UNDEF] EVP_MD_up_ref (ver=None)
+  [UNDEF] EVP_PKEY_CTX_ctrl (ver=None)
+  [UNDEF] EVP_PKEY_CTX_free (ver=None)
+  [UNDEF] EVP_PKEY_CTX_new_from_name (ver=None)
+  [UNDEF] EVP_PKEY_CTX_new_from_pkey (ver=None)
+  [UNDEF] EVP_PKEY_CTX_set_dh_pad (ver=None)
+  [UNDEF] EVP_PKEY_CTX_set_group_name (ver=None)
+  [UNDEF] EVP_PKEY_CTX_set_params (ver=None)
+  [UNDEF] EVP_PKEY_CTX_set_rsa_padding (ver=None)
+  [UNDEF] EVP_PKEY_CTX_set_rsa_pss_saltlen (ver=None)
+  [UNDEF] EVP_PKEY_asn1_find_str (ver=None)
+  [UNDEF] EVP_PKEY_asn1_get0_info (ver=None)
+  [UNDEF] EVP_PKEY_can_sign (ver=None)
+  [UNDEF] EVP_PKEY_copy_parameters (ver=None)
+  [UNDEF] EVP_PKEY_decapsulate (ver=None)
+  [UNDEF] EVP_PKEY_decapsulate_init (ver=None)
+  [UNDEF] EVP_PKEY_decrypt (ver=None)
+  [UNDEF] EVP_PKEY_decrypt_init (ver=None)
+  [UNDEF] EVP_PKEY_derive (ver=None)
+  [UNDEF] EVP_PKEY_derive_init (ver=None)
+  [UNDEF] EVP_PKEY_derive_set_peer (ver=None)
+  [UNDEF] EVP_PKEY_digestsign_supports_digest (ver=None)
+  [UNDEF] EVP_PKEY_encapsulate (ver=None)
+  [UNDEF] EVP_PKEY_encapsulate_init (ver=None)
+  [UNDEF] EVP_PKEY_encrypt (ver=None)
+  [UNDEF] EVP_PKEY_encrypt_init (ver=None)
+  [UNDEF] EVP_PKEY_free (ver=None)
+  [UNDEF] EVP_PKEY_fromdata (ver=None)
+  [UNDEF] EVP_PKEY_fromdata_init (ver=None)
+  [UNDEF] EVP_PKEY_get1_encoded_public_key (ver=None)
+  [UNDEF] EVP_PKEY_get_bits (ver=None)
+  [UNDEF] EVP_PKEY_get_bn_param (ver=None)
+  [UNDEF] EVP_PKEY_get_ec_point_conv_form (ver=None)
+  [UNDEF] EVP_PKEY_get_field_type (ver=None)
+  [UNDEF] EVP_PKEY_get_group_name (ver=None)
+  [UNDEF] EVP_PKEY_get_id (ver=None)
+  [UNDEF] EVP_PKEY_get_security_bits (ver=None)
+  [UNDEF] EVP_PKEY_get_size (ver=None)
+  [UNDEF] EVP_PKEY_is_a (ver=None)
+  [UNDEF] EVP_PKEY_keygen (ver=None)
+  [UNDEF] EVP_PKEY_keygen_init (ver=None)
+  [UNDEF] EVP_PKEY_missing_parameters (ver=None)
+  [UNDEF] EVP_PKEY_new (ver=None)
+  [UNDEF] EVP_PKEY_new_mac_key (ver=None)
+  [UNDEF] EVP_PKEY_new_raw_private_key_ex (ver=None)
+  [UNDEF] EVP_PKEY_param_check_quick (ver=None)
+  [UNDEF] EVP_PKEY_paramgen (ver=None)
+  [UNDEF] EVP_PKEY_paramgen_init (ver=None)
+  [UNDEF] EVP_PKEY_public_check (ver=None)
+  [UNDEF] EVP_PKEY_set1_DH (ver=None)
+  [UNDEF] EVP_PKEY_set1_encoded_public_key (ver=None)
+  [UNDEF] EVP_PKEY_set_type (ver=None)
+  [UNDEF] EVP_PKEY_up_ref (ver=None)
+  [UNDEF] EVP_Q_mac (ver=None)
+  [UNDEF] EVP_SIGNATURE_fetch (ver=None)
+  [UNDEF] EVP_SIGNATURE_free (ver=None)
+  [UNDEF] EVP_get_digestbyname (ver=None)
+  [UNDEF] HMAC_CTX_free (ver=None)
+  [UNDEF] HMAC_CTX_new (ver=None)
+  [UNDEF] HMAC_Final (ver=None)
+  [UNDEF] HMAC_Init_ex (ver=None)
+  [UNDEF] HMAC_Update (ver=None)
+  [UNDEF] HMAC_size (ver=None)
+  [UNDEF] INT32_it (ver=None)
+  [UNDEF] OBJ_add_sigid (ver=None)
+  [UNDEF] OBJ_bsearch_ (ver=None)
+  [UNDEF] OBJ_create (ver=None)
+  [UNDEF] OBJ_find_sigid_algs (ver=None)
+  [UNDEF] OBJ_ln2nid (ver=None)
+  [UNDEF] OBJ_nid2ln (ver=None)
+  [UNDEF] OBJ_nid2obj (ver=None)
+  [UNDEF] OBJ_nid2sn (ver=None)
+  [UNDEF] OBJ_sn2nid (ver=None)
+  [UNDEF] OBJ_txt2nid (ver=None)
+  [UNDEF] OCSP_BASICRESP_free (ver=None)
+  [UNDEF] OCSP_RESPID_free (ver=None)
+  [UNDEF] OCSP_RESPONSE_free (ver=None)
+  [UNDEF] OCSP_SINGLERESP_get1_ext_d2i (ver=None)
+  [UNDEF] OCSP_resp_count (ver=None)
+  [UNDEF] OCSP_resp_get0 (ver=None)
+  [UNDEF] OCSP_response_get1_basic (ver=None)
+  [UNDEF] OPENSSL_DIR_end (ver=None)
+  [UNDEF] OPENSSL_DIR_read (ver=None)
+  [UNDEF] OPENSSL_LH_delete (ver=None)
+  [UNDEF] OPENSSL_LH_doall (ver=None)
+  [UNDEF] OPENSSL_LH_doall_arg (ver=None)
+  [UNDEF] OPENSSL_LH_error (ver=None)
+  [UNDEF] OPENSSL_LH_free (ver=None)
+  [UNDEF] OPENSSL_LH_get_down_load (ver=None)
+  [UNDEF] OPENSSL_LH_insert (ver=None)
+  [UNDEF] OPENSSL_LH_new (ver=None)
+  [UNDEF] OPENSSL_LH_num_items (ver=None)
+  [UNDEF] OPENSSL_LH_retrieve (ver=None)
+  [UNDEF] OPENSSL_LH_set_down_load (ver=None)
+  [UNDEF] OPENSSL_LH_set_thunks (ver=None)
+  [UNDEF] OPENSSL_cleanse (ver=None)
+  [UNDEF] OPENSSL_init_crypto (ver=None)
+  [UNDEF] OPENSSL_sk_delete (ver=None)
+  [UNDEF] OPENSSL_sk_dup (ver=None)
+  [UNDEF] OPENSSL_sk_find (ver=None)
+  [UNDEF] OPENSSL_sk_free (ver=None)
+  [UNDEF] OPENSSL_sk_new (ver=None)
+  [UNDEF] OPENSSL_sk_new_null (ver=None)
+  [UNDEF] OPENSSL_sk_new_reserve (ver=None)
+  [UNDEF] OPENSSL_sk_num (ver=None)
+  [UNDEF] OPENSSL_sk_pop (ver=None)
+  [UNDEF] OPENSSL_sk_pop_free (ver=None)
+  [UNDEF] OPENSSL_sk_push (ver=None)
+  [UNDEF] OPENSSL_sk_set_cmp_func (ver=None)
+  [UNDEF] OPENSSL_sk_set_thunks (ver=None)
+  [UNDEF] OPENSSL_sk_shift (ver=None)
+  [UNDEF] OPENSSL_sk_sort (ver=None)
+  [UNDEF] OPENSSL_sk_unshift (ver=None)
+  [UNDEF] OPENSSL_sk_value (ver=None)
+  [UNDEF] OPENSSL_strcasecmp (ver=None)
+  [UNDEF] OPENSSL_strncasecmp (ver=None)
+  [UNDEF] OPENSSL_strtoul (ver=None)
+  [UNDEF] OSSL_DECODER_CTX_free (ver=None)
+  [UNDEF] OSSL_DECODER_CTX_new_for_pkey (ver=None)
+  [UNDEF] OSSL_DECODER_from_bio (ver=None)
+  [UNDEF] OSSL_ERR_STATE_free (ver=None)
+  [UNDEF] OSSL_ERR_STATE_new (ver=None)
+  [UNDEF] OSSL_ERR_STATE_restore (ver=None)
+  [UNDEF] OSSL_ERR_STATE_save (ver=None)
+  [UNDEF] OSSL_ERR_STATE_save_to_mark (ver=None)
+  [UNDEF] OSSL_LIB_CTX_get_conf_diagnostics (ver=None)
+  [UNDEF] OSSL_LIB_CTX_get_data (ver=None)
+  [UNDEF] OSSL_LIB_CTX_set0_default (ver=None)
+  [UNDEF] OSSL_PARAM_BLD_free (ver=None)
+  [UNDEF] OSSL_PARAM_BLD_new (ver=None)
+  [UNDEF] OSSL_PARAM_BLD_push_BN (ver=None)
+  [UNDEF] OSSL_PARAM_BLD_push_uint (ver=None)
+  [UNDEF] OSSL_PARAM_BLD_to_param (ver=None)
+  [UNDEF] OSSL_PARAM_construct_end (ver=None)
+  [UNDEF] OSSL_PARAM_construct_int (ver=None)
+  [UNDEF] OSSL_PARAM_construct_octet_ptr (ver=None)
+  [UNDEF] OSSL_PARAM_construct_octet_string (ver=None)
+  [UNDEF] OSSL_PARAM_construct_size_t (ver=None)
+  [UNDEF] OSSL_PARAM_construct_uint (ver=None)
+  [UNDEF] OSSL_PARAM_construct_uint32 (ver=None)
+  [UNDEF] OSSL_PARAM_construct_uint64 (ver=None)
+  [UNDEF] OSSL_PARAM_construct_utf8_string (ver=None)
+  [UNDEF] OSSL_PARAM_free (ver=None)
+  [UNDEF] OSSL_PARAM_get_int (ver=None)
+  [UNDEF] OSSL_PARAM_get_size_t (ver=None)
+  [UNDEF] OSSL_PARAM_get_uint (ver=None)
+  [UNDEF] OSSL_PARAM_get_uint32 (ver=None)
+  [UNDEF] OSSL_PARAM_get_uint64 (ver=None)
+  [UNDEF] OSSL_PARAM_locate_const (ver=None)
+  [UNDEF] OSSL_PROVIDER_do_all (ver=None)
+  [UNDEF] OSSL_PROVIDER_get_capabilities (ver=None)
+  [UNDEF] OSSL_STACK_OF_X509_free (ver=None)
+  [UNDEF] OSSL_STORE_INFO_free (ver=None)
+  [UNDEF] OSSL_STORE_INFO_get0_CERT (ver=None)
+  [UNDEF] OSSL_STORE_INFO_get0_NAME (ver=None)
+  [UNDEF] OSSL_STORE_INFO_get_type (ver=None)
+  [UNDEF] OSSL_STORE_close (ver=None)
+  [UNDEF] OSSL_STORE_eof (ver=None)
+  [UNDEF] OSSL_STORE_error (ver=None)
+  [UNDEF] OSSL_STORE_load (ver=None)
+  [UNDEF] OSSL_STORE_open (ver=None)
+  [UNDEF] OpenSSL_version (ver=None)
+  [UNDEF] PEM_read_bio (ver=None)
+  [UNDEF] PEM_read_bio_PrivateKey_ex (ver=None)
+  [UNDEF] PEM_read_bio_X509 (ver=None)
+  [UNDEF] PEM_read_bio_X509_AUX (ver=None)
+  [UNDEF] RAND_bytes_ex (ver=None)
+  [UNDEF] RAND_priv_bytes_ex (ver=None)
+  [UNDEF] SCT_LIST_free (ver=None)
+  [UNDEF] SCT_LIST_validate (ver=None)
+  [UNDEF] SCT_free (ver=None)
+  [UNDEF] SCT_set_source (ver=None)
+  [UNDEF] SRP_Calc_A (ver=None)
+  [UNDEF] SRP_Calc_B_ex (ver=None)
+  [UNDEF] SRP_Calc_client_key_ex (ver=None)
+  [UNDEF] SRP_Calc_server_key (ver=None)
+  [UNDEF] SRP_Calc_u_ex (ver=None)
+  [UNDEF] SRP_Calc_x_ex (ver=None)
+  [UNDEF] SRP_Verify_A_mod_N (ver=None)
+  [UNDEF] SRP_Verify_B_mod_N (ver=None)
+  [UNDEF] SRP_check_known_gN_param (ver=None)
+  [UNDEF] SipHash_Final (ver=None)
+  [UNDEF] SipHash_Init (ver=None)
+  [UNDEF] SipHash_Update (ver=None)
+  [UNDEF] SipHash_set_hash_size (ver=None)
+  [UNDEF] UINT32_it (ver=None)
+  [UNDEF] WPACKET_allocate_bytes (ver=None)
+  [UNDEF] WPACKET_cleanup (ver=None)
+  [UNDEF] WPACKET_close (ver=None)
+  [UNDEF] WPACKET_fill_lengths (ver=None)
+  [UNDEF] WPACKET_finish (ver=None)
+  [UNDEF] WPACKET_get_curr (ver=None)
+  [UNDEF] WPACKET_get_length (ver=None)
+  [UNDEF] WPACKET_get_total_written (ver=None)
+  [UNDEF] WPACKET_init (ver=None)
+  [UNDEF] WPACKET_init_static_len (ver=None)
+  [UNDEF] WPACKET_memcpy (ver=None)
+  [UNDEF] WPACKET_memset (ver=None)
+  [UNDEF] WPACKET_put_bytes__ (ver=None)
+  [UNDEF] WPACKET_quic_write_vlint (ver=None)
+  [UNDEF] WPACKET_reserve_bytes (ver=None)
+  [UNDEF] WPACKET_set_flags (ver=None)
+  [UNDEF] WPACKET_set_max_size (ver=None)
+  [UNDEF] WPACKET_start_sub_packet (ver=None)
+  [UNDEF] WPACKET_start_sub_packet_len__ (ver=None)
+  [UNDEF] WPACKET_sub_allocate_bytes__ (ver=None)
+  [UNDEF] WPACKET_sub_memcpy__ (ver=None)
+  [UNDEF] WPACKET_sub_reserve_bytes__ (ver=None)
+  [UNDEF] X509_EXTENSION_free (ver=None)
+  [UNDEF] X509_NAME_cmp (ver=None)
+  [UNDEF] X509_NAME_dup (ver=None)
+  [UNDEF] X509_NAME_free (ver=None)
+  [UNDEF] X509_NAME_hash_ex (ver=None)
+  [UNDEF] X509_STORE_CTX_free (ver=None)
+  [UNDEF] X509_STORE_CTX_get0_chain (ver=None)
+  [UNDEF] X509_STORE_CTX_get0_param (ver=None)
+  [UNDEF] X509_STORE_CTX_get1_chain (ver=None)
+  [UNDEF] X509_STORE_CTX_get_error (ver=None)
+  [UNDEF] X509_STORE_CTX_init (ver=None)
+  [UNDEF] X509_STORE_CTX_init_rpk (ver=None)
+  [UNDEF] X509_STORE_CTX_new_ex (ver=None)
+  [UNDEF] X509_STORE_CTX_set0_dane (ver=None)
+  [UNDEF] X509_STORE_CTX_set_default (ver=None)
+  [UNDEF] X509_STORE_CTX_set_ex_data (ver=None)
+  [UNDEF] X509_STORE_CTX_set_flags (ver=None)
+  [UNDEF] X509_STORE_CTX_set_verify_cb (ver=None)
+  [UNDEF] X509_STORE_add_cert (ver=None)
+  [UNDEF] X509_STORE_free (ver=None)
+  [UNDEF] X509_STORE_load_file_ex (ver=None)
+  [UNDEF] X509_STORE_load_path (ver=None)
+  [UNDEF] X509_STORE_load_store_ex (ver=None)
+  [UNDEF] X509_STORE_new (ver=None)
+  [UNDEF] X509_STORE_up_ref (ver=None)
+  [UNDEF] X509_VERIFY_PARAM_free (ver=None)
+  [UNDEF] X509_VERIFY_PARAM_inherit (ver=None)
+  [UNDEF] X509_VERIFY_PARAM_move_peername (ver=None)
+  [UNDEF] X509_VERIFY_PARAM_new (ver=None)
+  [UNDEF] X509_VERIFY_PARAM_set1 (ver=None)
+  [UNDEF] X509_VERIFY_PARAM_set_auth_level (ver=None)
+  [UNDEF] X509_chain_check_suiteb (ver=None)
+  [UNDEF] X509_chain_up_ref (ver=None)
+  [UNDEF] X509_check_private_key (ver=None)
+  [UNDEF] X509_cmp (ver=None)
+  [UNDEF] X509_get0_pubkey (ver=None)
+  [UNDEF] X509_get_X509_PUBKEY (ver=None)
+  [UNDEF] X509_get_ext_d2i (ver=None)
+  [UNDEF] X509_get_extension_flags (ver=None)
+  [UNDEF] X509_get_issuer_name (ver=None)
+  [UNDEF] X509_get_key_usage (ver=None)
+  [UNDEF] X509_get_signature_info (ver=None)
+  [UNDEF] X509_get_signature_nid (ver=None)
+  [UNDEF] X509_get_subject_name (ver=None)
+  [UNDEF] X509_it (ver=None)
+  [UNDEF] X509_new_ex (ver=None)
+  [UNDEF] X509_self_signed (ver=None)
+  [UNDEF] X509_up_ref (ver=None)
+  [UNDEF] X509_verify_cert (ver=None)
+  [UNDEF] X509_verify_cert_error_string (ver=None)
+  [UNDEF] ZINT32_it (ver=None)
+  [UNDEF] ZINT64_it (ver=None)
+  [UNDEF] ZUINT32_it (ver=None)
+  [UNDEF] ZUINT64_it (ver=None)
+  [UNDEF] __ctype_tolower_loc (ver=GLIBC_2.3)
+  [UNDEF] __cxa_atexit (ver=GLIBC_2.2.5)
+  [UNDEF] __fgets_chk (ver=GLIBC_2.4)
+  [UNDEF] __fprintf_chk (ver=GLIBC_2.3.4)
+  [UNDEF] __memcpy_chk (ver=GLIBC_2.3.4)
+  [UNDEF] __memset_chk (ver=GLIBC_2.3.4)
+  [UNDEF] __vfprintf_chk (ver=GLIBC_2.3.4)
+  [UNDEF] __xpg_strerror_r (ver=GLIBC_2.3.4)
+  [UNDEF] abort (ver=GLIBC_2.2.5)
+  [UNDEF] calloc (ver=GLIBC_2.2.5)
+  [UNDEF] clearerr (ver=GLIBC_2.2.5)
+  [UNDEF] clock_gettime (ver=GLIBC_2.17)
+  [UNDEF] conf_ssl_get (ver=None)
+  [UNDEF] conf_ssl_get_cmd (ver=None)
+  [UNDEF] conf_ssl_name_find (ver=None)
+  [UNDEF] d2i_OCSP_RESPID (ver=None)
+  [UNDEF] d2i_OCSP_RESPONSE (ver=None)
+  [UNDEF] d2i_PUBKEY_ex (ver=None)
+  [UNDEF] d2i_PrivateKey_ex_bio (ver=None)
+  [UNDEF] d2i_X509 (ver=None)
+  [UNDEF] d2i_X509_EXTENSIONS (ver=None)
+  [UNDEF] d2i_X509_NAME (ver=None)
+  [UNDEF] dladdr (ver=GLIBC_2.34)
+  [UNDEF] dlclose (ver=GLIBC_2.34)
+  [UNDEF] dlerror (ver=GLIBC_2.34)
+  [UNDEF] dlopen (ver=GLIBC_2.34)
+  [UNDEF] dlsym (ver=GLIBC_2.34)
+  [UNDEF] fclose (ver=GLIBC_2.2.5)
+  [UNDEF] feof (ver=GLIBC_2.2.5)
+  [UNDEF] ferror (ver=GLIBC_2.2.5)
+  [UNDEF] fflush (ver=GLIBC_2.2.5)
+  [UNDEF] fgets (ver=GLIBC_2.2.5)
+  [UNDEF] fileno (ver=GLIBC_2.2.5)
+  [UNDEF] fopen (ver=GLIBC_2.2.5)
+  [UNDEF] fopen64 (ver=GLIBC_2.2.5)
+  [UNDEF] fputc (ver=GLIBC_2.2.5)
+  [UNDEF] fputs (ver=GLIBC_2.2.5)
+  [UNDEF] fread (ver=GLIBC_2.2.5)
+  [UNDEF] fseek (ver=GLIBC_2.2.5)
+  [UNDEF] fstat (ver=GLIBC_2.33)
+  [UNDEF] ftell (ver=GLIBC_2.2.5)
+  [UNDEF] fwrite (ver=GLIBC_2.2.5)
+  [UNDEF] getentropy (ver=GLIBC_2.25)
+  [UNDEF] getpid (ver=GLIBC_2.2.5)
+  [UNDEF] gmtime_r (ver=GLIBC_2.2.5)
+  [UNDEF] i2d_OCSP_RESPID (ver=None)
+  [UNDEF] i2d_PUBKEY (ver=None)
+  [UNDEF] i2d_X509 (ver=None)
+  [UNDEF] i2d_X509_EXTENSIONS (ver=None)
+  [UNDEF] i2d_X509_NAME (ver=None)
+  [UNDEF] i2d_X509_PUBKEY (ver=None)
+  [UNDEF] memchr (ver=GLIBC_2.2.5)
+  [UNDEF] memmove (ver=GLIBC_2.2.5)
+  [UNDEF] o2i_SCT_LIST (ver=None)
+  [UNDEF] open (ver=GLIBC_2.2.5)
+  [UNDEF] ossl_crypto_condvar_broadcast (ver=None)
+  [UNDEF] ossl_crypto_condvar_free (ver=None)
+  [UNDEF] ossl_crypto_condvar_new (ver=None)
+  [UNDEF] ossl_crypto_condvar_signal (ver=None)
+  [UNDEF] ossl_crypto_condvar_wait (ver=None)
+  [UNDEF] ossl_crypto_condvar_wait_timeout (ver=None)
+  [UNDEF] ossl_crypto_mutex_free (ver=None)
+  [UNDEF] ossl_crypto_mutex_lock (ver=None)
+  [UNDEF] ossl_crypto_mutex_new (ver=None)
+  [UNDEF] ossl_crypto_mutex_unlock (ver=None)
+  [UNDEF] ossl_crypto_thread_native_clean (ver=None)
+  [UNDEF] ossl_crypto_thread_native_join (ver=None)
+  [UNDEF] ossl_crypto_thread_native_start (ver=None)
+  [UNDEF] ossl_ctype_check (ver=None)
+  [UNDEF] ossl_fnv1a_hash (ver=None)
+  [UNDEF] ossl_isdigit (ver=None)
+  [UNDEF] ossl_quic_vlint_decode_unchecked (ver=None)
+  [UNDEF] ossl_safe_getenv (ver=None)
+  [UNDEF] ossl_time_now (ver=None)
+  [UNDEF] poll (ver=GLIBC_2.2.5)
+  [UNDEF] posix_memalign (ver=GLIBC_2.2.5)
+  [UNDEF] pthread_attr_destroy (ver=GLIBC_2.2.5)
+  [UNDEF] pthread_attr_init (ver=GLIBC_2.2.5)
+  [UNDEF] pthread_attr_setdetachstate (ver=GLIBC_2.2.5)
+  [UNDEF] pthread_cond_broadcast (ver=GLIBC_2.3.2)
+  [UNDEF] pthread_cond_destroy (ver=GLIBC_2.3.2)
+  [UNDEF] pthread_cond_init (ver=GLIBC_2.3.2)
+  [UNDEF] pthread_cond_signal (ver=GLIBC_2.3.2)
+  [UNDEF] pthread_cond_wait (ver=GLIBC_2.3.2)
+  [UNDEF] pthread_create (ver=GLIBC_2.34)
+  [UNDEF] pthread_getspecific (ver=GLIBC_2.34)
+  [UNDEF] pthread_join (ver=GLIBC_2.34)
+  [UNDEF] pthread_key_create (ver=GLIBC_2.34)
+  [UNDEF] pthread_key_delete (ver=GLIBC_2.34)
+  [UNDEF] pthread_mutex_destroy (ver=GLIBC_2.2.5)
+  [UNDEF] pthread_mutex_init (ver=GLIBC_2.2.5)
+  [UNDEF] pthread_mutex_lock (ver=GLIBC_2.2.5)
+  [UNDEF] pthread_mutex_unlock (ver=GLIBC_2.2.5)
+  [UNDEF] pthread_once (ver=GLIBC_2.34)
+  [UNDEF] pthread_rwlock_destroy (ver=GLIBC_2.34)
+  [UNDEF] pthread_rwlock_init (ver=GLIBC_2.34)
+  [UNDEF] pthread_rwlock_rdlock (ver=GLIBC_2.34)
+  [UNDEF] pthread_rwlock_unlock (ver=GLIBC_2.34)
+  [UNDEF] pthread_rwlock_wrlock (ver=GLIBC_2.34)
+  [UNDEF] pthread_self (ver=GLIBC_2.2.5)
+  [UNDEF] pthread_setspecific (ver=GLIBC_2.34)
+  [UNDEF] readdir (ver=GLIBC_2.2.5)
+  [UNDEF] secure_getenv (ver=GLIBC_2.17)
+  [UNDEF] setbuf (ver=GLIBC_2.2.5)
+  [UNDEF] shmat (ver=GLIBC_2.2.5)
+  [UNDEF] shmdt (ver=GLIBC_2.2.5)
+  [UNDEF] shmget (ver=GLIBC_2.2.5)
+  [UNDEF] signal (ver=GLIBC_2.2.5)
+  [UNDEF] ssl3_cbc_digest_record (ver=None)
+  [UNDEF] ssl3_cbc_remove_padding_and_mac (ver=None)
+  [UNDEF] stat (ver=GLIBC_2.33)
+  [UNDEF] stderr (ver=GLIBC_2.2.5)
+  [UNDEF] stdin (ver=GLIBC_2.2.5)
+  [UNDEF] strchr (ver=GLIBC_2.2.5)
+  [UNDEF] strcpy (ver=GLIBC_2.2.5)
+  [UNDEF] strcspn (ver=GLIBC_2.2.5)
+  [UNDEF] strncmp (ver=GLIBC_2.2.5)
+  [UNDEF] strrchr (ver=GLIBC_2.2.5)
+  [UNDEF] strspn (ver=GLIBC_2.2.5)
+  [UNDEF] strtoul (ver=GLIBC_2.2.5)
+  [UNDEF] tcgetattr (ver=GLIBC_2.2.5)
+  [UNDEF] tcsetattr (ver=GLIBC_2.2.5)
+  [UNDEF] tls1_cbc_remove_padding_and_mac (ver=None)
+  [UNDEF] uname (ver=GLIBC_2.2.5)
+[STEP] Total undefined symbols so far: 757
+[STEP] Resolving symbols to providers...
+[Warning] Symbol OPENSSL_3.3.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[Warning] Symbol OPENSSL_3.2.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[Warning] Symbol OPENSSL_3.4.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[Warning] Symbol OPENSSL_3.5.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[Warning] Symbol OPENSSL_3.0.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[INFO] Mapped 497 symbols to shared libraries
+  [MAP] SSL_CTX_use_PrivateKey_file -> libssl.so.3
+  [MAP] SSL_get_error -> libssl.so.3
+  [MAP] BIO_set_callback -> libcrypto.so.3
+  [MAP] SSL_read -> libssl.so.3
+  [MAP] SSL_CTX_set_verify -> libssl.so.3
+  [MAP] SSL_session_reused -> libssl.so.3
+  [MAP] BIO_ctrl -> libcrypto.so.3
+  [MAP] ERR_error_string -> libcrypto.so.3
+  [MAP] SSL_get_shutdown -> libssl.so.3
+  [MAP] SSL_get_current_cipher -> libssl.so.3
+  [MAP] X509_free -> libcrypto.so.3
+  [MAP] SSL_free -> libssl.so.3
+  [MAP] SSL_get_wbio -> libssl.so.3
+  [MAP] SSL_CTX_set_timeout -> libssl.so.3
+  [MAP] SSL_set_fd -> libssl.so.3
+  [MAP] SSL_CIPHER_get_version -> libssl.so.3
+  [MAP] SSL_load_client_CA_file -> libssl.so.3
+  [MAP] SSL_CTX_use_certificate_chain_file -> libssl.so.3
+  [MAP] OPENSSL_init_ssl -> libssl.so.3
+  [MAP] SSL_CTX_ctrl -> libssl.so.3
+  [MAP] SSL_peek -> libssl.so.3
+  [MAP] SSL_CTX_set_cipher_list -> libssl.so.3
+  [MAP] SSL_new -> libssl.so.3
+  [MAP] SSL_CTX_set_client_CA_list -> libssl.so.3
+  [MAP] SSL_CIPHER_get_name -> libssl.so.3
+  [MAP] RAND_load_file -> libcrypto.so.3
+  [MAP] SSL_shutdown -> libssl.so.3
+  [MAP] RAND_status -> libcrypto.so.3
+  [MAP] SSL_CTX_load_verify_locations -> libssl.so.3
+  [MAP] X509_digest -> libcrypto.so.3
+  [MAP] ERR_get_error -> libcrypto.so.3
+  [MAP] SSL_get_rbio -> libssl.so.3
+  [MAP] SSL_CTX_new -> libssl.so.3
+  [MAP] SSL_CTX_set_session_id_context -> libssl.so.3
+  [MAP] EVP_sha256 -> libcrypto.so.3
+  [MAP] EC_KEY_free -> libcrypto.so.3
+  [MAP] SSL_get_fd -> libssl.so.3
+  [MAP] SSL_get1_peer_certificate -> libssl.so.3
+  [MAP] SSL_accept -> libssl.so.3
+  [MAP] SSL_CTX_set_options -> libssl.so.3
+  [MAP] SSL_write -> libssl.so.3
+  [MAP] EC_KEY_new_by_curve_name -> libcrypto.so.3
+  [MAP] TLS_server_method -> libssl.so.3
+  [MAP] OSSL_PARAM_get_int -> libcrypto.so.3
+  [MAP] EVP_DecryptFinal_ex -> libcrypto.so.3
+  [MAP] OPENSSL_sk_new_null -> libcrypto.so.3
+  [MAP] EVP_PKEY_copy_parameters -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_init -> libcrypto.so.3
+  [MAP] BN_get_rfc3526_prime_8192 -> libcrypto.so.3
+  [MAP] ERR_pop_to_mark -> libcrypto.so.3
+  [MAP] X509_self_signed -> libcrypto.so.3
+  [MAP] CRYPTO_strdup -> libcrypto.so.3
+  [MAP] SCT_set_source -> libcrypto.so.3
+  [MAP] EVP_PKEY_public_check -> libcrypto.so.3
+  [MAP] OSSL_STORE_INFO_get0_NAME -> libcrypto.so.3
+  [MAP] COMP_expand_block -> libcrypto.so.3
+  [MAP] EVP_PKEY_encrypt_init -> libcrypto.so.3
+  [MAP] OPENSSL_sk_push -> libcrypto.so.3
+  [MAP] OSSL_STORE_INFO_get0_CERT -> libcrypto.so.3
+  [MAP] ASN1_TYPE_get -> libcrypto.so.3
+  [MAP] BIO_closesocket -> libcrypto.so.3
+  [MAP] EVP_MAC_free -> libcrypto.so.3
+  [MAP] CRYPTO_free -> libcrypto.so.3
+  [MAP] OSSL_PARAM_construct_end -> libcrypto.so.3
+  [MAP] CTLOG_STORE_new_ex -> libcrypto.so.3
+  [MAP] ENGINE_get_digest -> libcrypto.so.3
+  [MAP] EVP_MD_get_type -> libcrypto.so.3
+  [MAP] OpenSSL_version -> libcrypto.so.3
+  [MAP] OSSL_STORE_error -> libcrypto.so.3
+  [MAP] OBJ_txt2nid -> libcrypto.so.3
+  [MAP] SRP_check_known_gN_param -> libcrypto.so.3
+  [MAP] EVP_PKEY_paramgen -> libcrypto.so.3
+  [MAP] X509_get0_pubkey -> libcrypto.so.3
+  [MAP] CT_POLICY_EVAL_CTX_free -> libcrypto.so.3
+  [MAP] OSSL_PARAM_get_size_t -> libcrypto.so.3
+  [MAP] EVP_MAC_CTX_free -> libcrypto.so.3
+  [MAP] EVP_KDF_CTX_new -> libcrypto.so.3
+  [MAP] CRYPTO_secure_free -> libcrypto.so.3
+  [MAP] EVP_PKEY_keygen -> libcrypto.so.3
+  [MAP] ERR_clear_last_mark -> libcrypto.so.3
+  [MAP] OBJ_sn2nid -> libcrypto.so.3
+  [MAP] i2d_X509_NAME -> libcrypto.so.3
+  [MAP] EVP_PKEY_get_ec_point_conv_form -> libcrypto.so.3
+  [MAP] ERR_set_error -> libcrypto.so.3
+  [MAP] BUF_MEM_grow -> libcrypto.so.3
+  [MAP] OPENSSL_sk_set_thunks -> libcrypto.so.3
+  [MAP] EVP_MD_CTX_free -> libcrypto.so.3
+  [MAP] ERR_peek_last_error -> libcrypto.so.3
+  [MAP] OPENSSL_sk_shift -> libcrypto.so.3
+  [MAP] EVP_MD_get0_provider -> libcrypto.so.3
+  [MAP] OPENSSL_LH_set_thunks -> libcrypto.so.3
+  [MAP] BIO_up_ref -> libcrypto.so.3
+  [MAP] CRYPTO_free_ex_data -> libcrypto.so.3
+  [MAP] i2d_X509 -> libcrypto.so.3
+  [MAP] SRP_Calc_B_ex -> libcrypto.so.3
+  [MAP] EVP_PKEY_new_mac_key -> libcrypto.so.3
+  [MAP] ERR_peek_error -> libcrypto.so.3
+  [MAP] ASYNC_WAIT_CTX_set_callback -> libcrypto.so.3
+  [MAP] UINT32_it -> libcrypto.so.3
+  [MAP] OSSL_STORE_close -> libcrypto.so.3
+  [MAP] OBJ_find_sigid_algs -> libcrypto.so.3
+  [MAP] X509_chain_up_ref -> libcrypto.so.3
+  [MAP] d2i_X509_EXTENSIONS -> libcrypto.so.3
+  [MAP] CRYPTO_malloc -> libcrypto.so.3
+  [MAP] BIO_write_ex -> libcrypto.so.3
+  [MAP] ASN1_OCTET_STRING_it -> libcrypto.so.3
+  [MAP] X509_VERIFY_PARAM_new -> libcrypto.so.3
+  [MAP] OCSP_BASICRESP_free -> libcrypto.so.3
+  [MAP] EVP_CIPHER_up_ref -> libcrypto.so.3
+  [MAP] conf_ssl_get_cmd -> libcrypto.so.3
+  [MAP] OPENSSL_DIR_end -> libcrypto.so.3
+  [MAP] X509_get_X509_PUBKEY -> libcrypto.so.3
+  [MAP] EVP_DigestFinal_ex -> libcrypto.so.3
+  [MAP] EVP_MD_CTX_ctrl -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_get0_param -> libcrypto.so.3
+  [MAP] d2i_OCSP_RESPID -> libcrypto.so.3
+  [MAP] EVP_PKEY_set1_encoded_public_key -> libcrypto.so.3
+  [MAP] OSSL_PARAM_BLD_push_uint -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_get_key_length -> libcrypto.so.3
+  [MAP] X509_VERIFY_PARAM_set1 -> libcrypto.so.3
+  [MAP] OPENSSL_strtoul -> libcrypto.so.3
+  [MAP] EVP_DigestVerify -> libcrypto.so.3
+  [MAP] EVP_PKEY_digestsign_supports_digest -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_get0_chain -> libcrypto.so.3
+  [MAP] EVP_PKEY_get_bn_param -> libcrypto.so.3
+  [MAP] OSSL_PARAM_BLD_push_BN -> libcrypto.so.3
+  [MAP] SRP_Calc_x_ex -> libcrypto.so.3
+  [MAP] BIO_push -> libcrypto.so.3
+  [MAP] CRYPTO_THREAD_read_lock -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_get_block_size -> libcrypto.so.3
+  [MAP] OBJ_nid2obj -> libcrypto.so.3
+  [MAP] SRP_Verify_A_mod_N -> libcrypto.so.3
+  [MAP] SCT_LIST_validate -> libcrypto.so.3
+  [MAP] EVP_CIPHER_is_a -> libcrypto.so.3
+  [MAP] INT32_it -> libcrypto.so.3
+  [MAP] SCT_LIST_free -> libcrypto.so.3
+  [MAP] OSSL_PARAM_locate_const -> libcrypto.so.3
+  [MAP] CRYPTO_THREAD_run_once -> libcrypto.so.3
+  [MAP] ZINT32_it -> libcrypto.so.3
+  [MAP] BIO_sendmmsg -> libcrypto.so.3
+  [MAP] CRYPTO_THREAD_lock_new -> libcrypto.so.3
+  [MAP] BN_num_bits -> libcrypto.so.3
+  [MAP] BIO_read -> libcrypto.so.3
+  [MAP] X509_cmp -> libcrypto.so.3
+  [MAP] EVP_SIGNATURE_free -> libcrypto.so.3
+  [MAP] CTLOG_STORE_free -> libcrypto.so.3
+  [MAP] BUF_MEM_new -> libcrypto.so.3
+  [MAP] CRYPTO_THREAD_lock_free -> libcrypto.so.3
+  [MAP] EVP_PKEY_get_field_type -> libcrypto.so.3
+  [MAP] OPENSSL_strcasecmp -> libcrypto.so.3
+  [MAP] OPENSSL_LH_num_items -> libcrypto.so.3
+  [MAP] OBJ_nid2sn -> libcrypto.so.3
+  [MAP] BIO_recvmmsg -> libcrypto.so.3
+  [MAP] BIO_s_socket -> libcrypto.so.3
+  [MAP] OCSP_resp_get0 -> libcrypto.so.3
+  [MAP] HMAC_size -> libcrypto.so.3
+  [MAP] ERR_set_mark -> libcrypto.so.3
+  [MAP] EVP_PKEY_asn1_find_str -> libcrypto.so.3
+  [MAP] RAND_bytes_ex -> libcrypto.so.3
+  [MAP] X509_STORE_load_path -> libcrypto.so.3
+  [MAP] EVP_DigestSign -> libcrypto.so.3
+  [MAP] BN_bin2bn -> libcrypto.so.3
+  [MAP] OSSL_STORE_load -> libcrypto.so.3
+  [MAP] OPENSSL_LH_error -> libcrypto.so.3
+  [MAP] EVP_PKEY_CTX_set_params -> libcrypto.so.3
+  [MAP] X509_get_subject_name -> libcrypto.so.3
+  [MAP] EVP_MAC_init -> libcrypto.so.3
+  [MAP] EVP_PKEY_free -> libcrypto.so.3
+  [MAP] EVP_MD_CTX_get0_md -> libcrypto.so.3
+  [MAP] X509_get_signature_info -> libcrypto.so.3
+  [MAP] OSSL_PARAM_construct_octet_string -> libcrypto.so.3
+  [MAP] X509_get_issuer_name -> libcrypto.so.3
+  [MAP] OSSL_STORE_INFO_get_type -> libcrypto.so.3
+  [MAP] EVP_PKEY_decrypt -> libcrypto.so.3
+  [MAP] EVP_PKEY_CTX_set_dh_pad -> libcrypto.so.3
+  [MAP] EVP_DigestInit -> libcrypto.so.3
+  [MAP] OPENSSL_sk_sort -> libcrypto.so.3
+  [MAP] COMP_compress_block -> libcrypto.so.3
+  [MAP] OCSP_SINGLERESP_get1_ext_d2i -> libcrypto.so.3
+  [MAP] OPENSSL_sk_new_reserve -> libcrypto.so.3
+  [MAP] EVP_KEYMGMT_fetch -> libcrypto.so.3
+  [MAP] EVP_Cipher -> libcrypto.so.3
+  [MAP] OSSL_PARAM_construct_octet_ptr -> libcrypto.so.3
+  [MAP] EVP_MD_get0_name -> libcrypto.so.3
+  [MAP] X509_NAME_hash_ex -> libcrypto.so.3
+  [MAP] OPENSSL_LH_doall -> libcrypto.so.3
+  [MAP] EVP_EncryptFinal -> libcrypto.so.3
+  [MAP] CT_POLICY_EVAL_CTX_new_ex -> libcrypto.so.3
+  [MAP] ENGINE_load_ssl_client_cert -> libcrypto.so.3
+  [MAP] OSSL_LIB_CTX_get_data -> libcrypto.so.3
+  [MAP] OSSL_LIB_CTX_set0_default -> libcrypto.so.3
+  [MAP] OBJ_bsearch_ -> libcrypto.so.3
+  [MAP] EVP_MD_CTX_copy -> libcrypto.so.3
+  [MAP] EVP_MAC_CTX_dup -> libcrypto.so.3
+  [MAP] OSSL_ERR_STATE_restore -> libcrypto.so.3
+  [MAP] BIO_get_rpoll_descriptor -> libcrypto.so.3
+  [MAP] EVP_PKEY_get_id -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_set_verify_cb -> libcrypto.so.3
+  [MAP] EVP_PKEY_get_security_bits -> libcrypto.so.3
+  [MAP] EVP_DigestSignInit_ex -> libcrypto.so.3
+  [MAP] COMP_CTX_free -> libcrypto.so.3
+  [MAP] OSSL_PARAM_construct_uint -> libcrypto.so.3
+  [MAP] EVP_KDF_derive -> libcrypto.so.3
+  [MAP] EVP_PKEY_encapsulate_init -> libcrypto.so.3
+  [MAP] OSSL_STORE_INFO_free -> libcrypto.so.3
+  [MAP] OBJ_ln2nid -> libcrypto.so.3
+  [MAP] EVP_KEYMGMT_free -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_free -> libcrypto.so.3
+  [MAP] ASN1_ANY_it -> libcrypto.so.3
+  [MAP] HMAC_CTX_new -> libcrypto.so.3
+  [MAP] d2i_PrivateKey_ex_bio -> libcrypto.so.3
+  [MAP] SRP_Verify_B_mod_N -> libcrypto.so.3
+  [MAP] OSSL_ERR_STATE_save_to_mark -> libcrypto.so.3
+  [MAP] OSSL_PARAM_BLD_to_param -> libcrypto.so.3
+  [MAP] OSSL_ERR_STATE_save -> libcrypto.so.3
+  [MAP] EVP_PKEY_param_check_quick -> libcrypto.so.3
+  [MAP] OPENSSL_cleanse -> libcrypto.so.3
+  [MAP] d2i_OCSP_RESPONSE -> libcrypto.so.3
+  [MAP] BIO_ADDR_rawaddress -> libcrypto.so.3
+  [MAP] BN_dup -> libcrypto.so.3
+  [MAP] EVP_PKEY_set_type -> libcrypto.so.3
+  [MAP] OPENSSL_sk_set_cmp_func -> libcrypto.so.3
+  [MAP] EVP_MD_CTX_get_pkey_ctx -> libcrypto.so.3
+  [MAP] BIO_s_null -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_set0_dane -> libcrypto.so.3
+  [MAP] X509_verify_cert_error_string -> libcrypto.so.3
+  [MAP] EVP_DigestInit_ex -> libcrypto.so.3
+  [MAP] X509_get_signature_nid -> libcrypto.so.3
+  [MAP] BN_get_rfc3526_prime_3072 -> libcrypto.so.3
+  [MAP] HMAC_Update -> libcrypto.so.3
+  [MAP] EVP_MAC_CTX_new -> libcrypto.so.3
+  [MAP] BIO_fd_non_fatal_error -> libcrypto.so.3
+  [MAP] OPENSSL_sk_free -> libcrypto.so.3
+  [MAP] BIO_get_wpoll_descriptor -> libcrypto.so.3
+  [MAP] EVP_PKEY_derive_init -> libcrypto.so.3
+  [MAP] CRYPTO_clear_free -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_set_flags -> libcrypto.so.3
+  [MAP] EVP_PKEY_decapsulate_init -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_new_ex -> libcrypto.so.3
+  [MAP] BN_free -> libcrypto.so.3
+  [MAP] OPENSSL_LH_delete -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_free -> libcrypto.so.3
+  [MAP] BIO_ADDR_rawport -> libcrypto.so.3
+  [MAP] X509_STORE_load_store_ex -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_get_error -> libcrypto.so.3
+  [MAP] BIO_f_buffer -> libcrypto.so.3
+  [MAP] BIO_set_flags -> libcrypto.so.3
+  [MAP] OPENSSL_sk_find -> libcrypto.so.3
+  [MAP] OSSL_ERR_STATE_new -> libcrypto.so.3
+  [MAP] OSSL_PARAM_get_uint -> libcrypto.so.3
+  [MAP] CRYPTO_strndup -> libcrypto.so.3
+  [MAP] BIO_pop -> libcrypto.so.3
+  [MAP] EVP_PKEY_get_size -> libcrypto.so.3
+  [MAP] CONF_parse_list -> libcrypto.so.3
+  [MAP] CRYPTO_memdup -> libcrypto.so.3
+  [MAP] d2i_PUBKEY_ex -> libcrypto.so.3
+  [MAP] EVP_PKEY_CTX_ctrl -> libcrypto.so.3
+  [MAP] EVP_EncryptUpdate -> libcrypto.so.3
+  [MAP] EVP_PKEY_is_a -> libcrypto.so.3
+  [MAP] OPENSSL_sk_pop -> libcrypto.so.3
+  [MAP] X509_it -> libcrypto.so.3
+  [MAP] EVP_DigestSignFinal -> libcrypto.so.3
+  [MAP] ERR_clear_error -> libcrypto.so.3
+  [MAP] ENGINE_get_cipher -> libcrypto.so.3
+  [MAP] X509_STORE_up_ref -> libcrypto.so.3
+  [MAP] X509_verify_cert -> libcrypto.so.3
+  [MAP] OSSL_PROVIDER_get_capabilities -> libcrypto.so.3
+  [MAP] OPENSSL_init_crypto -> libcrypto.so.3
+  [MAP] EVP_PKEY_CTX_new_from_pkey -> libcrypto.so.3
+  [MAP] EVP_MD_CTX_copy_ex -> libcrypto.so.3
+  [MAP] BN_ucmp -> libcrypto.so.3
+  [MAP] OPENSSL_sk_unshift -> libcrypto.so.3
+  [MAP] EVP_PKEY_derive -> libcrypto.so.3
+  [MAP] EVP_CipherFinal_ex -> libcrypto.so.3
+  [MAP] BN_is_zero -> libcrypto.so.3
+  [MAP] SCT_free -> libcrypto.so.3
+  [MAP] EVP_CIPHER_get_key_length -> libcrypto.so.3
+  [MAP] X509_STORE_free -> libcrypto.so.3
+  [MAP] EVP_DigestUpdate -> libcrypto.so.3
+  [MAP] ASYNC_WAIT_CTX_free -> libcrypto.so.3
+  [MAP] CT_POLICY_EVAL_CTX_set1_cert -> libcrypto.so.3
+  [MAP] X509_VERIFY_PARAM_move_peername -> libcrypto.so.3
+  [MAP] BIO_s_datagram -> libcrypto.so.3
+  [MAP] OCSP_RESPONSE_free -> libcrypto.so.3
+  [MAP] EC_KEY_get0_group -> libcrypto.so.3
+  [MAP] BIO_test_flags -> libcrypto.so.3
+  [MAP] OPENSSL_LH_retrieve -> libcrypto.so.3
+  [MAP] CRYPTO_new_ex_data -> libcrypto.so.3
+  [MAP] PEM_read_bio_X509_AUX -> libcrypto.so.3
+  [MAP] OPENSSL_LH_set_down_load -> libcrypto.so.3
+  [MAP] OSSL_DECODER_CTX_new_for_pkey -> libcrypto.so.3
+  [MAP] OPENSSL_sk_dup -> libcrypto.so.3
+  [MAP] BIO_clear_flags -> libcrypto.so.3
+  [MAP] EVP_MD_free -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_init_rpk -> libcrypto.so.3
+  [MAP] ZUINT64_it -> libcrypto.so.3
+  [MAP] EVP_get_digestbyname -> libcrypto.so.3
+  [MAP] EVP_MD_fetch -> libcrypto.so.3
+  [MAP] EVP_PKEY_CTX_set_group_name -> libcrypto.so.3
+  [MAP] ERR_count_to_mark -> libcrypto.so.3
+  [MAP] X509_STORE_add_cert -> libcrypto.so.3
+  [MAP] EVP_PKEY_get1_encoded_public_key -> libcrypto.so.3
+  [MAP] OPENSSL_LH_get_down_load -> libcrypto.so.3
+  [MAP] d2i_X509_NAME -> libcrypto.so.3
+  [MAP] X509_VERIFY_PARAM_inherit -> libcrypto.so.3
+  [MAP] SRP_Calc_client_key_ex -> libcrypto.so.3
+  [MAP] OPENSSL_LH_new -> libcrypto.so.3
+  [MAP] BIO_find_type -> libcrypto.so.3
+  [MAP] EVP_KDF_fetch -> libcrypto.so.3
+  [MAP] EVP_CIPHER_get_params -> libcrypto.so.3
+  [MAP] EVP_PKEY_paramgen_init -> libcrypto.so.3
+  [MAP] BIO_get_retry_reason -> libcrypto.so.3
+  [MAP] BUF_MEM_free -> libcrypto.so.3
+  [MAP] CRYPTO_THREAD_unlock -> libcrypto.so.3
+  [MAP] BIO_new -> libcrypto.so.3
+  [MAP] COMP_CTX_get_method -> libcrypto.so.3
+  [MAP] OBJ_nid2ln -> libcrypto.so.3
+  [MAP] RAND_priv_bytes_ex -> libcrypto.so.3
+  [MAP] PEM_read_bio_PrivateKey_ex -> libcrypto.so.3
+  [MAP] CRYPTO_zalloc -> libcrypto.so.3
+  [MAP] EVP_PKEY_get_group_name -> libcrypto.so.3
+  [MAP] BIO_free -> libcrypto.so.3
+  [MAP] X509_get_key_usage -> libcrypto.so.3
+  [MAP] EVP_PKEY_encapsulate -> libcrypto.so.3
+  [MAP] OPENSSL_sk_delete -> libcrypto.so.3
+  [MAP] X509_get_ext_d2i -> libcrypto.so.3
+  [MAP] EVP_KEYEXCH_free -> libcrypto.so.3
+  [MAP] EVP_CIPHER_get_block_size -> libcrypto.so.3
+  [MAP] EVP_DecryptInit_ex -> libcrypto.so.3
+  [MAP] EVP_EncryptFinal_ex -> libcrypto.so.3
+  [MAP] EVP_CIPHER_fetch -> libcrypto.so.3
+  [MAP] X509_NAME_dup -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_get0_cipher -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_get_iv_length -> libcrypto.so.3
+  [MAP] X509_chain_check_suiteb -> libcrypto.so.3
+  [MAP] ASYNC_get_current_job -> libcrypto.so.3
+  [MAP] X509_get_extension_flags -> libcrypto.so.3
+  [MAP] BIO_ADDR_clear -> libcrypto.so.3
+  [MAP] OSSL_PARAM_construct_int -> libcrypto.so.3
+  [MAP] X509_VERIFY_PARAM_free -> libcrypto.so.3
+  [MAP] OSSL_PARAM_BLD_free -> libcrypto.so.3
+  [MAP] EVP_PKEY_up_ref -> libcrypto.so.3
+  [MAP] EVP_PKEY_get_bits -> libcrypto.so.3
+  [MAP] BUF_reverse -> libcrypto.so.3
+  [MAP] EVP_CIPHER_free -> libcrypto.so.3
+  [MAP] OSSL_PARAM_construct_uint64 -> libcrypto.so.3
+  [MAP] i2d_X509_EXTENSIONS -> libcrypto.so.3
+  [MAP] OSSL_DECODER_CTX_free -> libcrypto.so.3
+  [MAP] OBJ_create -> libcrypto.so.3
+  [MAP] EVP_CIPHER_get0_provider -> libcrypto.so.3
+  [MAP] EVP_Digest -> libcrypto.so.3
+  [MAP] BN_bn2bin -> libcrypto.so.3
+  [MAP] EVP_EncryptInit_ex -> libcrypto.so.3
+  [MAP] conf_ssl_name_find -> libcrypto.so.3
+  [MAP] EVP_PKEY_new -> libcrypto.so.3
+  [MAP] X509_up_ref -> libcrypto.so.3
+  [MAP] EVP_MD_up_ref -> libcrypto.so.3
+  [MAP] CRYPTO_memcmp -> libcrypto.so.3
+  [MAP] SRP_Calc_u_ex -> libcrypto.so.3
+  [MAP] OPENSSL_sk_pop_free -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_ctrl -> libcrypto.so.3
+  [MAP] EVP_MD_CTX_new -> libcrypto.so.3
+  [MAP] EVP_DigestVerifyInit_ex -> libcrypto.so.3
+  [MAP] EC_GROUP_get_curve_name -> libcrypto.so.3
+  [MAP] X509_new_ex -> libcrypto.so.3
+  [MAP] OSSL_DECODER_from_bio -> libcrypto.so.3
+  [MAP] ASYNC_start_job -> libcrypto.so.3
+  [MAP] X509_check_private_key -> libcrypto.so.3
+  [MAP] SRP_Calc_server_key -> libcrypto.so.3
+  [MAP] EVP_EncryptInit_ex2 -> libcrypto.so.3
+  [MAP] X509_STORE_new -> libcrypto.so.3
+  [MAP] BIO_int_ctrl -> libcrypto.so.3
+  [MAP] i2d_X509_PUBKEY -> libcrypto.so.3
+  [MAP] EVP_KEYEXCH_fetch -> libcrypto.so.3
+  [MAP] EVP_SIGNATURE_fetch -> libcrypto.so.3
+  [MAP] OCSP_resp_count -> libcrypto.so.3
+  [MAP] EVP_CIPHER_get_mode -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_new -> libcrypto.so.3
+  [MAP] EVP_PKEY_asn1_get0_info -> libcrypto.so.3
+  [MAP] COMP_CTX_new -> libcrypto.so.3
+  [MAP] OSSL_PARAM_construct_size_t -> libcrypto.so.3
+  [MAP] ASN1_item_free -> libcrypto.so.3
+  [MAP] EVP_DecryptFinal -> libcrypto.so.3
+  [MAP] OSSL_PARAM_get_uint32 -> libcrypto.so.3
+  [MAP] ASN1_item_d2i -> libcrypto.so.3
+  [MAP] OPENSSL_sk_num -> libcrypto.so.3
+  [MAP] EVP_KEYMGMT_get0_provider -> libcrypto.so.3
+  [MAP] BIO_snprintf -> libcrypto.so.3
+  [MAP] ENGINE_finish -> libcrypto.so.3
+  [MAP] EVP_MAC_fetch -> libcrypto.so.3
+  [MAP] BIO_ADDR_copy -> libcrypto.so.3
+  [MAP] OSSL_LIB_CTX_get_conf_diagnostics -> libcrypto.so.3
+  [MAP] EVP_KDF_free -> libcrypto.so.3
+  [MAP] EVP_PKEY_fromdata_init -> libcrypto.so.3
+  [MAP] BIO_err_is_non_fatal -> libcrypto.so.3
+  [MAP] EVP_MAC_update -> libcrypto.so.3
+  [MAP] OSSL_PARAM_construct_uint32 -> libcrypto.so.3
+  [MAP] OSSL_STORE_open -> libcrypto.so.3
+  [MAP] HMAC_Final -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_get_params -> libcrypto.so.3
+  [MAP] ENGINE_get_digest_engine -> libcrypto.so.3
+  [MAP] EVP_PKEY_set1_DH -> libcrypto.so.3
+  [MAP] HMAC_CTX_free -> libcrypto.so.3
+  [MAP] OSSL_PARAM_free -> libcrypto.so.3
+  [MAP] d2i_X509 -> libcrypto.so.3
+  [MAP] EVP_CIPHER_get_iv_length -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_get_tag_length -> libcrypto.so.3
+  [MAP] ERR_new -> libcrypto.so.3
+  [MAP] X509_VERIFY_PARAM_set_auth_level -> libcrypto.so.3
+  [MAP] i2d_OCSP_RESPID -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_set_ex_data -> libcrypto.so.3
+  [MAP] EVP_MD_CTX_get_size_ex -> libcrypto.so.3
+  [MAP] EVP_PKEY_encrypt -> libcrypto.so.3
+  [MAP] i2d_PUBKEY -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_get1_chain -> libcrypto.so.3
+  [MAP] X509_STORE_load_file_ex -> libcrypto.so.3
+  [MAP] HMAC_Init_ex -> libcrypto.so.3
+  [MAP] EVP_PKEY_decapsulate -> libcrypto.so.3
+  [MAP] ERR_set_debug -> libcrypto.so.3
+  [MAP] OPENSSL_sk_new -> libcrypto.so.3
+  [MAP] EVP_MD_get_size -> libcrypto.so.3
+  [MAP] OPENSSL_DIR_read -> libcrypto.so.3
+  [MAP] EVP_PKEY_keygen_init -> libcrypto.so.3
+  [MAP] EVP_PKEY_CTX_set_rsa_padding -> libcrypto.so.3
+  [MAP] ZINT64_it -> libcrypto.so.3
+  [MAP] OSSL_STORE_eof -> libcrypto.so.3
+  [MAP] BIO_ADDR_family -> libcrypto.so.3
+  [MAP] CT_POLICY_EVAL_CTX_set_time -> libcrypto.so.3
+  [MAP] EVP_MD_is_a -> libcrypto.so.3
+  [MAP] BN_get_rfc3526_prime_2048 -> libcrypto.so.3
+  [MAP] EVP_PKEY_missing_parameters -> libcrypto.so.3
+  [MAP] EVP_PKEY_CTX_new_from_name -> libcrypto.so.3
+  [MAP] BUF_MEM_grow_clean -> libcrypto.so.3
+  [MAP] BIO_free_all -> libcrypto.so.3
+  [MAP] CRYPTO_realloc -> libcrypto.so.3
+  [MAP] CT_POLICY_EVAL_CTX_set_shared_CTLOG_STORE -> libcrypto.so.3
+  [MAP] OPENSSL_LH_insert -> libcrypto.so.3
+  [MAP] OSSL_PARAM_construct_utf8_string -> libcrypto.so.3
+  [MAP] ERR_vset_error -> libcrypto.so.3
+  [MAP] EVP_PKEY_decrypt_init -> libcrypto.so.3
+  [MAP] OBJ_add_sigid -> libcrypto.so.3
+  [MAP] EVP_DecryptUpdate -> libcrypto.so.3
+  [MAP] OSSL_PARAM_get_uint64 -> libcrypto.so.3
+  [MAP] CRYPTO_get_ex_new_index -> libcrypto.so.3
+  [MAP] X509_EXTENSION_free -> libcrypto.so.3
+  [MAP] conf_ssl_get -> libcrypto.so.3
+  [MAP] EVP_DigestVerifyUpdate -> libcrypto.so.3
+  [MAP] OPENSSL_LH_doall_arg -> libcrypto.so.3
+  [MAP] ENGINE_get_cipher_engine -> libcrypto.so.3
+  [MAP] OSSL_STACK_OF_X509_free -> libcrypto.so.3
+  [MAP] OCSP_RESPID_free -> libcrypto.so.3
+  [MAP] EVP_PKEY_fromdata -> libcrypto.so.3
+  [MAP] PEM_read_bio -> libcrypto.so.3
+  [MAP] EVP_PKEY_new_raw_private_key_ex -> libcrypto.so.3
+  [MAP] OSSL_PARAM_BLD_new -> libcrypto.so.3
+  [MAP] PEM_read_bio_X509 -> libcrypto.so.3
+  [MAP] CT_POLICY_EVAL_CTX_set1_issuer -> libcrypto.so.3
+  [MAP] SRP_Calc_A -> libcrypto.so.3
+  [MAP] X509_NAME_cmp -> libcrypto.so.3
+  [MAP] EVP_Q_mac -> libcrypto.so.3
+  [MAP] OSSL_PROVIDER_do_all -> libcrypto.so.3
+  [MAP] EVP_CIPHER_get_flags -> libcrypto.so.3
+  [MAP] BIO_s_dgram_mem -> libcrypto.so.3
+  [MAP] EVP_PKEY_CTX_set_rsa_pss_saltlen -> libcrypto.so.3
+  [MAP] EVP_KDF_CTX_free -> libcrypto.so.3
+  [MAP] EVP_PKEY_derive_set_peer -> libcrypto.so.3
+  [MAP] o2i_SCT_LIST -> libcrypto.so.3
+  [MAP] OPENSSL_strncasecmp -> libcrypto.so.3
+  [MAP] BIO_write -> libcrypto.so.3
+  [MAP] BIO_s_file -> libcrypto.so.3
+  [MAP] EVP_DigestSignUpdate -> libcrypto.so.3
+  [MAP] BN_clear_free -> libcrypto.so.3
+  [MAP] CRYPTO_dup_ex_data -> libcrypto.so.3
+  [MAP] EVP_CipherInit_ex -> libcrypto.so.3
+  [MAP] OSSL_ERR_STATE_free -> libcrypto.so.3
+  [MAP] BN_get_rfc3526_prime_4096 -> libcrypto.so.3
+  [MAP] CRYPTO_secure_zalloc -> libcrypto.so.3
+  [MAP] OPENSSL_LH_free -> libcrypto.so.3
+  [MAP] ASN1_item_i2d -> libcrypto.so.3
+  [MAP] BIO_new_file -> libcrypto.so.3
+  [MAP] BN_get_rfc2409_prime_1024 -> libcrypto.so.3
+  [MAP] BIO_s_mem -> libcrypto.so.3
+  [MAP] EVP_PKEY_can_sign -> libcrypto.so.3
+  [MAP] BIO_next -> libcrypto.so.3
+  [MAP] X509_NAME_free -> libcrypto.so.3
+  [MAP] CRYPTO_THREAD_write_lock -> libcrypto.so.3
+  [MAP] EVP_DigestVerifyFinal -> libcrypto.so.3
+  [MAP] ZUINT32_it -> libcrypto.so.3
+  [MAP] EVP_MAC_CTX_get_mac_size -> libcrypto.so.3
+  [MAP] EVP_PKEY_CTX_free -> libcrypto.so.3
+  [MAP] ASYNC_WAIT_CTX_new -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_set_params -> libcrypto.so.3
+  [MAP] EVP_CipherUpdate -> libcrypto.so.3
+  [MAP] OPENSSL_sk_value -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_set_default -> libcrypto.so.3
+  [MAP] EVP_MAC_final -> libcrypto.so.3
+  [MAP] OCSP_response_get1_basic -> libcrypto.so.3
+[DEBUG] Final symbol list for each provider:
+  Provider: libssl.so.3
+    [EXPORTED] OPENSSL_init_ssl (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CIPHER_get_name (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CIPHER_get_version (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_ctrl (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_load_verify_locations (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_new (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_cipher_list (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_client_CA_list (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_options (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_session_id_context (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_timeout (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_verify (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_use_PrivateKey_file (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_use_certificate_chain_file (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_accept (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_free (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get1_peer_certificate (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_current_cipher (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_error (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_fd (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_rbio (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_shutdown (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_wbio (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_load_client_CA_file (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_new (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_peek (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_read (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_session_reused (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_set_fd (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_shutdown (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_write (ver=OPENSSL_3.0.0)
+    [EXPORTED] TLS_server_method (ver=OPENSSL_3.0.0)
+  Provider: libcrypto.so.3
+    [EXPORTED] ASN1_ANY_it (ver=None)
+    [EXPORTED] ASN1_OCTET_STRING_it (ver=None)
+    [EXPORTED] ASN1_TYPE_get (ver=None)
+    [EXPORTED] ASN1_item_d2i (ver=None)
+    [EXPORTED] ASN1_item_free (ver=None)
+    [EXPORTED] ASN1_item_i2d (ver=None)
+    [EXPORTED] ASYNC_WAIT_CTX_free (ver=None)
+    [EXPORTED] ASYNC_WAIT_CTX_new (ver=None)
+    [EXPORTED] ASYNC_WAIT_CTX_set_callback (ver=None)
+    [EXPORTED] ASYNC_get_current_job (ver=None)
+    [EXPORTED] ASYNC_start_job (ver=None)
+    [EXPORTED] BIO_ADDR_clear (ver=None)
+    [EXPORTED] BIO_ADDR_copy (ver=None)
+    [EXPORTED] BIO_ADDR_family (ver=None)
+    [EXPORTED] BIO_ADDR_rawaddress (ver=None)
+    [EXPORTED] BIO_ADDR_rawport (ver=None)
+    [EXPORTED] BIO_clear_flags (ver=None)
+    [EXPORTED] BIO_closesocket (ver=None)
+    [EXPORTED] BIO_ctrl (ver=OPENSSL_3.0.0)
+    [EXPORTED] BIO_err_is_non_fatal (ver=None)
+    [EXPORTED] BIO_f_buffer (ver=None)
+    [EXPORTED] BIO_fd_non_fatal_error (ver=None)
+    [EXPORTED] BIO_find_type (ver=None)
+    [EXPORTED] BIO_free (ver=None)
+    [EXPORTED] BIO_free_all (ver=None)
+    [EXPORTED] BIO_get_retry_reason (ver=None)
+    [EXPORTED] BIO_get_rpoll_descriptor (ver=None)
+    [EXPORTED] BIO_get_wpoll_descriptor (ver=None)
+    [EXPORTED] BIO_int_ctrl (ver=None)
+    [EXPORTED] BIO_new (ver=None)
+    [EXPORTED] BIO_new_file (ver=None)
+    [EXPORTED] BIO_next (ver=None)
+    [EXPORTED] BIO_pop (ver=None)
+    [EXPORTED] BIO_push (ver=None)
+    [EXPORTED] BIO_read (ver=None)
+    [EXPORTED] BIO_recvmmsg (ver=None)
+    [EXPORTED] BIO_s_datagram (ver=None)
+    [EXPORTED] BIO_s_dgram_mem (ver=None)
+    [EXPORTED] BIO_s_file (ver=None)
+    [EXPORTED] BIO_s_mem (ver=None)
+    [EXPORTED] BIO_s_null (ver=None)
+    [EXPORTED] BIO_s_socket (ver=None)
+    [EXPORTED] BIO_sendmmsg (ver=None)
+    [EXPORTED] BIO_set_callback (ver=OPENSSL_3.0.0)
+    [EXPORTED] BIO_set_flags (ver=None)
+    [EXPORTED] BIO_snprintf (ver=None)
+    [EXPORTED] BIO_test_flags (ver=None)
+    [EXPORTED] BIO_up_ref (ver=None)
+    [EXPORTED] BIO_write (ver=None)
+    [EXPORTED] BIO_write_ex (ver=None)
+    [EXPORTED] BN_bin2bn (ver=None)
+    [EXPORTED] BN_bn2bin (ver=None)
+    [EXPORTED] BN_clear_free (ver=None)
+    [EXPORTED] BN_dup (ver=None)
+    [EXPORTED] BN_free (ver=None)
+    [EXPORTED] BN_get_rfc2409_prime_1024 (ver=None)
+    [EXPORTED] BN_get_rfc3526_prime_2048 (ver=None)
+    [EXPORTED] BN_get_rfc3526_prime_3072 (ver=None)
+    [EXPORTED] BN_get_rfc3526_prime_4096 (ver=None)
+    [EXPORTED] BN_get_rfc3526_prime_8192 (ver=None)
+    [EXPORTED] BN_is_zero (ver=None)
+    [EXPORTED] BN_num_bits (ver=None)
+    [EXPORTED] BN_ucmp (ver=None)
+    [EXPORTED] BUF_MEM_free (ver=None)
+    [EXPORTED] BUF_MEM_grow (ver=None)
+    [EXPORTED] BUF_MEM_grow_clean (ver=None)
+    [EXPORTED] BUF_MEM_new (ver=None)
+    [EXPORTED] BUF_reverse (ver=None)
+    [EXPORTED] COMP_CTX_free (ver=None)
+    [EXPORTED] COMP_CTX_get_method (ver=None)
+    [EXPORTED] COMP_CTX_new (ver=None)
+    [EXPORTED] COMP_compress_block (ver=None)
+    [EXPORTED] COMP_expand_block (ver=None)
+    [EXPORTED] CONF_parse_list (ver=None)
+    [EXPORTED] CRYPTO_THREAD_lock_free (ver=None)
+    [EXPORTED] CRYPTO_THREAD_lock_new (ver=None)
+    [EXPORTED] CRYPTO_THREAD_read_lock (ver=None)
+    [EXPORTED] CRYPTO_THREAD_run_once (ver=None)
+    [EXPORTED] CRYPTO_THREAD_unlock (ver=None)
+    [EXPORTED] CRYPTO_THREAD_write_lock (ver=None)
+    [EXPORTED] CRYPTO_clear_free (ver=None)
+    [EXPORTED] CRYPTO_dup_ex_data (ver=None)
+    [EXPORTED] CRYPTO_free (ver=None)
+    [EXPORTED] CRYPTO_free_ex_data (ver=None)
+    [EXPORTED] CRYPTO_get_ex_new_index (ver=None)
+    [EXPORTED] CRYPTO_malloc (ver=None)
+    [EXPORTED] CRYPTO_memcmp (ver=None)
+    [EXPORTED] CRYPTO_memdup (ver=None)
+    [EXPORTED] CRYPTO_new_ex_data (ver=None)
+    [EXPORTED] CRYPTO_realloc (ver=None)
+    [EXPORTED] CRYPTO_secure_free (ver=None)
+    [EXPORTED] CRYPTO_secure_zalloc (ver=None)
+    [EXPORTED] CRYPTO_strdup (ver=None)
+    [EXPORTED] CRYPTO_strndup (ver=None)
+    [EXPORTED] CRYPTO_zalloc (ver=None)
+    [EXPORTED] CTLOG_STORE_free (ver=None)
+    [EXPORTED] CTLOG_STORE_new_ex (ver=None)
+    [EXPORTED] CT_POLICY_EVAL_CTX_free (ver=None)
+    [EXPORTED] CT_POLICY_EVAL_CTX_new_ex (ver=None)
+    [EXPORTED] CT_POLICY_EVAL_CTX_set1_cert (ver=None)
+    [EXPORTED] CT_POLICY_EVAL_CTX_set1_issuer (ver=None)
+    [EXPORTED] CT_POLICY_EVAL_CTX_set_shared_CTLOG_STORE (ver=None)
+    [EXPORTED] CT_POLICY_EVAL_CTX_set_time (ver=None)
+    [EXPORTED] EC_GROUP_get_curve_name (ver=None)
+    [EXPORTED] EC_KEY_free (ver=OPENSSL_3.0.0)
+    [EXPORTED] EC_KEY_get0_group (ver=None)
+    [EXPORTED] EC_KEY_new_by_curve_name (ver=OPENSSL_3.0.0)
+    [EXPORTED] ENGINE_finish (ver=None)
+    [EXPORTED] ENGINE_get_cipher (ver=None)
+    [EXPORTED] ENGINE_get_cipher_engine (ver=None)
+    [EXPORTED] ENGINE_get_digest (ver=None)
+    [EXPORTED] ENGINE_get_digest_engine (ver=None)
+    [EXPORTED] ENGINE_load_ssl_client_cert (ver=None)
+    [EXPORTED] ERR_clear_error (ver=None)
+    [EXPORTED] ERR_clear_last_mark (ver=None)
+    [EXPORTED] ERR_count_to_mark (ver=None)
+    [EXPORTED] ERR_error_string (ver=OPENSSL_3.0.0)
+    [EXPORTED] ERR_get_error (ver=OPENSSL_3.0.0)
+    [EXPORTED] ERR_new (ver=None)
+    [EXPORTED] ERR_peek_error (ver=None)
+    [EXPORTED] ERR_peek_last_error (ver=None)
+    [EXPORTED] ERR_pop_to_mark (ver=None)
+    [EXPORTED] ERR_set_debug (ver=None)
+    [EXPORTED] ERR_set_error (ver=None)
+    [EXPORTED] ERR_set_mark (ver=None)
+    [EXPORTED] ERR_vset_error (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_ctrl (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_free (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_get0_cipher (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_get_block_size (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_get_iv_length (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_get_key_length (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_get_params (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_get_tag_length (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_new (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_set_params (ver=None)
+    [EXPORTED] EVP_CIPHER_fetch (ver=None)
+    [EXPORTED] EVP_CIPHER_free (ver=None)
+    [EXPORTED] EVP_CIPHER_get0_provider (ver=None)
+    [EXPORTED] EVP_CIPHER_get_block_size (ver=None)
+    [EXPORTED] EVP_CIPHER_get_flags (ver=None)
+    [EXPORTED] EVP_CIPHER_get_iv_length (ver=None)
+    [EXPORTED] EVP_CIPHER_get_key_length (ver=None)
+    [EXPORTED] EVP_CIPHER_get_mode (ver=None)
+    [EXPORTED] EVP_CIPHER_get_params (ver=None)
+    [EXPORTED] EVP_CIPHER_is_a (ver=None)
+    [EXPORTED] EVP_CIPHER_up_ref (ver=None)
+    [EXPORTED] EVP_Cipher (ver=None)
+    [EXPORTED] EVP_CipherFinal_ex (ver=None)
+    [EXPORTED] EVP_CipherInit_ex (ver=None)
+    [EXPORTED] EVP_CipherUpdate (ver=None)
+    [EXPORTED] EVP_DecryptFinal (ver=None)
+    [EXPORTED] EVP_DecryptFinal_ex (ver=None)
+    [EXPORTED] EVP_DecryptInit_ex (ver=None)
+    [EXPORTED] EVP_DecryptUpdate (ver=None)
+    [EXPORTED] EVP_Digest (ver=None)
+    [EXPORTED] EVP_DigestFinal_ex (ver=None)
+    [EXPORTED] EVP_DigestInit (ver=None)
+    [EXPORTED] EVP_DigestInit_ex (ver=None)
+    [EXPORTED] EVP_DigestSign (ver=None)
+    [EXPORTED] EVP_DigestSignFinal (ver=None)
+    [EXPORTED] EVP_DigestSignInit_ex (ver=None)
+    [EXPORTED] EVP_DigestSignUpdate (ver=None)
+    [EXPORTED] EVP_DigestUpdate (ver=None)
+    [EXPORTED] EVP_DigestVerify (ver=None)
+    [EXPORTED] EVP_DigestVerifyFinal (ver=None)
+    [EXPORTED] EVP_DigestVerifyInit_ex (ver=None)
+    [EXPORTED] EVP_DigestVerifyUpdate (ver=None)
+    [EXPORTED] EVP_EncryptFinal (ver=None)
+    [EXPORTED] EVP_EncryptFinal_ex (ver=None)
+    [EXPORTED] EVP_EncryptInit_ex (ver=None)
+    [EXPORTED] EVP_EncryptInit_ex2 (ver=None)
+    [EXPORTED] EVP_EncryptUpdate (ver=None)
+    [EXPORTED] EVP_KDF_CTX_free (ver=None)
+    [EXPORTED] EVP_KDF_CTX_new (ver=None)
+    [EXPORTED] EVP_KDF_derive (ver=None)
+    [EXPORTED] EVP_KDF_fetch (ver=None)
+    [EXPORTED] EVP_KDF_free (ver=None)
+    [EXPORTED] EVP_KEYEXCH_fetch (ver=None)
+    [EXPORTED] EVP_KEYEXCH_free (ver=None)
+    [EXPORTED] EVP_KEYMGMT_fetch (ver=None)
+    [EXPORTED] EVP_KEYMGMT_free (ver=None)
+    [EXPORTED] EVP_KEYMGMT_get0_provider (ver=None)
+    [EXPORTED] EVP_MAC_CTX_dup (ver=None)
+    [EXPORTED] EVP_MAC_CTX_free (ver=None)
+    [EXPORTED] EVP_MAC_CTX_get_mac_size (ver=None)
+    [EXPORTED] EVP_MAC_CTX_new (ver=None)
+    [EXPORTED] EVP_MAC_fetch (ver=None)
+    [EXPORTED] EVP_MAC_final (ver=None)
+    [EXPORTED] EVP_MAC_free (ver=None)
+    [EXPORTED] EVP_MAC_init (ver=None)
+    [EXPORTED] EVP_MAC_update (ver=None)
+    [EXPORTED] EVP_MD_CTX_copy (ver=None)
+    [EXPORTED] EVP_MD_CTX_copy_ex (ver=None)
+    [EXPORTED] EVP_MD_CTX_ctrl (ver=None)
+    [EXPORTED] EVP_MD_CTX_free (ver=None)
+    [EXPORTED] EVP_MD_CTX_get0_md (ver=None)
+    [EXPORTED] EVP_MD_CTX_get_pkey_ctx (ver=None)
+    [EXPORTED] EVP_MD_CTX_get_size_ex (ver=None)
+    [EXPORTED] EVP_MD_CTX_new (ver=None)
+    [EXPORTED] EVP_MD_fetch (ver=None)
+    [EXPORTED] EVP_MD_free (ver=None)
+    [EXPORTED] EVP_MD_get0_name (ver=None)
+    [EXPORTED] EVP_MD_get0_provider (ver=None)
+    [EXPORTED] EVP_MD_get_size (ver=None)
+    [EXPORTED] EVP_MD_get_type (ver=None)
+    [EXPORTED] EVP_MD_is_a (ver=None)
+    [EXPORTED] EVP_MD_up_ref (ver=None)
+    [EXPORTED] EVP_PKEY_CTX_ctrl (ver=None)
+    [EXPORTED] EVP_PKEY_CTX_free (ver=None)
+    [EXPORTED] EVP_PKEY_CTX_new_from_name (ver=None)
+    [EXPORTED] EVP_PKEY_CTX_new_from_pkey (ver=None)
+    [EXPORTED] EVP_PKEY_CTX_set_dh_pad (ver=None)
+    [EXPORTED] EVP_PKEY_CTX_set_group_name (ver=None)
+    [EXPORTED] EVP_PKEY_CTX_set_params (ver=None)
+    [EXPORTED] EVP_PKEY_CTX_set_rsa_padding (ver=None)
+    [EXPORTED] EVP_PKEY_CTX_set_rsa_pss_saltlen (ver=None)
+    [EXPORTED] EVP_PKEY_asn1_find_str (ver=None)
+    [EXPORTED] EVP_PKEY_asn1_get0_info (ver=None)
+    [EXPORTED] EVP_PKEY_can_sign (ver=None)
+    [EXPORTED] EVP_PKEY_copy_parameters (ver=None)
+    [EXPORTED] EVP_PKEY_decapsulate (ver=None)
+    [EXPORTED] EVP_PKEY_decapsulate_init (ver=None)
+    [EXPORTED] EVP_PKEY_decrypt (ver=None)
+    [EXPORTED] EVP_PKEY_decrypt_init (ver=None)
+    [EXPORTED] EVP_PKEY_derive (ver=None)
+    [EXPORTED] EVP_PKEY_derive_init (ver=None)
+    [EXPORTED] EVP_PKEY_derive_set_peer (ver=None)
+    [EXPORTED] EVP_PKEY_digestsign_supports_digest (ver=None)
+    [EXPORTED] EVP_PKEY_encapsulate (ver=None)
+    [EXPORTED] EVP_PKEY_encapsulate_init (ver=None)
+    [EXPORTED] EVP_PKEY_encrypt (ver=None)
+    [EXPORTED] EVP_PKEY_encrypt_init (ver=None)
+    [EXPORTED] EVP_PKEY_free (ver=None)
+    [EXPORTED] EVP_PKEY_fromdata (ver=None)
+    [EXPORTED] EVP_PKEY_fromdata_init (ver=None)
+    [EXPORTED] EVP_PKEY_get1_encoded_public_key (ver=None)
+    [EXPORTED] EVP_PKEY_get_bits (ver=None)
+    [EXPORTED] EVP_PKEY_get_bn_param (ver=None)
+    [EXPORTED] EVP_PKEY_get_ec_point_conv_form (ver=None)
+    [EXPORTED] EVP_PKEY_get_field_type (ver=None)
+    [EXPORTED] EVP_PKEY_get_group_name (ver=None)
+    [EXPORTED] EVP_PKEY_get_id (ver=None)
+    [EXPORTED] EVP_PKEY_get_security_bits (ver=None)
+    [EXPORTED] EVP_PKEY_get_size (ver=None)
+    [EXPORTED] EVP_PKEY_is_a (ver=None)
+    [EXPORTED] EVP_PKEY_keygen (ver=None)
+    [EXPORTED] EVP_PKEY_keygen_init (ver=None)
+    [EXPORTED] EVP_PKEY_missing_parameters (ver=None)
+    [EXPORTED] EVP_PKEY_new (ver=None)
+    [EXPORTED] EVP_PKEY_new_mac_key (ver=None)
+    [EXPORTED] EVP_PKEY_new_raw_private_key_ex (ver=None)
+    [EXPORTED] EVP_PKEY_param_check_quick (ver=None)
+    [EXPORTED] EVP_PKEY_paramgen (ver=None)
+    [EXPORTED] EVP_PKEY_paramgen_init (ver=None)
+    [EXPORTED] EVP_PKEY_public_check (ver=None)
+    [EXPORTED] EVP_PKEY_set1_DH (ver=None)
+    [EXPORTED] EVP_PKEY_set1_encoded_public_key (ver=None)
+    [EXPORTED] EVP_PKEY_set_type (ver=None)
+    [EXPORTED] EVP_PKEY_up_ref (ver=None)
+    [EXPORTED] EVP_Q_mac (ver=None)
+    [EXPORTED] EVP_SIGNATURE_fetch (ver=None)
+    [EXPORTED] EVP_SIGNATURE_free (ver=None)
+    [EXPORTED] EVP_get_digestbyname (ver=None)
+    [EXPORTED] EVP_sha256 (ver=OPENSSL_3.0.0)
+    [EXPORTED] HMAC_CTX_free (ver=None)
+    [EXPORTED] HMAC_CTX_new (ver=None)
+    [EXPORTED] HMAC_Final (ver=None)
+    [EXPORTED] HMAC_Init_ex (ver=None)
+    [EXPORTED] HMAC_Update (ver=None)
+    [EXPORTED] HMAC_size (ver=None)
+    [EXPORTED] INT32_it (ver=None)
+    [EXPORTED] OBJ_add_sigid (ver=None)
+    [EXPORTED] OBJ_bsearch_ (ver=None)
+    [EXPORTED] OBJ_create (ver=None)
+    [EXPORTED] OBJ_find_sigid_algs (ver=None)
+    [EXPORTED] OBJ_ln2nid (ver=None)
+    [EXPORTED] OBJ_nid2ln (ver=None)
+    [EXPORTED] OBJ_nid2obj (ver=None)
+    [EXPORTED] OBJ_nid2sn (ver=None)
+    [EXPORTED] OBJ_sn2nid (ver=None)
+    [EXPORTED] OBJ_txt2nid (ver=None)
+    [EXPORTED] OCSP_BASICRESP_free (ver=None)
+    [EXPORTED] OCSP_RESPID_free (ver=None)
+    [EXPORTED] OCSP_RESPONSE_free (ver=None)
+    [EXPORTED] OCSP_SINGLERESP_get1_ext_d2i (ver=None)
+    [EXPORTED] OCSP_resp_count (ver=None)
+    [EXPORTED] OCSP_resp_get0 (ver=None)
+    [EXPORTED] OCSP_response_get1_basic (ver=None)
+    [EXPORTED] OPENSSL_DIR_end (ver=None)
+    [EXPORTED] OPENSSL_DIR_read (ver=None)
+    [EXPORTED] OPENSSL_LH_delete (ver=None)
+    [EXPORTED] OPENSSL_LH_doall (ver=None)
+    [EXPORTED] OPENSSL_LH_doall_arg (ver=None)
+    [EXPORTED] OPENSSL_LH_error (ver=None)
+    [EXPORTED] OPENSSL_LH_free (ver=None)
+    [EXPORTED] OPENSSL_LH_get_down_load (ver=None)
+    [EXPORTED] OPENSSL_LH_insert (ver=None)
+    [EXPORTED] OPENSSL_LH_new (ver=None)
+    [EXPORTED] OPENSSL_LH_num_items (ver=None)
+    [EXPORTED] OPENSSL_LH_retrieve (ver=None)
+    [EXPORTED] OPENSSL_LH_set_down_load (ver=None)
+    [EXPORTED] OPENSSL_LH_set_thunks (ver=None)
+    [EXPORTED] OPENSSL_cleanse (ver=None)
+    [EXPORTED] OPENSSL_init_crypto (ver=None)
+    [EXPORTED] OPENSSL_sk_delete (ver=None)
+    [EXPORTED] OPENSSL_sk_dup (ver=None)
+    [EXPORTED] OPENSSL_sk_find (ver=None)
+    [EXPORTED] OPENSSL_sk_free (ver=None)
+    [EXPORTED] OPENSSL_sk_new (ver=None)
+    [EXPORTED] OPENSSL_sk_new_null (ver=None)
+    [EXPORTED] OPENSSL_sk_new_reserve (ver=None)
+    [EXPORTED] OPENSSL_sk_num (ver=None)
+    [EXPORTED] OPENSSL_sk_pop (ver=None)
+    [EXPORTED] OPENSSL_sk_pop_free (ver=None)
+    [EXPORTED] OPENSSL_sk_push (ver=None)
+    [EXPORTED] OPENSSL_sk_set_cmp_func (ver=None)
+    [EXPORTED] OPENSSL_sk_set_thunks (ver=None)
+    [EXPORTED] OPENSSL_sk_shift (ver=None)
+    [EXPORTED] OPENSSL_sk_sort (ver=None)
+    [EXPORTED] OPENSSL_sk_unshift (ver=None)
+    [EXPORTED] OPENSSL_sk_value (ver=None)
+    [EXPORTED] OPENSSL_strcasecmp (ver=None)
+    [EXPORTED] OPENSSL_strncasecmp (ver=None)
+    [EXPORTED] OPENSSL_strtoul (ver=None)
+    [EXPORTED] OSSL_DECODER_CTX_free (ver=None)
+    [EXPORTED] OSSL_DECODER_CTX_new_for_pkey (ver=None)
+    [EXPORTED] OSSL_DECODER_from_bio (ver=None)
+    [EXPORTED] OSSL_ERR_STATE_free (ver=None)
+    [EXPORTED] OSSL_ERR_STATE_new (ver=None)
+    [EXPORTED] OSSL_ERR_STATE_restore (ver=None)
+    [EXPORTED] OSSL_ERR_STATE_save (ver=None)
+    [EXPORTED] OSSL_ERR_STATE_save_to_mark (ver=None)
+    [EXPORTED] OSSL_LIB_CTX_get_conf_diagnostics (ver=None)
+    [EXPORTED] OSSL_LIB_CTX_get_data (ver=None)
+    [EXPORTED] OSSL_LIB_CTX_set0_default (ver=None)
+    [EXPORTED] OSSL_PARAM_BLD_free (ver=None)
+    [EXPORTED] OSSL_PARAM_BLD_new (ver=None)
+    [EXPORTED] OSSL_PARAM_BLD_push_BN (ver=None)
+    [EXPORTED] OSSL_PARAM_BLD_push_uint (ver=None)
+    [EXPORTED] OSSL_PARAM_BLD_to_param (ver=None)
+    [EXPORTED] OSSL_PARAM_construct_end (ver=None)
+    [EXPORTED] OSSL_PARAM_construct_int (ver=None)
+    [EXPORTED] OSSL_PARAM_construct_octet_ptr (ver=None)
+    [EXPORTED] OSSL_PARAM_construct_octet_string (ver=None)
+    [EXPORTED] OSSL_PARAM_construct_size_t (ver=None)
+    [EXPORTED] OSSL_PARAM_construct_uint (ver=None)
+    [EXPORTED] OSSL_PARAM_construct_uint32 (ver=None)
+    [EXPORTED] OSSL_PARAM_construct_uint64 (ver=None)
+    [EXPORTED] OSSL_PARAM_construct_utf8_string (ver=None)
+    [EXPORTED] OSSL_PARAM_free (ver=None)
+    [EXPORTED] OSSL_PARAM_get_int (ver=None)
+    [EXPORTED] OSSL_PARAM_get_size_t (ver=None)
+    [EXPORTED] OSSL_PARAM_get_uint (ver=None)
+    [EXPORTED] OSSL_PARAM_get_uint32 (ver=None)
+    [EXPORTED] OSSL_PARAM_get_uint64 (ver=None)
+    [EXPORTED] OSSL_PARAM_locate_const (ver=None)
+    [EXPORTED] OSSL_PROVIDER_do_all (ver=None)
+    [EXPORTED] OSSL_PROVIDER_get_capabilities (ver=None)
+    [EXPORTED] OSSL_STACK_OF_X509_free (ver=None)
+    [EXPORTED] OSSL_STORE_INFO_free (ver=None)
+    [EXPORTED] OSSL_STORE_INFO_get0_CERT (ver=None)
+    [EXPORTED] OSSL_STORE_INFO_get0_NAME (ver=None)
+    [EXPORTED] OSSL_STORE_INFO_get_type (ver=None)
+    [EXPORTED] OSSL_STORE_close (ver=None)
+    [EXPORTED] OSSL_STORE_eof (ver=None)
+    [EXPORTED] OSSL_STORE_error (ver=None)
+    [EXPORTED] OSSL_STORE_load (ver=None)
+    [EXPORTED] OSSL_STORE_open (ver=None)
+    [EXPORTED] OpenSSL_version (ver=None)
+    [EXPORTED] PEM_read_bio (ver=None)
+    [EXPORTED] PEM_read_bio_PrivateKey_ex (ver=None)
+    [EXPORTED] PEM_read_bio_X509 (ver=None)
+    [EXPORTED] PEM_read_bio_X509_AUX (ver=None)
+    [EXPORTED] RAND_bytes_ex (ver=None)
+    [EXPORTED] RAND_load_file (ver=OPENSSL_3.0.0)
+    [EXPORTED] RAND_priv_bytes_ex (ver=None)
+    [EXPORTED] RAND_status (ver=OPENSSL_3.0.0)
+    [EXPORTED] SCT_LIST_free (ver=None)
+    [EXPORTED] SCT_LIST_validate (ver=None)
+    [EXPORTED] SCT_free (ver=None)
+    [EXPORTED] SCT_set_source (ver=None)
+    [EXPORTED] SRP_Calc_A (ver=None)
+    [EXPORTED] SRP_Calc_B_ex (ver=None)
+    [EXPORTED] SRP_Calc_client_key_ex (ver=None)
+    [EXPORTED] SRP_Calc_server_key (ver=None)
+    [EXPORTED] SRP_Calc_u_ex (ver=None)
+    [EXPORTED] SRP_Calc_x_ex (ver=None)
+    [EXPORTED] SRP_Verify_A_mod_N (ver=None)
+    [EXPORTED] SRP_Verify_B_mod_N (ver=None)
+    [EXPORTED] SRP_check_known_gN_param (ver=None)
+    [EXPORTED] UINT32_it (ver=None)
+    [EXPORTED] X509_EXTENSION_free (ver=None)
+    [EXPORTED] X509_NAME_cmp (ver=None)
+    [EXPORTED] X509_NAME_dup (ver=None)
+    [EXPORTED] X509_NAME_free (ver=None)
+    [EXPORTED] X509_NAME_hash_ex (ver=None)
+    [EXPORTED] X509_STORE_CTX_free (ver=None)
+    [EXPORTED] X509_STORE_CTX_get0_chain (ver=None)
+    [EXPORTED] X509_STORE_CTX_get0_param (ver=None)
+    [EXPORTED] X509_STORE_CTX_get1_chain (ver=None)
+    [EXPORTED] X509_STORE_CTX_get_error (ver=None)
+    [EXPORTED] X509_STORE_CTX_init (ver=None)
+    [EXPORTED] X509_STORE_CTX_init_rpk (ver=None)
+    [EXPORTED] X509_STORE_CTX_new_ex (ver=None)
+    [EXPORTED] X509_STORE_CTX_set0_dane (ver=None)
+    [EXPORTED] X509_STORE_CTX_set_default (ver=None)
+    [EXPORTED] X509_STORE_CTX_set_ex_data (ver=None)
+    [EXPORTED] X509_STORE_CTX_set_flags (ver=None)
+    [EXPORTED] X509_STORE_CTX_set_verify_cb (ver=None)
+    [EXPORTED] X509_STORE_add_cert (ver=None)
+    [EXPORTED] X509_STORE_free (ver=None)
+    [EXPORTED] X509_STORE_load_file_ex (ver=None)
+    [EXPORTED] X509_STORE_load_path (ver=None)
+    [EXPORTED] X509_STORE_load_store_ex (ver=None)
+    [EXPORTED] X509_STORE_new (ver=None)
+    [EXPORTED] X509_STORE_up_ref (ver=None)
+    [EXPORTED] X509_VERIFY_PARAM_free (ver=None)
+    [EXPORTED] X509_VERIFY_PARAM_inherit (ver=None)
+    [EXPORTED] X509_VERIFY_PARAM_move_peername (ver=None)
+    [EXPORTED] X509_VERIFY_PARAM_new (ver=None)
+    [EXPORTED] X509_VERIFY_PARAM_set1 (ver=None)
+    [EXPORTED] X509_VERIFY_PARAM_set_auth_level (ver=None)
+    [EXPORTED] X509_chain_check_suiteb (ver=None)
+    [EXPORTED] X509_chain_up_ref (ver=None)
+    [EXPORTED] X509_check_private_key (ver=None)
+    [EXPORTED] X509_cmp (ver=None)
+    [EXPORTED] X509_digest (ver=OPENSSL_3.0.0)
+    [EXPORTED] X509_free (ver=OPENSSL_3.0.0)
+    [EXPORTED] X509_get0_pubkey (ver=None)
+    [EXPORTED] X509_get_X509_PUBKEY (ver=None)
+    [EXPORTED] X509_get_ext_d2i (ver=None)
+    [EXPORTED] X509_get_extension_flags (ver=None)
+    [EXPORTED] X509_get_issuer_name (ver=None)
+    [EXPORTED] X509_get_key_usage (ver=None)
+    [EXPORTED] X509_get_signature_info (ver=None)
+    [EXPORTED] X509_get_signature_nid (ver=None)
+    [EXPORTED] X509_get_subject_name (ver=None)
+    [EXPORTED] X509_it (ver=None)
+    [EXPORTED] X509_new_ex (ver=None)
+    [EXPORTED] X509_self_signed (ver=None)
+    [EXPORTED] X509_up_ref (ver=None)
+    [EXPORTED] X509_verify_cert (ver=None)
+    [EXPORTED] X509_verify_cert_error_string (ver=None)
+    [EXPORTED] ZINT32_it (ver=None)
+    [EXPORTED] ZINT64_it (ver=None)
+    [EXPORTED] ZUINT32_it (ver=None)
+    [EXPORTED] ZUINT64_it (ver=None)
+    [EXPORTED] conf_ssl_get (ver=None)
+    [EXPORTED] conf_ssl_get_cmd (ver=None)
+    [EXPORTED] conf_ssl_name_find (ver=None)
+    [EXPORTED] d2i_OCSP_RESPID (ver=None)
+    [EXPORTED] d2i_OCSP_RESPONSE (ver=None)
+    [EXPORTED] d2i_PUBKEY_ex (ver=None)
+    [EXPORTED] d2i_PrivateKey_ex_bio (ver=None)
+    [EXPORTED] d2i_X509 (ver=None)
+    [EXPORTED] d2i_X509_EXTENSIONS (ver=None)
+    [EXPORTED] d2i_X509_NAME (ver=None)
+    [EXPORTED] i2d_OCSP_RESPID (ver=None)
+    [EXPORTED] i2d_PUBKEY (ver=None)
+    [EXPORTED] i2d_X509 (ver=None)
+    [EXPORTED] i2d_X509_EXTENSIONS (ver=None)
+    [EXPORTED] i2d_X509_NAME (ver=None)
+    [EXPORTED] i2d_X509_PUBKEY (ver=None)
+    [EXPORTED] o2i_SCT_LIST (ver=None)
+[STEP] Preparing to rebuild 2 shared libraries
+[INFO] Processing provider: libssl.so.3
+[INFO] Extracting and merging archive: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/libssl.a
+[OK] Merged object created: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/libssl_custom.o
+[INFO] Rebuilding shared library: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/shrunk_libssl.so.3
+[OK] Rebuilt library: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/shrunk_libssl.so.3
+[INFO] Processing provider: libcrypto.so.3
+[INFO] Extracting and merging archive: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/02crypto/libcrypto.a
+[OK] Merged object created: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/02crypto/libcrypto_custom.o
+[INFO] Rebuilding shared library: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/02crypto/shrunk_libcrypto.so.3
+[OK] Rebuilt library: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/02crypto/shrunk_libcrypto.so.3
+[STEP] Recursing shrink process...
+[STEP] Analyzing 2 input file(s) for undefined symbols...
+[INFO] Scanning: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/shrunk_libssl.so.3
+[INFO] Found 530 undefined symbols in /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/shrunk_libssl.so.3
+[INFO] Scanning: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/02crypto/shrunk_libcrypto.so.3
+[INFO] Found 130 undefined symbols in /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/02crypto/shrunk_libcrypto.so.3
+  [UNDEF] __isoc99_sscanf (ver=GLIBC_2.7)
+  [UNDEF] getcontext (ver=GLIBC_2.2.5)
+  [UNDEF] ioctl (ver=GLIBC_2.2.5)
+  [UNDEF] makecontext (ver=GLIBC_2.2.5)
+  [UNDEF] recvfrom (ver=GLIBC_2.2.5)
+  [UNDEF] recvmmsg (ver=GLIBC_2.12)
+  [UNDEF] sendmmsg (ver=GLIBC_2.14)
+  [UNDEF] sendto (ver=GLIBC_2.2.5)
+  [UNDEF] strpbrk (ver=GLIBC_2.2.5)
+  [UNDEF] strstr (ver=GLIBC_2.2.5)
+  [UNDEF] swapcontext (ver=GLIBC_2.2.5)
+[STEP] Total undefined symbols so far: 768
+[STEP] Resolving symbols to providers...
+[Warning] Symbol OPENSSL_3.3.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[Warning] Symbol OPENSSL_3.2.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[Warning] Symbol OPENSSL_3.4.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[Warning] Symbol OPENSSL_3.5.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[Warning] Symbol OPENSSL_3.0.0 defined in multiple libraries: libssl.so.3 and libcrypto.so.3
+[INFO] Mapped 497 symbols to shared libraries
+  [MAP] SSL_CTX_use_PrivateKey_file -> libssl.so.3
+  [MAP] SSL_get_error -> libssl.so.3
+  [MAP] BIO_set_callback -> libcrypto.so.3
+  [MAP] SSL_read -> libssl.so.3
+  [MAP] SSL_CTX_set_verify -> libssl.so.3
+  [MAP] SSL_session_reused -> libssl.so.3
+  [MAP] BIO_ctrl -> libcrypto.so.3
+  [MAP] ERR_error_string -> libcrypto.so.3
+  [MAP] SSL_get_shutdown -> libssl.so.3
+  [MAP] SSL_get_current_cipher -> libssl.so.3
+  [MAP] X509_free -> libcrypto.so.3
+  [MAP] SSL_free -> libssl.so.3
+  [MAP] SSL_get_wbio -> libssl.so.3
+  [MAP] SSL_CTX_set_timeout -> libssl.so.3
+  [MAP] SSL_set_fd -> libssl.so.3
+  [MAP] SSL_CIPHER_get_version -> libssl.so.3
+  [MAP] SSL_load_client_CA_file -> libssl.so.3
+  [MAP] SSL_CTX_use_certificate_chain_file -> libssl.so.3
+  [MAP] OPENSSL_init_ssl -> libssl.so.3
+  [MAP] SSL_CTX_ctrl -> libssl.so.3
+  [MAP] SSL_peek -> libssl.so.3
+  [MAP] SSL_CTX_set_cipher_list -> libssl.so.3
+  [MAP] SSL_new -> libssl.so.3
+  [MAP] SSL_CTX_set_client_CA_list -> libssl.so.3
+  [MAP] SSL_CIPHER_get_name -> libssl.so.3
+  [MAP] RAND_load_file -> libcrypto.so.3
+  [MAP] SSL_shutdown -> libssl.so.3
+  [MAP] RAND_status -> libcrypto.so.3
+  [MAP] SSL_CTX_load_verify_locations -> libssl.so.3
+  [MAP] X509_digest -> libcrypto.so.3
+  [MAP] ERR_get_error -> libcrypto.so.3
+  [MAP] SSL_get_rbio -> libssl.so.3
+  [MAP] SSL_CTX_new -> libssl.so.3
+  [MAP] SSL_CTX_set_session_id_context -> libssl.so.3
+  [MAP] EVP_sha256 -> libcrypto.so.3
+  [MAP] EC_KEY_free -> libcrypto.so.3
+  [MAP] SSL_get_fd -> libssl.so.3
+  [MAP] SSL_get1_peer_certificate -> libssl.so.3
+  [MAP] SSL_accept -> libssl.so.3
+  [MAP] SSL_CTX_set_options -> libssl.so.3
+  [MAP] SSL_write -> libssl.so.3
+  [MAP] EC_KEY_new_by_curve_name -> libcrypto.so.3
+  [MAP] TLS_server_method -> libssl.so.3
+  [MAP] OSSL_PARAM_get_int -> libcrypto.so.3
+  [MAP] EVP_DecryptFinal_ex -> libcrypto.so.3
+  [MAP] OPENSSL_sk_new_null -> libcrypto.so.3
+  [MAP] EVP_PKEY_copy_parameters -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_init -> libcrypto.so.3
+  [MAP] BN_get_rfc3526_prime_8192 -> libcrypto.so.3
+  [MAP] ERR_pop_to_mark -> libcrypto.so.3
+  [MAP] X509_self_signed -> libcrypto.so.3
+  [MAP] CRYPTO_strdup -> libcrypto.so.3
+  [MAP] SCT_set_source -> libcrypto.so.3
+  [MAP] EVP_PKEY_public_check -> libcrypto.so.3
+  [MAP] OSSL_STORE_INFO_get0_NAME -> libcrypto.so.3
+  [MAP] COMP_expand_block -> libcrypto.so.3
+  [MAP] EVP_PKEY_encrypt_init -> libcrypto.so.3
+  [MAP] OPENSSL_sk_push -> libcrypto.so.3
+  [MAP] OSSL_STORE_INFO_get0_CERT -> libcrypto.so.3
+  [MAP] ASN1_TYPE_get -> libcrypto.so.3
+  [MAP] BIO_closesocket -> libcrypto.so.3
+  [MAP] EVP_MAC_free -> libcrypto.so.3
+  [MAP] CRYPTO_free -> libcrypto.so.3
+  [MAP] OSSL_PARAM_construct_end -> libcrypto.so.3
+  [MAP] CTLOG_STORE_new_ex -> libcrypto.so.3
+  [MAP] ENGINE_get_digest -> libcrypto.so.3
+  [MAP] EVP_MD_get_type -> libcrypto.so.3
+  [MAP] OpenSSL_version -> libcrypto.so.3
+  [MAP] OSSL_STORE_error -> libcrypto.so.3
+  [MAP] OBJ_txt2nid -> libcrypto.so.3
+  [MAP] SRP_check_known_gN_param -> libcrypto.so.3
+  [MAP] EVP_PKEY_paramgen -> libcrypto.so.3
+  [MAP] X509_get0_pubkey -> libcrypto.so.3
+  [MAP] CT_POLICY_EVAL_CTX_free -> libcrypto.so.3
+  [MAP] OSSL_PARAM_get_size_t -> libcrypto.so.3
+  [MAP] EVP_MAC_CTX_free -> libcrypto.so.3
+  [MAP] EVP_KDF_CTX_new -> libcrypto.so.3
+  [MAP] CRYPTO_secure_free -> libcrypto.so.3
+  [MAP] EVP_PKEY_keygen -> libcrypto.so.3
+  [MAP] ERR_clear_last_mark -> libcrypto.so.3
+  [MAP] OBJ_sn2nid -> libcrypto.so.3
+  [MAP] i2d_X509_NAME -> libcrypto.so.3
+  [MAP] EVP_PKEY_get_ec_point_conv_form -> libcrypto.so.3
+  [MAP] ERR_set_error -> libcrypto.so.3
+  [MAP] BUF_MEM_grow -> libcrypto.so.3
+  [MAP] OPENSSL_sk_set_thunks -> libcrypto.so.3
+  [MAP] EVP_MD_CTX_free -> libcrypto.so.3
+  [MAP] ERR_peek_last_error -> libcrypto.so.3
+  [MAP] OPENSSL_sk_shift -> libcrypto.so.3
+  [MAP] EVP_MD_get0_provider -> libcrypto.so.3
+  [MAP] OPENSSL_LH_set_thunks -> libcrypto.so.3
+  [MAP] BIO_up_ref -> libcrypto.so.3
+  [MAP] CRYPTO_free_ex_data -> libcrypto.so.3
+  [MAP] i2d_X509 -> libcrypto.so.3
+  [MAP] SRP_Calc_B_ex -> libcrypto.so.3
+  [MAP] EVP_PKEY_new_mac_key -> libcrypto.so.3
+  [MAP] ERR_peek_error -> libcrypto.so.3
+  [MAP] ASYNC_WAIT_CTX_set_callback -> libcrypto.so.3
+  [MAP] UINT32_it -> libcrypto.so.3
+  [MAP] OSSL_STORE_close -> libcrypto.so.3
+  [MAP] OBJ_find_sigid_algs -> libcrypto.so.3
+  [MAP] X509_chain_up_ref -> libcrypto.so.3
+  [MAP] d2i_X509_EXTENSIONS -> libcrypto.so.3
+  [MAP] CRYPTO_malloc -> libcrypto.so.3
+  [MAP] BIO_write_ex -> libcrypto.so.3
+  [MAP] ASN1_OCTET_STRING_it -> libcrypto.so.3
+  [MAP] X509_VERIFY_PARAM_new -> libcrypto.so.3
+  [MAP] OCSP_BASICRESP_free -> libcrypto.so.3
+  [MAP] EVP_CIPHER_up_ref -> libcrypto.so.3
+  [MAP] conf_ssl_get_cmd -> libcrypto.so.3
+  [MAP] OPENSSL_DIR_end -> libcrypto.so.3
+  [MAP] X509_get_X509_PUBKEY -> libcrypto.so.3
+  [MAP] EVP_DigestFinal_ex -> libcrypto.so.3
+  [MAP] EVP_MD_CTX_ctrl -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_get0_param -> libcrypto.so.3
+  [MAP] d2i_OCSP_RESPID -> libcrypto.so.3
+  [MAP] EVP_PKEY_set1_encoded_public_key -> libcrypto.so.3
+  [MAP] OSSL_PARAM_BLD_push_uint -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_get_key_length -> libcrypto.so.3
+  [MAP] X509_VERIFY_PARAM_set1 -> libcrypto.so.3
+  [MAP] OPENSSL_strtoul -> libcrypto.so.3
+  [MAP] EVP_DigestVerify -> libcrypto.so.3
+  [MAP] EVP_PKEY_digestsign_supports_digest -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_get0_chain -> libcrypto.so.3
+  [MAP] EVP_PKEY_get_bn_param -> libcrypto.so.3
+  [MAP] OSSL_PARAM_BLD_push_BN -> libcrypto.so.3
+  [MAP] SRP_Calc_x_ex -> libcrypto.so.3
+  [MAP] BIO_push -> libcrypto.so.3
+  [MAP] CRYPTO_THREAD_read_lock -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_get_block_size -> libcrypto.so.3
+  [MAP] OBJ_nid2obj -> libcrypto.so.3
+  [MAP] SRP_Verify_A_mod_N -> libcrypto.so.3
+  [MAP] SCT_LIST_validate -> libcrypto.so.3
+  [MAP] EVP_CIPHER_is_a -> libcrypto.so.3
+  [MAP] INT32_it -> libcrypto.so.3
+  [MAP] SCT_LIST_free -> libcrypto.so.3
+  [MAP] OSSL_PARAM_locate_const -> libcrypto.so.3
+  [MAP] CRYPTO_THREAD_run_once -> libcrypto.so.3
+  [MAP] ZINT32_it -> libcrypto.so.3
+  [MAP] BIO_sendmmsg -> libcrypto.so.3
+  [MAP] CRYPTO_THREAD_lock_new -> libcrypto.so.3
+  [MAP] BN_num_bits -> libcrypto.so.3
+  [MAP] BIO_read -> libcrypto.so.3
+  [MAP] X509_cmp -> libcrypto.so.3
+  [MAP] EVP_SIGNATURE_free -> libcrypto.so.3
+  [MAP] CTLOG_STORE_free -> libcrypto.so.3
+  [MAP] BUF_MEM_new -> libcrypto.so.3
+  [MAP] CRYPTO_THREAD_lock_free -> libcrypto.so.3
+  [MAP] EVP_PKEY_get_field_type -> libcrypto.so.3
+  [MAP] OPENSSL_strcasecmp -> libcrypto.so.3
+  [MAP] OPENSSL_LH_num_items -> libcrypto.so.3
+  [MAP] OBJ_nid2sn -> libcrypto.so.3
+  [MAP] BIO_recvmmsg -> libcrypto.so.3
+  [MAP] BIO_s_socket -> libcrypto.so.3
+  [MAP] OCSP_resp_get0 -> libcrypto.so.3
+  [MAP] HMAC_size -> libcrypto.so.3
+  [MAP] ERR_set_mark -> libcrypto.so.3
+  [MAP] EVP_PKEY_asn1_find_str -> libcrypto.so.3
+  [MAP] RAND_bytes_ex -> libcrypto.so.3
+  [MAP] X509_STORE_load_path -> libcrypto.so.3
+  [MAP] EVP_DigestSign -> libcrypto.so.3
+  [MAP] BN_bin2bn -> libcrypto.so.3
+  [MAP] OSSL_STORE_load -> libcrypto.so.3
+  [MAP] OPENSSL_LH_error -> libcrypto.so.3
+  [MAP] EVP_PKEY_CTX_set_params -> libcrypto.so.3
+  [MAP] X509_get_subject_name -> libcrypto.so.3
+  [MAP] EVP_MAC_init -> libcrypto.so.3
+  [MAP] EVP_PKEY_free -> libcrypto.so.3
+  [MAP] EVP_MD_CTX_get0_md -> libcrypto.so.3
+  [MAP] X509_get_signature_info -> libcrypto.so.3
+  [MAP] OSSL_PARAM_construct_octet_string -> libcrypto.so.3
+  [MAP] X509_get_issuer_name -> libcrypto.so.3
+  [MAP] OSSL_STORE_INFO_get_type -> libcrypto.so.3
+  [MAP] EVP_PKEY_decrypt -> libcrypto.so.3
+  [MAP] EVP_PKEY_CTX_set_dh_pad -> libcrypto.so.3
+  [MAP] EVP_DigestInit -> libcrypto.so.3
+  [MAP] OPENSSL_sk_sort -> libcrypto.so.3
+  [MAP] COMP_compress_block -> libcrypto.so.3
+  [MAP] OCSP_SINGLERESP_get1_ext_d2i -> libcrypto.so.3
+  [MAP] OPENSSL_sk_new_reserve -> libcrypto.so.3
+  [MAP] EVP_KEYMGMT_fetch -> libcrypto.so.3
+  [MAP] EVP_Cipher -> libcrypto.so.3
+  [MAP] OSSL_PARAM_construct_octet_ptr -> libcrypto.so.3
+  [MAP] EVP_MD_get0_name -> libcrypto.so.3
+  [MAP] X509_NAME_hash_ex -> libcrypto.so.3
+  [MAP] OPENSSL_LH_doall -> libcrypto.so.3
+  [MAP] EVP_EncryptFinal -> libcrypto.so.3
+  [MAP] CT_POLICY_EVAL_CTX_new_ex -> libcrypto.so.3
+  [MAP] ENGINE_load_ssl_client_cert -> libcrypto.so.3
+  [MAP] OSSL_LIB_CTX_get_data -> libcrypto.so.3
+  [MAP] OSSL_LIB_CTX_set0_default -> libcrypto.so.3
+  [MAP] OBJ_bsearch_ -> libcrypto.so.3
+  [MAP] EVP_MD_CTX_copy -> libcrypto.so.3
+  [MAP] EVP_MAC_CTX_dup -> libcrypto.so.3
+  [MAP] OSSL_ERR_STATE_restore -> libcrypto.so.3
+  [MAP] BIO_get_rpoll_descriptor -> libcrypto.so.3
+  [MAP] EVP_PKEY_get_id -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_set_verify_cb -> libcrypto.so.3
+  [MAP] EVP_PKEY_get_security_bits -> libcrypto.so.3
+  [MAP] EVP_DigestSignInit_ex -> libcrypto.so.3
+  [MAP] COMP_CTX_free -> libcrypto.so.3
+  [MAP] OSSL_PARAM_construct_uint -> libcrypto.so.3
+  [MAP] EVP_KDF_derive -> libcrypto.so.3
+  [MAP] EVP_PKEY_encapsulate_init -> libcrypto.so.3
+  [MAP] OSSL_STORE_INFO_free -> libcrypto.so.3
+  [MAP] OBJ_ln2nid -> libcrypto.so.3
+  [MAP] EVP_KEYMGMT_free -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_free -> libcrypto.so.3
+  [MAP] ASN1_ANY_it -> libcrypto.so.3
+  [MAP] HMAC_CTX_new -> libcrypto.so.3
+  [MAP] d2i_PrivateKey_ex_bio -> libcrypto.so.3
+  [MAP] SRP_Verify_B_mod_N -> libcrypto.so.3
+  [MAP] OSSL_ERR_STATE_save_to_mark -> libcrypto.so.3
+  [MAP] OSSL_PARAM_BLD_to_param -> libcrypto.so.3
+  [MAP] OSSL_ERR_STATE_save -> libcrypto.so.3
+  [MAP] EVP_PKEY_param_check_quick -> libcrypto.so.3
+  [MAP] OPENSSL_cleanse -> libcrypto.so.3
+  [MAP] d2i_OCSP_RESPONSE -> libcrypto.so.3
+  [MAP] BIO_ADDR_rawaddress -> libcrypto.so.3
+  [MAP] BN_dup -> libcrypto.so.3
+  [MAP] EVP_PKEY_set_type -> libcrypto.so.3
+  [MAP] OPENSSL_sk_set_cmp_func -> libcrypto.so.3
+  [MAP] EVP_MD_CTX_get_pkey_ctx -> libcrypto.so.3
+  [MAP] BIO_s_null -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_set0_dane -> libcrypto.so.3
+  [MAP] X509_verify_cert_error_string -> libcrypto.so.3
+  [MAP] EVP_DigestInit_ex -> libcrypto.so.3
+  [MAP] X509_get_signature_nid -> libcrypto.so.3
+  [MAP] BN_get_rfc3526_prime_3072 -> libcrypto.so.3
+  [MAP] HMAC_Update -> libcrypto.so.3
+  [MAP] EVP_MAC_CTX_new -> libcrypto.so.3
+  [MAP] BIO_fd_non_fatal_error -> libcrypto.so.3
+  [MAP] OPENSSL_sk_free -> libcrypto.so.3
+  [MAP] BIO_get_wpoll_descriptor -> libcrypto.so.3
+  [MAP] EVP_PKEY_derive_init -> libcrypto.so.3
+  [MAP] CRYPTO_clear_free -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_set_flags -> libcrypto.so.3
+  [MAP] EVP_PKEY_decapsulate_init -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_new_ex -> libcrypto.so.3
+  [MAP] BN_free -> libcrypto.so.3
+  [MAP] OPENSSL_LH_delete -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_free -> libcrypto.so.3
+  [MAP] BIO_ADDR_rawport -> libcrypto.so.3
+  [MAP] X509_STORE_load_store_ex -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_get_error -> libcrypto.so.3
+  [MAP] BIO_f_buffer -> libcrypto.so.3
+  [MAP] BIO_set_flags -> libcrypto.so.3
+  [MAP] OPENSSL_sk_find -> libcrypto.so.3
+  [MAP] OSSL_ERR_STATE_new -> libcrypto.so.3
+  [MAP] OSSL_PARAM_get_uint -> libcrypto.so.3
+  [MAP] CRYPTO_strndup -> libcrypto.so.3
+  [MAP] BIO_pop -> libcrypto.so.3
+  [MAP] EVP_PKEY_get_size -> libcrypto.so.3
+  [MAP] CONF_parse_list -> libcrypto.so.3
+  [MAP] CRYPTO_memdup -> libcrypto.so.3
+  [MAP] d2i_PUBKEY_ex -> libcrypto.so.3
+  [MAP] EVP_PKEY_CTX_ctrl -> libcrypto.so.3
+  [MAP] EVP_EncryptUpdate -> libcrypto.so.3
+  [MAP] EVP_PKEY_is_a -> libcrypto.so.3
+  [MAP] OPENSSL_sk_pop -> libcrypto.so.3
+  [MAP] X509_it -> libcrypto.so.3
+  [MAP] EVP_DigestSignFinal -> libcrypto.so.3
+  [MAP] ERR_clear_error -> libcrypto.so.3
+  [MAP] ENGINE_get_cipher -> libcrypto.so.3
+  [MAP] X509_STORE_up_ref -> libcrypto.so.3
+  [MAP] X509_verify_cert -> libcrypto.so.3
+  [MAP] OSSL_PROVIDER_get_capabilities -> libcrypto.so.3
+  [MAP] OPENSSL_init_crypto -> libcrypto.so.3
+  [MAP] EVP_PKEY_CTX_new_from_pkey -> libcrypto.so.3
+  [MAP] EVP_MD_CTX_copy_ex -> libcrypto.so.3
+  [MAP] BN_ucmp -> libcrypto.so.3
+  [MAP] OPENSSL_sk_unshift -> libcrypto.so.3
+  [MAP] EVP_PKEY_derive -> libcrypto.so.3
+  [MAP] EVP_CipherFinal_ex -> libcrypto.so.3
+  [MAP] BN_is_zero -> libcrypto.so.3
+  [MAP] SCT_free -> libcrypto.so.3
+  [MAP] EVP_CIPHER_get_key_length -> libcrypto.so.3
+  [MAP] X509_STORE_free -> libcrypto.so.3
+  [MAP] EVP_DigestUpdate -> libcrypto.so.3
+  [MAP] ASYNC_WAIT_CTX_free -> libcrypto.so.3
+  [MAP] CT_POLICY_EVAL_CTX_set1_cert -> libcrypto.so.3
+  [MAP] X509_VERIFY_PARAM_move_peername -> libcrypto.so.3
+  [MAP] BIO_s_datagram -> libcrypto.so.3
+  [MAP] OCSP_RESPONSE_free -> libcrypto.so.3
+  [MAP] EC_KEY_get0_group -> libcrypto.so.3
+  [MAP] BIO_test_flags -> libcrypto.so.3
+  [MAP] OPENSSL_LH_retrieve -> libcrypto.so.3
+  [MAP] CRYPTO_new_ex_data -> libcrypto.so.3
+  [MAP] PEM_read_bio_X509_AUX -> libcrypto.so.3
+  [MAP] OPENSSL_LH_set_down_load -> libcrypto.so.3
+  [MAP] OSSL_DECODER_CTX_new_for_pkey -> libcrypto.so.3
+  [MAP] OPENSSL_sk_dup -> libcrypto.so.3
+  [MAP] BIO_clear_flags -> libcrypto.so.3
+  [MAP] EVP_MD_free -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_init_rpk -> libcrypto.so.3
+  [MAP] ZUINT64_it -> libcrypto.so.3
+  [MAP] EVP_get_digestbyname -> libcrypto.so.3
+  [MAP] EVP_MD_fetch -> libcrypto.so.3
+  [MAP] EVP_PKEY_CTX_set_group_name -> libcrypto.so.3
+  [MAP] ERR_count_to_mark -> libcrypto.so.3
+  [MAP] X509_STORE_add_cert -> libcrypto.so.3
+  [MAP] EVP_PKEY_get1_encoded_public_key -> libcrypto.so.3
+  [MAP] OPENSSL_LH_get_down_load -> libcrypto.so.3
+  [MAP] d2i_X509_NAME -> libcrypto.so.3
+  [MAP] X509_VERIFY_PARAM_inherit -> libcrypto.so.3
+  [MAP] SRP_Calc_client_key_ex -> libcrypto.so.3
+  [MAP] OPENSSL_LH_new -> libcrypto.so.3
+  [MAP] BIO_find_type -> libcrypto.so.3
+  [MAP] EVP_KDF_fetch -> libcrypto.so.3
+  [MAP] EVP_CIPHER_get_params -> libcrypto.so.3
+  [MAP] EVP_PKEY_paramgen_init -> libcrypto.so.3
+  [MAP] BIO_get_retry_reason -> libcrypto.so.3
+  [MAP] BUF_MEM_free -> libcrypto.so.3
+  [MAP] CRYPTO_THREAD_unlock -> libcrypto.so.3
+  [MAP] BIO_new -> libcrypto.so.3
+  [MAP] COMP_CTX_get_method -> libcrypto.so.3
+  [MAP] OBJ_nid2ln -> libcrypto.so.3
+  [MAP] RAND_priv_bytes_ex -> libcrypto.so.3
+  [MAP] PEM_read_bio_PrivateKey_ex -> libcrypto.so.3
+  [MAP] CRYPTO_zalloc -> libcrypto.so.3
+  [MAP] EVP_PKEY_get_group_name -> libcrypto.so.3
+  [MAP] BIO_free -> libcrypto.so.3
+  [MAP] X509_get_key_usage -> libcrypto.so.3
+  [MAP] EVP_PKEY_encapsulate -> libcrypto.so.3
+  [MAP] OPENSSL_sk_delete -> libcrypto.so.3
+  [MAP] X509_get_ext_d2i -> libcrypto.so.3
+  [MAP] EVP_KEYEXCH_free -> libcrypto.so.3
+  [MAP] EVP_CIPHER_get_block_size -> libcrypto.so.3
+  [MAP] EVP_DecryptInit_ex -> libcrypto.so.3
+  [MAP] EVP_EncryptFinal_ex -> libcrypto.so.3
+  [MAP] EVP_CIPHER_fetch -> libcrypto.so.3
+  [MAP] X509_NAME_dup -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_get0_cipher -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_get_iv_length -> libcrypto.so.3
+  [MAP] X509_chain_check_suiteb -> libcrypto.so.3
+  [MAP] ASYNC_get_current_job -> libcrypto.so.3
+  [MAP] X509_get_extension_flags -> libcrypto.so.3
+  [MAP] BIO_ADDR_clear -> libcrypto.so.3
+  [MAP] OSSL_PARAM_construct_int -> libcrypto.so.3
+  [MAP] X509_VERIFY_PARAM_free -> libcrypto.so.3
+  [MAP] OSSL_PARAM_BLD_free -> libcrypto.so.3
+  [MAP] EVP_PKEY_up_ref -> libcrypto.so.3
+  [MAP] EVP_PKEY_get_bits -> libcrypto.so.3
+  [MAP] BUF_reverse -> libcrypto.so.3
+  [MAP] EVP_CIPHER_free -> libcrypto.so.3
+  [MAP] OSSL_PARAM_construct_uint64 -> libcrypto.so.3
+  [MAP] i2d_X509_EXTENSIONS -> libcrypto.so.3
+  [MAP] OSSL_DECODER_CTX_free -> libcrypto.so.3
+  [MAP] OBJ_create -> libcrypto.so.3
+  [MAP] EVP_CIPHER_get0_provider -> libcrypto.so.3
+  [MAP] EVP_Digest -> libcrypto.so.3
+  [MAP] BN_bn2bin -> libcrypto.so.3
+  [MAP] EVP_EncryptInit_ex -> libcrypto.so.3
+  [MAP] conf_ssl_name_find -> libcrypto.so.3
+  [MAP] EVP_PKEY_new -> libcrypto.so.3
+  [MAP] X509_up_ref -> libcrypto.so.3
+  [MAP] EVP_MD_up_ref -> libcrypto.so.3
+  [MAP] CRYPTO_memcmp -> libcrypto.so.3
+  [MAP] SRP_Calc_u_ex -> libcrypto.so.3
+  [MAP] OPENSSL_sk_pop_free -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_ctrl -> libcrypto.so.3
+  [MAP] EVP_MD_CTX_new -> libcrypto.so.3
+  [MAP] EVP_DigestVerifyInit_ex -> libcrypto.so.3
+  [MAP] EC_GROUP_get_curve_name -> libcrypto.so.3
+  [MAP] X509_new_ex -> libcrypto.so.3
+  [MAP] OSSL_DECODER_from_bio -> libcrypto.so.3
+  [MAP] ASYNC_start_job -> libcrypto.so.3
+  [MAP] X509_check_private_key -> libcrypto.so.3
+  [MAP] SRP_Calc_server_key -> libcrypto.so.3
+  [MAP] EVP_EncryptInit_ex2 -> libcrypto.so.3
+  [MAP] X509_STORE_new -> libcrypto.so.3
+  [MAP] BIO_int_ctrl -> libcrypto.so.3
+  [MAP] i2d_X509_PUBKEY -> libcrypto.so.3
+  [MAP] EVP_KEYEXCH_fetch -> libcrypto.so.3
+  [MAP] EVP_SIGNATURE_fetch -> libcrypto.so.3
+  [MAP] OCSP_resp_count -> libcrypto.so.3
+  [MAP] EVP_CIPHER_get_mode -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_new -> libcrypto.so.3
+  [MAP] EVP_PKEY_asn1_get0_info -> libcrypto.so.3
+  [MAP] COMP_CTX_new -> libcrypto.so.3
+  [MAP] OSSL_PARAM_construct_size_t -> libcrypto.so.3
+  [MAP] ASN1_item_free -> libcrypto.so.3
+  [MAP] EVP_DecryptFinal -> libcrypto.so.3
+  [MAP] OSSL_PARAM_get_uint32 -> libcrypto.so.3
+  [MAP] ASN1_item_d2i -> libcrypto.so.3
+  [MAP] OPENSSL_sk_num -> libcrypto.so.3
+  [MAP] EVP_KEYMGMT_get0_provider -> libcrypto.so.3
+  [MAP] BIO_snprintf -> libcrypto.so.3
+  [MAP] ENGINE_finish -> libcrypto.so.3
+  [MAP] EVP_MAC_fetch -> libcrypto.so.3
+  [MAP] BIO_ADDR_copy -> libcrypto.so.3
+  [MAP] OSSL_LIB_CTX_get_conf_diagnostics -> libcrypto.so.3
+  [MAP] EVP_KDF_free -> libcrypto.so.3
+  [MAP] EVP_PKEY_fromdata_init -> libcrypto.so.3
+  [MAP] BIO_err_is_non_fatal -> libcrypto.so.3
+  [MAP] EVP_MAC_update -> libcrypto.so.3
+  [MAP] OSSL_PARAM_construct_uint32 -> libcrypto.so.3
+  [MAP] OSSL_STORE_open -> libcrypto.so.3
+  [MAP] HMAC_Final -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_get_params -> libcrypto.so.3
+  [MAP] ENGINE_get_digest_engine -> libcrypto.so.3
+  [MAP] EVP_PKEY_set1_DH -> libcrypto.so.3
+  [MAP] HMAC_CTX_free -> libcrypto.so.3
+  [MAP] OSSL_PARAM_free -> libcrypto.so.3
+  [MAP] d2i_X509 -> libcrypto.so.3
+  [MAP] EVP_CIPHER_get_iv_length -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_get_tag_length -> libcrypto.so.3
+  [MAP] ERR_new -> libcrypto.so.3
+  [MAP] X509_VERIFY_PARAM_set_auth_level -> libcrypto.so.3
+  [MAP] i2d_OCSP_RESPID -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_set_ex_data -> libcrypto.so.3
+  [MAP] EVP_MD_CTX_get_size_ex -> libcrypto.so.3
+  [MAP] EVP_PKEY_encrypt -> libcrypto.so.3
+  [MAP] i2d_PUBKEY -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_get1_chain -> libcrypto.so.3
+  [MAP] X509_STORE_load_file_ex -> libcrypto.so.3
+  [MAP] HMAC_Init_ex -> libcrypto.so.3
+  [MAP] EVP_PKEY_decapsulate -> libcrypto.so.3
+  [MAP] ERR_set_debug -> libcrypto.so.3
+  [MAP] OPENSSL_sk_new -> libcrypto.so.3
+  [MAP] EVP_MD_get_size -> libcrypto.so.3
+  [MAP] OPENSSL_DIR_read -> libcrypto.so.3
+  [MAP] EVP_PKEY_keygen_init -> libcrypto.so.3
+  [MAP] EVP_PKEY_CTX_set_rsa_padding -> libcrypto.so.3
+  [MAP] ZINT64_it -> libcrypto.so.3
+  [MAP] OSSL_STORE_eof -> libcrypto.so.3
+  [MAP] BIO_ADDR_family -> libcrypto.so.3
+  [MAP] CT_POLICY_EVAL_CTX_set_time -> libcrypto.so.3
+  [MAP] EVP_MD_is_a -> libcrypto.so.3
+  [MAP] BN_get_rfc3526_prime_2048 -> libcrypto.so.3
+  [MAP] EVP_PKEY_missing_parameters -> libcrypto.so.3
+  [MAP] EVP_PKEY_CTX_new_from_name -> libcrypto.so.3
+  [MAP] BUF_MEM_grow_clean -> libcrypto.so.3
+  [MAP] BIO_free_all -> libcrypto.so.3
+  [MAP] CRYPTO_realloc -> libcrypto.so.3
+  [MAP] CT_POLICY_EVAL_CTX_set_shared_CTLOG_STORE -> libcrypto.so.3
+  [MAP] OPENSSL_LH_insert -> libcrypto.so.3
+  [MAP] OSSL_PARAM_construct_utf8_string -> libcrypto.so.3
+  [MAP] ERR_vset_error -> libcrypto.so.3
+  [MAP] EVP_PKEY_decrypt_init -> libcrypto.so.3
+  [MAP] OBJ_add_sigid -> libcrypto.so.3
+  [MAP] EVP_DecryptUpdate -> libcrypto.so.3
+  [MAP] OSSL_PARAM_get_uint64 -> libcrypto.so.3
+  [MAP] CRYPTO_get_ex_new_index -> libcrypto.so.3
+  [MAP] X509_EXTENSION_free -> libcrypto.so.3
+  [MAP] conf_ssl_get -> libcrypto.so.3
+  [MAP] EVP_DigestVerifyUpdate -> libcrypto.so.3
+  [MAP] OPENSSL_LH_doall_arg -> libcrypto.so.3
+  [MAP] ENGINE_get_cipher_engine -> libcrypto.so.3
+  [MAP] OSSL_STACK_OF_X509_free -> libcrypto.so.3
+  [MAP] OCSP_RESPID_free -> libcrypto.so.3
+  [MAP] EVP_PKEY_fromdata -> libcrypto.so.3
+  [MAP] PEM_read_bio -> libcrypto.so.3
+  [MAP] EVP_PKEY_new_raw_private_key_ex -> libcrypto.so.3
+  [MAP] OSSL_PARAM_BLD_new -> libcrypto.so.3
+  [MAP] PEM_read_bio_X509 -> libcrypto.so.3
+  [MAP] CT_POLICY_EVAL_CTX_set1_issuer -> libcrypto.so.3
+  [MAP] SRP_Calc_A -> libcrypto.so.3
+  [MAP] X509_NAME_cmp -> libcrypto.so.3
+  [MAP] EVP_Q_mac -> libcrypto.so.3
+  [MAP] OSSL_PROVIDER_do_all -> libcrypto.so.3
+  [MAP] EVP_CIPHER_get_flags -> libcrypto.so.3
+  [MAP] BIO_s_dgram_mem -> libcrypto.so.3
+  [MAP] EVP_PKEY_CTX_set_rsa_pss_saltlen -> libcrypto.so.3
+  [MAP] EVP_KDF_CTX_free -> libcrypto.so.3
+  [MAP] EVP_PKEY_derive_set_peer -> libcrypto.so.3
+  [MAP] o2i_SCT_LIST -> libcrypto.so.3
+  [MAP] OPENSSL_strncasecmp -> libcrypto.so.3
+  [MAP] BIO_write -> libcrypto.so.3
+  [MAP] BIO_s_file -> libcrypto.so.3
+  [MAP] EVP_DigestSignUpdate -> libcrypto.so.3
+  [MAP] BN_clear_free -> libcrypto.so.3
+  [MAP] CRYPTO_dup_ex_data -> libcrypto.so.3
+  [MAP] EVP_CipherInit_ex -> libcrypto.so.3
+  [MAP] OSSL_ERR_STATE_free -> libcrypto.so.3
+  [MAP] BN_get_rfc3526_prime_4096 -> libcrypto.so.3
+  [MAP] CRYPTO_secure_zalloc -> libcrypto.so.3
+  [MAP] OPENSSL_LH_free -> libcrypto.so.3
+  [MAP] ASN1_item_i2d -> libcrypto.so.3
+  [MAP] BIO_new_file -> libcrypto.so.3
+  [MAP] BN_get_rfc2409_prime_1024 -> libcrypto.so.3
+  [MAP] BIO_s_mem -> libcrypto.so.3
+  [MAP] EVP_PKEY_can_sign -> libcrypto.so.3
+  [MAP] BIO_next -> libcrypto.so.3
+  [MAP] X509_NAME_free -> libcrypto.so.3
+  [MAP] CRYPTO_THREAD_write_lock -> libcrypto.so.3
+  [MAP] EVP_DigestVerifyFinal -> libcrypto.so.3
+  [MAP] ZUINT32_it -> libcrypto.so.3
+  [MAP] EVP_MAC_CTX_get_mac_size -> libcrypto.so.3
+  [MAP] EVP_PKEY_CTX_free -> libcrypto.so.3
+  [MAP] ASYNC_WAIT_CTX_new -> libcrypto.so.3
+  [MAP] EVP_CIPHER_CTX_set_params -> libcrypto.so.3
+  [MAP] EVP_CipherUpdate -> libcrypto.so.3
+  [MAP] OPENSSL_sk_value -> libcrypto.so.3
+  [MAP] X509_STORE_CTX_set_default -> libcrypto.so.3
+  [MAP] EVP_MAC_final -> libcrypto.so.3
+  [MAP] OCSP_response_get1_basic -> libcrypto.so.3
+[DEBUG] Final symbol list for each provider:
+  Provider: libssl.so.3
+    [EXPORTED] OPENSSL_init_ssl (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CIPHER_get_name (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CIPHER_get_version (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_ctrl (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_load_verify_locations (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_new (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_cipher_list (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_client_CA_list (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_options (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_session_id_context (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_timeout (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_set_verify (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_use_PrivateKey_file (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_CTX_use_certificate_chain_file (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_accept (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_free (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get1_peer_certificate (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_current_cipher (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_error (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_fd (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_rbio (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_shutdown (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_get_wbio (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_load_client_CA_file (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_new (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_peek (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_read (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_session_reused (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_set_fd (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_shutdown (ver=OPENSSL_3.0.0)
+    [EXPORTED] SSL_write (ver=OPENSSL_3.0.0)
+    [EXPORTED] TLS_server_method (ver=OPENSSL_3.0.0)
+  Provider: libcrypto.so.3
+    [EXPORTED] ASN1_ANY_it (ver=None)
+    [EXPORTED] ASN1_OCTET_STRING_it (ver=None)
+    [EXPORTED] ASN1_TYPE_get (ver=None)
+    [EXPORTED] ASN1_item_d2i (ver=None)
+    [EXPORTED] ASN1_item_free (ver=None)
+    [EXPORTED] ASN1_item_i2d (ver=None)
+    [EXPORTED] ASYNC_WAIT_CTX_free (ver=None)
+    [EXPORTED] ASYNC_WAIT_CTX_new (ver=None)
+    [EXPORTED] ASYNC_WAIT_CTX_set_callback (ver=None)
+    [EXPORTED] ASYNC_get_current_job (ver=None)
+    [EXPORTED] ASYNC_start_job (ver=None)
+    [EXPORTED] BIO_ADDR_clear (ver=None)
+    [EXPORTED] BIO_ADDR_copy (ver=None)
+    [EXPORTED] BIO_ADDR_family (ver=None)
+    [EXPORTED] BIO_ADDR_rawaddress (ver=None)
+    [EXPORTED] BIO_ADDR_rawport (ver=None)
+    [EXPORTED] BIO_clear_flags (ver=None)
+    [EXPORTED] BIO_closesocket (ver=None)
+    [EXPORTED] BIO_ctrl (ver=OPENSSL_3.0.0)
+    [EXPORTED] BIO_err_is_non_fatal (ver=None)
+    [EXPORTED] BIO_f_buffer (ver=None)
+    [EXPORTED] BIO_fd_non_fatal_error (ver=None)
+    [EXPORTED] BIO_find_type (ver=None)
+    [EXPORTED] BIO_free (ver=None)
+    [EXPORTED] BIO_free_all (ver=None)
+    [EXPORTED] BIO_get_retry_reason (ver=None)
+    [EXPORTED] BIO_get_rpoll_descriptor (ver=None)
+    [EXPORTED] BIO_get_wpoll_descriptor (ver=None)
+    [EXPORTED] BIO_int_ctrl (ver=None)
+    [EXPORTED] BIO_new (ver=None)
+    [EXPORTED] BIO_new_file (ver=None)
+    [EXPORTED] BIO_next (ver=None)
+    [EXPORTED] BIO_pop (ver=None)
+    [EXPORTED] BIO_push (ver=None)
+    [EXPORTED] BIO_read (ver=None)
+    [EXPORTED] BIO_recvmmsg (ver=None)
+    [EXPORTED] BIO_s_datagram (ver=None)
+    [EXPORTED] BIO_s_dgram_mem (ver=None)
+    [EXPORTED] BIO_s_file (ver=None)
+    [EXPORTED] BIO_s_mem (ver=None)
+    [EXPORTED] BIO_s_null (ver=None)
+    [EXPORTED] BIO_s_socket (ver=None)
+    [EXPORTED] BIO_sendmmsg (ver=None)
+    [EXPORTED] BIO_set_callback (ver=OPENSSL_3.0.0)
+    [EXPORTED] BIO_set_flags (ver=None)
+    [EXPORTED] BIO_snprintf (ver=None)
+    [EXPORTED] BIO_test_flags (ver=None)
+    [EXPORTED] BIO_up_ref (ver=None)
+    [EXPORTED] BIO_write (ver=None)
+    [EXPORTED] BIO_write_ex (ver=None)
+    [EXPORTED] BN_bin2bn (ver=None)
+    [EXPORTED] BN_bn2bin (ver=None)
+    [EXPORTED] BN_clear_free (ver=None)
+    [EXPORTED] BN_dup (ver=None)
+    [EXPORTED] BN_free (ver=None)
+    [EXPORTED] BN_get_rfc2409_prime_1024 (ver=None)
+    [EXPORTED] BN_get_rfc3526_prime_2048 (ver=None)
+    [EXPORTED] BN_get_rfc3526_prime_3072 (ver=None)
+    [EXPORTED] BN_get_rfc3526_prime_4096 (ver=None)
+    [EXPORTED] BN_get_rfc3526_prime_8192 (ver=None)
+    [EXPORTED] BN_is_zero (ver=None)
+    [EXPORTED] BN_num_bits (ver=None)
+    [EXPORTED] BN_ucmp (ver=None)
+    [EXPORTED] BUF_MEM_free (ver=None)
+    [EXPORTED] BUF_MEM_grow (ver=None)
+    [EXPORTED] BUF_MEM_grow_clean (ver=None)
+    [EXPORTED] BUF_MEM_new (ver=None)
+    [EXPORTED] BUF_reverse (ver=None)
+    [EXPORTED] COMP_CTX_free (ver=None)
+    [EXPORTED] COMP_CTX_get_method (ver=None)
+    [EXPORTED] COMP_CTX_new (ver=None)
+    [EXPORTED] COMP_compress_block (ver=None)
+    [EXPORTED] COMP_expand_block (ver=None)
+    [EXPORTED] CONF_parse_list (ver=None)
+    [EXPORTED] CRYPTO_THREAD_lock_free (ver=None)
+    [EXPORTED] CRYPTO_THREAD_lock_new (ver=None)
+    [EXPORTED] CRYPTO_THREAD_read_lock (ver=None)
+    [EXPORTED] CRYPTO_THREAD_run_once (ver=None)
+    [EXPORTED] CRYPTO_THREAD_unlock (ver=None)
+    [EXPORTED] CRYPTO_THREAD_write_lock (ver=None)
+    [EXPORTED] CRYPTO_clear_free (ver=None)
+    [EXPORTED] CRYPTO_dup_ex_data (ver=None)
+    [EXPORTED] CRYPTO_free (ver=None)
+    [EXPORTED] CRYPTO_free_ex_data (ver=None)
+    [EXPORTED] CRYPTO_get_ex_new_index (ver=None)
+    [EXPORTED] CRYPTO_malloc (ver=None)
+    [EXPORTED] CRYPTO_memcmp (ver=None)
+    [EXPORTED] CRYPTO_memdup (ver=None)
+    [EXPORTED] CRYPTO_new_ex_data (ver=None)
+    [EXPORTED] CRYPTO_realloc (ver=None)
+    [EXPORTED] CRYPTO_secure_free (ver=None)
+    [EXPORTED] CRYPTO_secure_zalloc (ver=None)
+    [EXPORTED] CRYPTO_strdup (ver=None)
+    [EXPORTED] CRYPTO_strndup (ver=None)
+    [EXPORTED] CRYPTO_zalloc (ver=None)
+    [EXPORTED] CTLOG_STORE_free (ver=None)
+    [EXPORTED] CTLOG_STORE_new_ex (ver=None)
+    [EXPORTED] CT_POLICY_EVAL_CTX_free (ver=None)
+    [EXPORTED] CT_POLICY_EVAL_CTX_new_ex (ver=None)
+    [EXPORTED] CT_POLICY_EVAL_CTX_set1_cert (ver=None)
+    [EXPORTED] CT_POLICY_EVAL_CTX_set1_issuer (ver=None)
+    [EXPORTED] CT_POLICY_EVAL_CTX_set_shared_CTLOG_STORE (ver=None)
+    [EXPORTED] CT_POLICY_EVAL_CTX_set_time (ver=None)
+    [EXPORTED] EC_GROUP_get_curve_name (ver=None)
+    [EXPORTED] EC_KEY_free (ver=OPENSSL_3.0.0)
+    [EXPORTED] EC_KEY_get0_group (ver=None)
+    [EXPORTED] EC_KEY_new_by_curve_name (ver=OPENSSL_3.0.0)
+    [EXPORTED] ENGINE_finish (ver=None)
+    [EXPORTED] ENGINE_get_cipher (ver=None)
+    [EXPORTED] ENGINE_get_cipher_engine (ver=None)
+    [EXPORTED] ENGINE_get_digest (ver=None)
+    [EXPORTED] ENGINE_get_digest_engine (ver=None)
+    [EXPORTED] ENGINE_load_ssl_client_cert (ver=None)
+    [EXPORTED] ERR_clear_error (ver=None)
+    [EXPORTED] ERR_clear_last_mark (ver=None)
+    [EXPORTED] ERR_count_to_mark (ver=None)
+    [EXPORTED] ERR_error_string (ver=OPENSSL_3.0.0)
+    [EXPORTED] ERR_get_error (ver=OPENSSL_3.0.0)
+    [EXPORTED] ERR_new (ver=None)
+    [EXPORTED] ERR_peek_error (ver=None)
+    [EXPORTED] ERR_peek_last_error (ver=None)
+    [EXPORTED] ERR_pop_to_mark (ver=None)
+    [EXPORTED] ERR_set_debug (ver=None)
+    [EXPORTED] ERR_set_error (ver=None)
+    [EXPORTED] ERR_set_mark (ver=None)
+    [EXPORTED] ERR_vset_error (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_ctrl (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_free (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_get0_cipher (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_get_block_size (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_get_iv_length (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_get_key_length (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_get_params (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_get_tag_length (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_new (ver=None)
+    [EXPORTED] EVP_CIPHER_CTX_set_params (ver=None)
+    [EXPORTED] EVP_CIPHER_fetch (ver=None)
+    [EXPORTED] EVP_CIPHER_free (ver=None)
+    [EXPORTED] EVP_CIPHER_get0_provider (ver=None)
+    [EXPORTED] EVP_CIPHER_get_block_size (ver=None)
+    [EXPORTED] EVP_CIPHER_get_flags (ver=None)
+    [EXPORTED] EVP_CIPHER_get_iv_length (ver=None)
+    [EXPORTED] EVP_CIPHER_get_key_length (ver=None)
+    [EXPORTED] EVP_CIPHER_get_mode (ver=None)
+    [EXPORTED] EVP_CIPHER_get_params (ver=None)
+    [EXPORTED] EVP_CIPHER_is_a (ver=None)
+    [EXPORTED] EVP_CIPHER_up_ref (ver=None)
+    [EXPORTED] EVP_Cipher (ver=None)
+    [EXPORTED] EVP_CipherFinal_ex (ver=None)
+    [EXPORTED] EVP_CipherInit_ex (ver=None)
+    [EXPORTED] EVP_CipherUpdate (ver=None)
+    [EXPORTED] EVP_DecryptFinal (ver=None)
+    [EXPORTED] EVP_DecryptFinal_ex (ver=None)
+    [EXPORTED] EVP_DecryptInit_ex (ver=None)
+    [EXPORTED] EVP_DecryptUpdate (ver=None)
+    [EXPORTED] EVP_Digest (ver=None)
+    [EXPORTED] EVP_DigestFinal_ex (ver=None)
+    [EXPORTED] EVP_DigestInit (ver=None)
+    [EXPORTED] EVP_DigestInit_ex (ver=None)
+    [EXPORTED] EVP_DigestSign (ver=None)
+    [EXPORTED] EVP_DigestSignFinal (ver=None)
+    [EXPORTED] EVP_DigestSignInit_ex (ver=None)
+    [EXPORTED] EVP_DigestSignUpdate (ver=None)
+    [EXPORTED] EVP_DigestUpdate (ver=None)
+    [EXPORTED] EVP_DigestVerify (ver=None)
+    [EXPORTED] EVP_DigestVerifyFinal (ver=None)
+    [EXPORTED] EVP_DigestVerifyInit_ex (ver=None)
+    [EXPORTED] EVP_DigestVerifyUpdate (ver=None)
+    [EXPORTED] EVP_EncryptFinal (ver=None)
+    [EXPORTED] EVP_EncryptFinal_ex (ver=None)
+    [EXPORTED] EVP_EncryptInit_ex (ver=None)
+    [EXPORTED] EVP_EncryptInit_ex2 (ver=None)
+    [EXPORTED] EVP_EncryptUpdate (ver=None)
+    [EXPORTED] EVP_KDF_CTX_free (ver=None)
+    [EXPORTED] EVP_KDF_CTX_new (ver=None)
+    [EXPORTED] EVP_KDF_derive (ver=None)
+    [EXPORTED] EVP_KDF_fetch (ver=None)
+    [EXPORTED] EVP_KDF_free (ver=None)
+    [EXPORTED] EVP_KEYEXCH_fetch (ver=None)
+    [EXPORTED] EVP_KEYEXCH_free (ver=None)
+    [EXPORTED] EVP_KEYMGMT_fetch (ver=None)
+    [EXPORTED] EVP_KEYMGMT_free (ver=None)
+    [EXPORTED] EVP_KEYMGMT_get0_provider (ver=None)
+    [EXPORTED] EVP_MAC_CTX_dup (ver=None)
+    [EXPORTED] EVP_MAC_CTX_free (ver=None)
+    [EXPORTED] EVP_MAC_CTX_get_mac_size (ver=None)
+    [EXPORTED] EVP_MAC_CTX_new (ver=None)
+    [EXPORTED] EVP_MAC_fetch (ver=None)
+    [EXPORTED] EVP_MAC_final (ver=None)
+    [EXPORTED] EVP_MAC_free (ver=None)
+    [EXPORTED] EVP_MAC_init (ver=None)
+    [EXPORTED] EVP_MAC_update (ver=None)
+    [EXPORTED] EVP_MD_CTX_copy (ver=None)
+    [EXPORTED] EVP_MD_CTX_copy_ex (ver=None)
+    [EXPORTED] EVP_MD_CTX_ctrl (ver=None)
+    [EXPORTED] EVP_MD_CTX_free (ver=None)
+    [EXPORTED] EVP_MD_CTX_get0_md (ver=None)
+    [EXPORTED] EVP_MD_CTX_get_pkey_ctx (ver=None)
+    [EXPORTED] EVP_MD_CTX_get_size_ex (ver=None)
+    [EXPORTED] EVP_MD_CTX_new (ver=None)
+    [EXPORTED] EVP_MD_fetch (ver=None)
+    [EXPORTED] EVP_MD_free (ver=None)
+    [EXPORTED] EVP_MD_get0_name (ver=None)
+    [EXPORTED] EVP_MD_get0_provider (ver=None)
+    [EXPORTED] EVP_MD_get_size (ver=None)
+    [EXPORTED] EVP_MD_get_type (ver=None)
+    [EXPORTED] EVP_MD_is_a (ver=None)
+    [EXPORTED] EVP_MD_up_ref (ver=None)
+    [EXPORTED] EVP_PKEY_CTX_ctrl (ver=None)
+    [EXPORTED] EVP_PKEY_CTX_free (ver=None)
+    [EXPORTED] EVP_PKEY_CTX_new_from_name (ver=None)
+    [EXPORTED] EVP_PKEY_CTX_new_from_pkey (ver=None)
+    [EXPORTED] EVP_PKEY_CTX_set_dh_pad (ver=None)
+    [EXPORTED] EVP_PKEY_CTX_set_group_name (ver=None)
+    [EXPORTED] EVP_PKEY_CTX_set_params (ver=None)
+    [EXPORTED] EVP_PKEY_CTX_set_rsa_padding (ver=None)
+    [EXPORTED] EVP_PKEY_CTX_set_rsa_pss_saltlen (ver=None)
+    [EXPORTED] EVP_PKEY_asn1_find_str (ver=None)
+    [EXPORTED] EVP_PKEY_asn1_get0_info (ver=None)
+    [EXPORTED] EVP_PKEY_can_sign (ver=None)
+    [EXPORTED] EVP_PKEY_copy_parameters (ver=None)
+    [EXPORTED] EVP_PKEY_decapsulate (ver=None)
+    [EXPORTED] EVP_PKEY_decapsulate_init (ver=None)
+    [EXPORTED] EVP_PKEY_decrypt (ver=None)
+    [EXPORTED] EVP_PKEY_decrypt_init (ver=None)
+    [EXPORTED] EVP_PKEY_derive (ver=None)
+    [EXPORTED] EVP_PKEY_derive_init (ver=None)
+    [EXPORTED] EVP_PKEY_derive_set_peer (ver=None)
+    [EXPORTED] EVP_PKEY_digestsign_supports_digest (ver=None)
+    [EXPORTED] EVP_PKEY_encapsulate (ver=None)
+    [EXPORTED] EVP_PKEY_encapsulate_init (ver=None)
+    [EXPORTED] EVP_PKEY_encrypt (ver=None)
+    [EXPORTED] EVP_PKEY_encrypt_init (ver=None)
+    [EXPORTED] EVP_PKEY_free (ver=None)
+    [EXPORTED] EVP_PKEY_fromdata (ver=None)
+    [EXPORTED] EVP_PKEY_fromdata_init (ver=None)
+    [EXPORTED] EVP_PKEY_get1_encoded_public_key (ver=None)
+    [EXPORTED] EVP_PKEY_get_bits (ver=None)
+    [EXPORTED] EVP_PKEY_get_bn_param (ver=None)
+    [EXPORTED] EVP_PKEY_get_ec_point_conv_form (ver=None)
+    [EXPORTED] EVP_PKEY_get_field_type (ver=None)
+    [EXPORTED] EVP_PKEY_get_group_name (ver=None)
+    [EXPORTED] EVP_PKEY_get_id (ver=None)
+    [EXPORTED] EVP_PKEY_get_security_bits (ver=None)
+    [EXPORTED] EVP_PKEY_get_size (ver=None)
+    [EXPORTED] EVP_PKEY_is_a (ver=None)
+    [EXPORTED] EVP_PKEY_keygen (ver=None)
+    [EXPORTED] EVP_PKEY_keygen_init (ver=None)
+    [EXPORTED] EVP_PKEY_missing_parameters (ver=None)
+    [EXPORTED] EVP_PKEY_new (ver=None)
+    [EXPORTED] EVP_PKEY_new_mac_key (ver=None)
+    [EXPORTED] EVP_PKEY_new_raw_private_key_ex (ver=None)
+    [EXPORTED] EVP_PKEY_param_check_quick (ver=None)
+    [EXPORTED] EVP_PKEY_paramgen (ver=None)
+    [EXPORTED] EVP_PKEY_paramgen_init (ver=None)
+    [EXPORTED] EVP_PKEY_public_check (ver=None)
+    [EXPORTED] EVP_PKEY_set1_DH (ver=None)
+    [EXPORTED] EVP_PKEY_set1_encoded_public_key (ver=None)
+    [EXPORTED] EVP_PKEY_set_type (ver=None)
+    [EXPORTED] EVP_PKEY_up_ref (ver=None)
+    [EXPORTED] EVP_Q_mac (ver=None)
+    [EXPORTED] EVP_SIGNATURE_fetch (ver=None)
+    [EXPORTED] EVP_SIGNATURE_free (ver=None)
+    [EXPORTED] EVP_get_digestbyname (ver=None)
+    [EXPORTED] EVP_sha256 (ver=OPENSSL_3.0.0)
+    [EXPORTED] HMAC_CTX_free (ver=None)
+    [EXPORTED] HMAC_CTX_new (ver=None)
+    [EXPORTED] HMAC_Final (ver=None)
+    [EXPORTED] HMAC_Init_ex (ver=None)
+    [EXPORTED] HMAC_Update (ver=None)
+    [EXPORTED] HMAC_size (ver=None)
+    [EXPORTED] INT32_it (ver=None)
+    [EXPORTED] OBJ_add_sigid (ver=None)
+    [EXPORTED] OBJ_bsearch_ (ver=None)
+    [EXPORTED] OBJ_create (ver=None)
+    [EXPORTED] OBJ_find_sigid_algs (ver=None)
+    [EXPORTED] OBJ_ln2nid (ver=None)
+    [EXPORTED] OBJ_nid2ln (ver=None)
+    [EXPORTED] OBJ_nid2obj (ver=None)
+    [EXPORTED] OBJ_nid2sn (ver=None)
+    [EXPORTED] OBJ_sn2nid (ver=None)
+    [EXPORTED] OBJ_txt2nid (ver=None)
+    [EXPORTED] OCSP_BASICRESP_free (ver=None)
+    [EXPORTED] OCSP_RESPID_free (ver=None)
+    [EXPORTED] OCSP_RESPONSE_free (ver=None)
+    [EXPORTED] OCSP_SINGLERESP_get1_ext_d2i (ver=None)
+    [EXPORTED] OCSP_resp_count (ver=None)
+    [EXPORTED] OCSP_resp_get0 (ver=None)
+    [EXPORTED] OCSP_response_get1_basic (ver=None)
+    [EXPORTED] OPENSSL_DIR_end (ver=None)
+    [EXPORTED] OPENSSL_DIR_read (ver=None)
+    [EXPORTED] OPENSSL_LH_delete (ver=None)
+    [EXPORTED] OPENSSL_LH_doall (ver=None)
+    [EXPORTED] OPENSSL_LH_doall_arg (ver=None)
+    [EXPORTED] OPENSSL_LH_error (ver=None)
+    [EXPORTED] OPENSSL_LH_free (ver=None)
+    [EXPORTED] OPENSSL_LH_get_down_load (ver=None)
+    [EXPORTED] OPENSSL_LH_insert (ver=None)
+    [EXPORTED] OPENSSL_LH_new (ver=None)
+    [EXPORTED] OPENSSL_LH_num_items (ver=None)
+    [EXPORTED] OPENSSL_LH_retrieve (ver=None)
+    [EXPORTED] OPENSSL_LH_set_down_load (ver=None)
+    [EXPORTED] OPENSSL_LH_set_thunks (ver=None)
+    [EXPORTED] OPENSSL_cleanse (ver=None)
+    [EXPORTED] OPENSSL_init_crypto (ver=None)
+    [EXPORTED] OPENSSL_sk_delete (ver=None)
+    [EXPORTED] OPENSSL_sk_dup (ver=None)
+    [EXPORTED] OPENSSL_sk_find (ver=None)
+    [EXPORTED] OPENSSL_sk_free (ver=None)
+    [EXPORTED] OPENSSL_sk_new (ver=None)
+    [EXPORTED] OPENSSL_sk_new_null (ver=None)
+    [EXPORTED] OPENSSL_sk_new_reserve (ver=None)
+    [EXPORTED] OPENSSL_sk_num (ver=None)
+    [EXPORTED] OPENSSL_sk_pop (ver=None)
+    [EXPORTED] OPENSSL_sk_pop_free (ver=None)
+    [EXPORTED] OPENSSL_sk_push (ver=None)
+    [EXPORTED] OPENSSL_sk_set_cmp_func (ver=None)
+    [EXPORTED] OPENSSL_sk_set_thunks (ver=None)
+    [EXPORTED] OPENSSL_sk_shift (ver=None)
+    [EXPORTED] OPENSSL_sk_sort (ver=None)
+    [EXPORTED] OPENSSL_sk_unshift (ver=None)
+    [EXPORTED] OPENSSL_sk_value (ver=None)
+    [EXPORTED] OPENSSL_strcasecmp (ver=None)
+    [EXPORTED] OPENSSL_strncasecmp (ver=None)
+    [EXPORTED] OPENSSL_strtoul (ver=None)
+    [EXPORTED] OSSL_DECODER_CTX_free (ver=None)
+    [EXPORTED] OSSL_DECODER_CTX_new_for_pkey (ver=None)
+    [EXPORTED] OSSL_DECODER_from_bio (ver=None)
+    [EXPORTED] OSSL_ERR_STATE_free (ver=None)
+    [EXPORTED] OSSL_ERR_STATE_new (ver=None)
+    [EXPORTED] OSSL_ERR_STATE_restore (ver=None)
+    [EXPORTED] OSSL_ERR_STATE_save (ver=None)
+    [EXPORTED] OSSL_ERR_STATE_save_to_mark (ver=None)
+    [EXPORTED] OSSL_LIB_CTX_get_conf_diagnostics (ver=None)
+    [EXPORTED] OSSL_LIB_CTX_get_data (ver=None)
+    [EXPORTED] OSSL_LIB_CTX_set0_default (ver=None)
+    [EXPORTED] OSSL_PARAM_BLD_free (ver=None)
+    [EXPORTED] OSSL_PARAM_BLD_new (ver=None)
+    [EXPORTED] OSSL_PARAM_BLD_push_BN (ver=None)
+    [EXPORTED] OSSL_PARAM_BLD_push_uint (ver=None)
+    [EXPORTED] OSSL_PARAM_BLD_to_param (ver=None)
+    [EXPORTED] OSSL_PARAM_construct_end (ver=None)
+    [EXPORTED] OSSL_PARAM_construct_int (ver=None)
+    [EXPORTED] OSSL_PARAM_construct_octet_ptr (ver=None)
+    [EXPORTED] OSSL_PARAM_construct_octet_string (ver=None)
+    [EXPORTED] OSSL_PARAM_construct_size_t (ver=None)
+    [EXPORTED] OSSL_PARAM_construct_uint (ver=None)
+    [EXPORTED] OSSL_PARAM_construct_uint32 (ver=None)
+    [EXPORTED] OSSL_PARAM_construct_uint64 (ver=None)
+    [EXPORTED] OSSL_PARAM_construct_utf8_string (ver=None)
+    [EXPORTED] OSSL_PARAM_free (ver=None)
+    [EXPORTED] OSSL_PARAM_get_int (ver=None)
+    [EXPORTED] OSSL_PARAM_get_size_t (ver=None)
+    [EXPORTED] OSSL_PARAM_get_uint (ver=None)
+    [EXPORTED] OSSL_PARAM_get_uint32 (ver=None)
+    [EXPORTED] OSSL_PARAM_get_uint64 (ver=None)
+    [EXPORTED] OSSL_PARAM_locate_const (ver=None)
+    [EXPORTED] OSSL_PROVIDER_do_all (ver=None)
+    [EXPORTED] OSSL_PROVIDER_get_capabilities (ver=None)
+    [EXPORTED] OSSL_STACK_OF_X509_free (ver=None)
+    [EXPORTED] OSSL_STORE_INFO_free (ver=None)
+    [EXPORTED] OSSL_STORE_INFO_get0_CERT (ver=None)
+    [EXPORTED] OSSL_STORE_INFO_get0_NAME (ver=None)
+    [EXPORTED] OSSL_STORE_INFO_get_type (ver=None)
+    [EXPORTED] OSSL_STORE_close (ver=None)
+    [EXPORTED] OSSL_STORE_eof (ver=None)
+    [EXPORTED] OSSL_STORE_error (ver=None)
+    [EXPORTED] OSSL_STORE_load (ver=None)
+    [EXPORTED] OSSL_STORE_open (ver=None)
+    [EXPORTED] OpenSSL_version (ver=None)
+    [EXPORTED] PEM_read_bio (ver=None)
+    [EXPORTED] PEM_read_bio_PrivateKey_ex (ver=None)
+    [EXPORTED] PEM_read_bio_X509 (ver=None)
+    [EXPORTED] PEM_read_bio_X509_AUX (ver=None)
+    [EXPORTED] RAND_bytes_ex (ver=None)
+    [EXPORTED] RAND_load_file (ver=OPENSSL_3.0.0)
+    [EXPORTED] RAND_priv_bytes_ex (ver=None)
+    [EXPORTED] RAND_status (ver=OPENSSL_3.0.0)
+    [EXPORTED] SCT_LIST_free (ver=None)
+    [EXPORTED] SCT_LIST_validate (ver=None)
+    [EXPORTED] SCT_free (ver=None)
+    [EXPORTED] SCT_set_source (ver=None)
+    [EXPORTED] SRP_Calc_A (ver=None)
+    [EXPORTED] SRP_Calc_B_ex (ver=None)
+    [EXPORTED] SRP_Calc_client_key_ex (ver=None)
+    [EXPORTED] SRP_Calc_server_key (ver=None)
+    [EXPORTED] SRP_Calc_u_ex (ver=None)
+    [EXPORTED] SRP_Calc_x_ex (ver=None)
+    [EXPORTED] SRP_Verify_A_mod_N (ver=None)
+    [EXPORTED] SRP_Verify_B_mod_N (ver=None)
+    [EXPORTED] SRP_check_known_gN_param (ver=None)
+    [EXPORTED] UINT32_it (ver=None)
+    [EXPORTED] X509_EXTENSION_free (ver=None)
+    [EXPORTED] X509_NAME_cmp (ver=None)
+    [EXPORTED] X509_NAME_dup (ver=None)
+    [EXPORTED] X509_NAME_free (ver=None)
+    [EXPORTED] X509_NAME_hash_ex (ver=None)
+    [EXPORTED] X509_STORE_CTX_free (ver=None)
+    [EXPORTED] X509_STORE_CTX_get0_chain (ver=None)
+    [EXPORTED] X509_STORE_CTX_get0_param (ver=None)
+    [EXPORTED] X509_STORE_CTX_get1_chain (ver=None)
+    [EXPORTED] X509_STORE_CTX_get_error (ver=None)
+    [EXPORTED] X509_STORE_CTX_init (ver=None)
+    [EXPORTED] X509_STORE_CTX_init_rpk (ver=None)
+    [EXPORTED] X509_STORE_CTX_new_ex (ver=None)
+    [EXPORTED] X509_STORE_CTX_set0_dane (ver=None)
+    [EXPORTED] X509_STORE_CTX_set_default (ver=None)
+    [EXPORTED] X509_STORE_CTX_set_ex_data (ver=None)
+    [EXPORTED] X509_STORE_CTX_set_flags (ver=None)
+    [EXPORTED] X509_STORE_CTX_set_verify_cb (ver=None)
+    [EXPORTED] X509_STORE_add_cert (ver=None)
+    [EXPORTED] X509_STORE_free (ver=None)
+    [EXPORTED] X509_STORE_load_file_ex (ver=None)
+    [EXPORTED] X509_STORE_load_path (ver=None)
+    [EXPORTED] X509_STORE_load_store_ex (ver=None)
+    [EXPORTED] X509_STORE_new (ver=None)
+    [EXPORTED] X509_STORE_up_ref (ver=None)
+    [EXPORTED] X509_VERIFY_PARAM_free (ver=None)
+    [EXPORTED] X509_VERIFY_PARAM_inherit (ver=None)
+    [EXPORTED] X509_VERIFY_PARAM_move_peername (ver=None)
+    [EXPORTED] X509_VERIFY_PARAM_new (ver=None)
+    [EXPORTED] X509_VERIFY_PARAM_set1 (ver=None)
+    [EXPORTED] X509_VERIFY_PARAM_set_auth_level (ver=None)
+    [EXPORTED] X509_chain_check_suiteb (ver=None)
+    [EXPORTED] X509_chain_up_ref (ver=None)
+    [EXPORTED] X509_check_private_key (ver=None)
+    [EXPORTED] X509_cmp (ver=None)
+    [EXPORTED] X509_digest (ver=OPENSSL_3.0.0)
+    [EXPORTED] X509_free (ver=OPENSSL_3.0.0)
+    [EXPORTED] X509_get0_pubkey (ver=None)
+    [EXPORTED] X509_get_X509_PUBKEY (ver=None)
+    [EXPORTED] X509_get_ext_d2i (ver=None)
+    [EXPORTED] X509_get_extension_flags (ver=None)
+    [EXPORTED] X509_get_issuer_name (ver=None)
+    [EXPORTED] X509_get_key_usage (ver=None)
+    [EXPORTED] X509_get_signature_info (ver=None)
+    [EXPORTED] X509_get_signature_nid (ver=None)
+    [EXPORTED] X509_get_subject_name (ver=None)
+    [EXPORTED] X509_it (ver=None)
+    [EXPORTED] X509_new_ex (ver=None)
+    [EXPORTED] X509_self_signed (ver=None)
+    [EXPORTED] X509_up_ref (ver=None)
+    [EXPORTED] X509_verify_cert (ver=None)
+    [EXPORTED] X509_verify_cert_error_string (ver=None)
+    [EXPORTED] ZINT32_it (ver=None)
+    [EXPORTED] ZINT64_it (ver=None)
+    [EXPORTED] ZUINT32_it (ver=None)
+    [EXPORTED] ZUINT64_it (ver=None)
+    [EXPORTED] conf_ssl_get (ver=None)
+    [EXPORTED] conf_ssl_get_cmd (ver=None)
+    [EXPORTED] conf_ssl_name_find (ver=None)
+    [EXPORTED] d2i_OCSP_RESPID (ver=None)
+    [EXPORTED] d2i_OCSP_RESPONSE (ver=None)
+    [EXPORTED] d2i_PUBKEY_ex (ver=None)
+    [EXPORTED] d2i_PrivateKey_ex_bio (ver=None)
+    [EXPORTED] d2i_X509 (ver=None)
+    [EXPORTED] d2i_X509_EXTENSIONS (ver=None)
+    [EXPORTED] d2i_X509_NAME (ver=None)
+    [EXPORTED] i2d_OCSP_RESPID (ver=None)
+    [EXPORTED] i2d_PUBKEY (ver=None)
+    [EXPORTED] i2d_X509 (ver=None)
+    [EXPORTED] i2d_X509_EXTENSIONS (ver=None)
+    [EXPORTED] i2d_X509_NAME (ver=None)
+    [EXPORTED] i2d_X509_PUBKEY (ver=None)
+    [EXPORTED] o2i_SCT_LIST (ver=None)
+[STEP] Preparing to rebuild 2 shared libraries
+[INFO] Processing provider: libssl.so.3
+[INFO] Extracting and merging archive: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/libssl.a
+[OK] Merged object created: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/libssl_custom.o
+[INFO] Rebuilding shared library: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/shrunk_libssl.so.3
+[OK] Rebuilt library: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/shrunk_libssl.so.3
+[INFO] Processing provider: libcrypto.so.3
+[INFO] Extracting and merging archive: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/02crypto/libcrypto.a
+[OK] Merged object created: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/02crypto/libcrypto_custom.o
+[INFO] Rebuilding shared library: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/02crypto/shrunk_libcrypto.so.3
+[OK] Rebuilt library: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/02crypto/shrunk_libcrypto.so.3
+[STEP] Recursing shrink process...
+[STEP] Analyzing 2 input file(s) for undefined symbols...
+[INFO] Scanning: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/shrunk_libssl.so.3
+[INFO] Found 530 undefined symbols in /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/01ssl/shrunk_libssl.so.3
+[INFO] Scanning: /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/02crypto/shrunk_libcrypto.so.3
+[INFO] Found 130 undefined symbols in /home/gwu-sys-lab/Desktop/01Research/04minlib/minlib-tech/02src/test/test04/02crypto/shrunk_libcrypto.so.3
+[STOP] No new undefined symbols. Shrinking complete.
+[DONE] Shrinking process completed.

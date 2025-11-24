@@ -1,0 +1,29 @@
+DEFAULT {
+  global:
+    __errno_location;
+    atoi;
+    atol;
+    calloc;
+    cos;
+    floorf;
+    free;
+    inet_addr;
+    malloc;
+    memcmp;
+    memcpy;
+    memset;
+    musl_init_libc_public;
+    musl_register_syscall;
+    realloc;
+    sin;
+    snprintf;
+    sqrt;
+    strchr;
+    strcmp;
+    strlen;
+    strncmp;
+    strnlen;
+    vsnprintf;
+  local: *;
+};
+

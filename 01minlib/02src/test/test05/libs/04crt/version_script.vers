@@ -1,0 +1,33 @@
+DEFAULT {
+  global:
+    crt_asnd_alias_in;
+    crt_asnd_create;
+    crt_booter_create;
+    crt_comp_create_with;
+    crt_comp_exec;
+    crt_comp_exec_sched_init;
+    crt_comp_exec_thd_init;
+    crt_comp_id_new;
+    crt_comp_shared_kernel_page_alloc;
+    crt_comp_shared_kernel_page_alloc_at;
+    crt_comp_vm_create;
+    crt_compinit_done;
+    crt_compinit_execute;
+    crt_compinit_exit;
+    crt_page_aliasn_aligned_in;
+    crt_page_allocn;
+    crt_rcv_alias_in;
+    crt_rcv_create_in;
+    crt_thd_alias_in;
+    crt_thd_create_in;
+    crt_ulk_init;
+    crt_ulk_map_in;
+    crt_vm_lapic_access_create;
+    crt_vm_lapic_create;
+    crt_vm_msr_bitmap_create;
+    crt_vm_shared_region_create;
+    crt_vm_vmcb_create;
+    crt_vm_vmcs_create;
+  local: *;
+};
+

@@ -1,0 +1,15 @@
+DEFAULT {
+  global:
+    __chan_meta_evt_update;
+    chan_init;
+    chan_mem_sz;
+    chan_rcv_init;
+    chan_rcv_init_with;
+    chan_rcv_teardown;
+    chan_snd_init;
+    chan_snd_init_with;
+    chan_snd_teardown;
+    chan_teardown;
+  local: *;
+};
+
